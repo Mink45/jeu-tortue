@@ -174,7 +174,7 @@ ici_derriere_coffre;ici_derriere_coffre.wav;TORTUE;Regarde… derrière le coffr
 qui_derriere_coffre;qui_derriere_coffre.wav;TORTUE;Qui est derrière le coffre ?;question, l'accent sur la position;
 qui_devant_coffre;qui_devant_coffre.wav;TORTUE;Qui est devant le coffre ?;question, l'accent sur la position;
 qui_a_cote_coffre;qui_a_cote_coffre.wav;TORTUE;Qui est à côté du coffre ?;question, l'accent sur la position;
-n1;n1.wav;TORTUE;Un !;annonce joyeuse et très nette du nombre;
+n1;n1.wav;TORTUE;Et un !;annonce joyeuse et très nette du nombre;
 cn1;cn1.wav;TORTUE;Trouve le un !;question curieuse, l'accent sur le nombre;
 an1;an1.wav;TORTUE;Ça, c'est le un.;corrige avec douceur, sans déception, l'accent sur le nombre;
 n2;n2.wav;TORTUE;Deux !;annonce joyeuse et très nette du nombre;
@@ -596,12 +596,12 @@ am_LUNE;am_LUNE.wav;TORTUE;Ah, ça, c'est la lune.;corrige avec douceur, l'accen
 em_LUNE;em_LUNE.wav;TORTUE;Tu as écrit : lune ! Bravo !;fière, enthousiaste;
 tm_LUNE;tm_LUNE.wav;TORTUE;On va écrire : lune !;donne envie, complice;
 s_lu;s_lu.wav;TORTUE;lu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : LU dans LUNE (la lune). Même son que « lu »
-s_neu;s_neu.wav;TORTUE;neu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : NE dans LUNE (la lune) ; NE dans JULINE (Juline) ; NE dans BANANE (la banane). Même son que « ne »"
+s_neu;s_neu.wav;TORTUE;neu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : NE dans LUNE (la lune) ; NE dans JULINE (Juline) ; NE dans BANANE (la banane). Même son que « nœud »"
 m_RAIE;m_RAIE.wav;TORTUE;Voici la raie !;le mot très net, joyeux;
 am_RAIE;am_RAIE.wav;TORTUE;Ah, ça, c'est la raie.;corrige avec douceur, l'accent sur le mot;
 em_RAIE;em_RAIE.wav;TORTUE;Tu as écrit : raie ! Bravo !;fière, enthousiaste;
 tm_RAIE;tm_RAIE.wav;TORTUE;On va écrire : raie !;donne envie, complice;
-s_raie;s_raie.wav;TORTUE;raie.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : RAIE dans RAIE (la raie)
+s_raie;s_raie.wav;TORTUE;raie.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : RAIE dans RAIE (la raie). Même son que « raie »
 m_SEAU;m_SEAU.wav;TORTUE;Le seau !;le mot très net, joyeux;
 am_SEAU;am_SEAU.wav;TORTUE;Ah, ça, c'est le seau.;corrige avec douceur, l'accent sur le mot;
 em_SEAU;em_SEAU.wav;TORTUE;Tu as écrit : seau ! Bravo !;fière, enthousiaste;
@@ -617,7 +617,7 @@ am_VÉLO;am_VÉLO.wav;TORTUE;Ah, ça, c'est le vélo.;corrige avec douceur, l'ac
 em_VÉLO;em_VÉLO.wav;TORTUE;Tu as écrit : vélo ! Bravo !;fière, enthousiaste;
 tm_VÉLO;tm_VÉLO.wav;TORTUE;On va écrire : vélo !;donne envie, complice;
 s_vé;s_vé.wav;TORTUE;vé.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : VÉ dans VÉLO (le vélo). Même son que « V »
-s_lo;s_lo.wav;TORTUE;lo.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : LO dans VÉLO (le vélo). Même son que « l'eau »
+s_lo;s_lo.wav;TORTUE;lo.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : LO dans VÉLO (le vélo). Même son que « lot »
 m_JULINE;m_JULINE.wav;TORTUE;Juline !;le mot très net, joyeux;
 am_JULINE;am_JULINE.wav;TORTUE;Ah, ça, c'est Juline.;corrige avec douceur, l'accent sur le mot;
 em_JULINE;em_JULINE.wav;TORTUE;Tu as écrit : Juline ! Bravo !;fière, enthousiaste;
@@ -635,7 +635,7 @@ am_ROBE;am_ROBE.wav;TORTUE;Ah, ça, c'est la robe.;corrige avec douceur, l'accen
 em_ROBE;em_ROBE.wav;TORTUE;Tu as écrit : robe ! Bravo !;fière, enthousiaste;
 tm_ROBE;tm_ROBE.wav;TORTUE;On va écrire : robe !;donne envie, complice;
 s_ro;s_ro.wav;TORTUE;ro.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : RO dans ROBE (la robe) ; ROT dans CAROTTE (la carotte). Même son que « rôt »"
-s_beu;s_beu.wav;TORTUE;beu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : BE dans ROBE (la robe) ; BE dans CRABE (le crabe)"
+s_beu;s_beu.wav;TORTUE;beu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : BE dans ROBE (la robe) ; BE dans CRABE (le crabe). Même son que « bœufs »"
 m_CLÉ;m_CLÉ.wav;TORTUE;La clé !;le mot très net, joyeux;
 am_CLÉ;am_CLÉ.wav;TORTUE;Ah, ça, c'est la clé.;corrige avec douceur, l'accent sur le mot;
 em_CLÉ;em_CLÉ.wav;TORTUE;Tu as écrit : clé ! Bravo !;fière, enthousiaste;
@@ -649,7 +649,7 @@ m_ÎLE;m_ÎLE.wav;TORTUE;L'île !;le mot très net, joyeux;
 am_ÎLE;am_ÎLE.wav;TORTUE;Ah, ça, c'est l'île.;corrige avec douceur, l'accent sur le mot;
 em_ÎLE;em_ÎLE.wav;TORTUE;Tu as écrit : île ! Bravo !;fière, enthousiaste;
 tm_ÎLE;tm_ÎLE.wav;TORTUE;On va écrire : île !;donne envie, complice;
-s_i;s_i.wav;TORTUE;i.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : Î dans ÎLE (l'île). Même son que « hi »
+s_i;s_i.wav;TORTUE;i.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : Î dans ÎLE (l'île). Même son que « I »
 s_leu;s_leu.wav;TORTUE;leu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : LE dans ÎLE (l'île) ; LE dans PELLE (la pelle) ; LE dans ÉTOILE (l'étoile). Même son que « le »"
 m_NID;m_NID.wav;TORTUE;Le nid !;le mot très net, joyeux;
 am_NID;am_NID.wav;TORTUE;Ah, ça, c'est le nid.;corrige avec douceur, l'accent sur le mot;
@@ -666,7 +666,7 @@ am_POMME;am_POMME.wav;TORTUE;Ah, ça, c'est la pomme.;corrige avec douceur, l'ac
 em_POMME;em_POMME.wav;TORTUE;Tu as écrit : pomme ! Bravo !;fière, enthousiaste;
 tm_POMME;tm_POMME.wav;TORTUE;On va écrire : pomme !;donne envie, complice;
 s_po;s_po.wav;TORTUE;po.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : POM dans POMME (la pomme) ; PEAU dans CHAPEAU (le chapeau). Même son que « peau »"
-s_meu;s_meu.wav;TORTUE;meu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : ME dans POMME (la pomme)
+s_meu;s_meu.wav;TORTUE;meu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : ME dans POMME (la pomme). Même son que « meuh »
 m_VACHE;m_VACHE.wav;TORTUE;La vache !;le mot très net, joyeux;
 am_VACHE;am_VACHE.wav;TORTUE;Ah, ça, c'est la vache.;corrige avec douceur, l'accent sur le mot;
 em_VACHE;em_VACHE.wav;TORTUE;Tu as écrit : vache ! Bravo !;fière, enthousiaste;
@@ -688,12 +688,12 @@ m_PELLE;m_PELLE.wav;TORTUE;La pelle !;le mot très net, joyeux;
 am_PELLE;am_PELLE.wav;TORTUE;Ah, ça, c'est la pelle.;corrige avec douceur, l'accent sur le mot;
 em_PELLE;em_PELLE.wav;TORTUE;Tu as écrit : pelle ! Bravo !;fière, enthousiaste;
 tm_PELLE;tm_PELLE.wav;TORTUE;On va écrire : pelle !;donne envie, complice;
-s_pel;s_pel.wav;TORTUE;pel.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : PEL dans PELLE (la pelle)
+s_pel;s_pel.wav;TORTUE;pel.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : PEL dans PELLE (la pelle). Même son que « pelle »
 m_TORTUE;m_TORTUE.wav;TORTUE;La tortue !;le mot très net, joyeux;
 am_TORTUE;am_TORTUE.wav;TORTUE;Ah, ça, c'est la tortue.;corrige avec douceur, l'accent sur le mot;
 em_TORTUE;em_TORTUE.wav;TORTUE;Tu as écrit : tortue ! Bravo !;fière, enthousiaste;
 tm_TORTUE;tm_TORTUE.wav;TORTUE;On va écrire : tortue !;donne envie, complice;
-s_tor;s_tor.wav;TORTUE;tor.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : TOR dans TORTUE (la tortue)
+s_tor;s_tor.wav;TORTUE;tor.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : TOR dans TORTUE (la tortue). Même son que « tort »
 s_tu;s_tu.wav;TORTUE;tu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : TUE dans TORTUE (la tortue). Même son que « tu »
 m_SAPIN;m_SAPIN.wav;TORTUE;Le sapin !;le mot très net, joyeux;
 am_SAPIN;am_SAPIN.wav;TORTUE;Ah, ça, c'est le sapin.;corrige avec douceur, l'accent sur le mot;
@@ -725,8 +725,8 @@ m_FUSÉE;m_FUSÉE.wav;TORTUE;La fusée !;le mot très net, joyeux;
 am_FUSÉE;am_FUSÉE.wav;TORTUE;Ah, ça, c'est la fusée.;corrige avec douceur, l'accent sur le mot;
 em_FUSÉE;em_FUSÉE.wav;TORTUE;Tu as écrit : fusée ! Bravo !;fière, enthousiaste;
 tm_FUSÉE;tm_FUSÉE.wav;TORTUE;On va écrire : fusée !;donne envie, complice;
-s_fu;s_fu.wav;TORTUE;fu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : FU dans FUSÉE (la fusée). Même son que « fut »
-s_zé;s_zé.wav;TORTUE;zé.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : SÉE dans FUSÉE (la fusée)
+s_fu;s_fu.wav;TORTUE;fu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : FU dans FUSÉE (la fusée). Même son que « fût »
+s_zé;s_zé.wav;TORTUE;zé.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : SÉE dans FUSÉE (la fusée). Même son que « Z »
 m_LAPIN;m_LAPIN.wav;TORTUE;Le lapin !;le mot très net, joyeux;
 am_LAPIN;am_LAPIN.wav;TORTUE;Ah, ça, c'est le lapin.;corrige avec douceur, l'accent sur le mot;
 em_LAPIN;em_LAPIN.wav;TORTUE;Tu as écrit : lapin ! Bravo !;fière, enthousiaste;
@@ -741,7 +741,7 @@ m_MAISON;m_MAISON.wav;TORTUE;La maison !;le mot très net, joyeux;
 am_MAISON;am_MAISON.wav;TORTUE;Ah, ça, c'est la maison.;corrige avec douceur, l'accent sur le mot;
 em_MAISON;em_MAISON.wav;TORTUE;Tu as écrit : maison ! Bravo !;fière, enthousiaste;
 tm_MAISON;tm_MAISON.wav;TORTUE;On va écrire : maison !;donne envie, complice;
-s_mè;s_mè.wav;TORTUE;mè.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MAI dans MAISON (la maison)
+s_mè;s_mè.wav;TORTUE;mè.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MAI dans MAISON (la maison). Même son que « mais »
 s_son;s_son.wav;TORTUE;son.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : SON dans MAISON (la maison) ; SON dans POISSON (le poisson). Même son que « son »"
 m_BALLON;m_BALLON.wav;TORTUE;Le ballon !;le mot très net, joyeux;
 am_BALLON;am_BALLON.wav;TORTUE;Ah, ça, c'est le ballon.;corrige avec douceur, l'accent sur le mot;
@@ -758,7 +758,7 @@ am_ALGUE;am_ALGUE.wav;TORTUE;Ah, ça, c'est l'algue.;corrige avec douceur, l'acc
 em_ALGUE;em_ALGUE.wav;TORTUE;Tu as écrit : algue ! Bravo !;fière, enthousiaste;
 tm_ALGUE;tm_ALGUE.wav;TORTUE;On va écrire : algue !;donne envie, complice;
 s_al;s_al.wav;TORTUE;al.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : AL dans ALGUE (l'algue)
-s_gueu;s_gueu.wav;TORTUE;gueu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : GUE dans ALGUE (l'algue)
+s_gueu;s_gueu.wav;TORTUE;gueu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : GUE dans ALGUE (l'algue). Même son que « gueux »
 m_PHARE;m_PHARE.wav;TORTUE;Le phare !;le mot très net, joyeux;
 am_PHARE;am_PHARE.wav;TORTUE;Ah, ça, c'est le phare.;corrige avec douceur, l'accent sur le mot;
 em_PHARE;em_PHARE.wav;TORTUE;Tu as écrit : phare ! Bravo !;fière, enthousiaste;
@@ -769,23 +769,23 @@ am_GLACE;am_GLACE.wav;TORTUE;Ah, ça, c'est la glace.;corrige avec douceur, l'ac
 em_GLACE;em_GLACE.wav;TORTUE;Tu as écrit : glace ! Bravo !;fière, enthousiaste;
 tm_GLACE;tm_GLACE.wav;TORTUE;On va écrire : glace !;donne envie, complice;
 s_gla;s_gla.wav;TORTUE;gla.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : GLA dans GLACE (la glace)
-s_seu;s_seu.wav;TORTUE;seu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : CE dans GLACE (la glace) ; SE dans MORSE (le morse) ; CE dans CERISE (la cerise). Même son que « se »"
+s_seu;s_seu.wav;TORTUE;seu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : CE dans GLACE (la glace) ; SE dans MORSE (le morse) ; CE dans CERISE (la cerise). Même son que « ceux »"
 m_ANCRE;m_ANCRE.wav;TORTUE;L'ancre !;le mot très net, joyeux;
 am_ANCRE;am_ANCRE.wav;TORTUE;Ah, ça, c'est l'ancre.;corrige avec douceur, l'accent sur le mot;
 em_ANCRE;em_ANCRE.wav;TORTUE;Tu as écrit : ancre ! Bravo !;fière, enthousiaste;
 tm_ANCRE;tm_ANCRE.wav;TORTUE;On va écrire : ancre !;donne envie, complice;
-s_an;s_an.wav;TORTUE;an.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : AN dans ANCRE (l'ancre). Même son que « en »
-s_creu;s_creu.wav;TORTUE;creu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : CRE dans ANCRE (l'ancre) ; CRE dans CREVETTE (la crevette)"
+s_an;s_an.wav;TORTUE;an.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : AN dans ANCRE (l'ancre). Même son que « an »
+s_creu;s_creu.wav;TORTUE;creu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : CRE dans ANCRE (l'ancre) ; CRE dans CREVETTE (la crevette). Même son que « creux »"
 m_MORSE;m_MORSE.wav;TORTUE;Le morse !;le mot très net, joyeux;
 am_MORSE;am_MORSE.wav;TORTUE;Ah, ça, c'est le morse.;corrige avec douceur, l'accent sur le mot;
 em_MORSE;em_MORSE.wav;TORTUE;Tu as écrit : morse ! Bravo !;fière, enthousiaste;
 tm_MORSE;tm_MORSE.wav;TORTUE;On va écrire : morse !;donne envie, complice;
-s_mor;s_mor.wav;TORTUE;mor.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MOR dans MORSE (le morse)
+s_mor;s_mor.wav;TORTUE;mor.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MOR dans MORSE (le morse). Même son que « mort »
 m_MÉDUSE;m_MÉDUSE.wav;TORTUE;La méduse !;le mot très net, joyeux;
 am_MÉDUSE;am_MÉDUSE.wav;TORTUE;Ah, ça, c'est la méduse.;corrige avec douceur, l'accent sur le mot;
 em_MÉDUSE;em_MÉDUSE.wav;TORTUE;Tu as écrit : méduse ! Bravo !;fière, enthousiaste;
 tm_MÉDUSE;tm_MÉDUSE.wav;TORTUE;On va écrire : méduse !;donne envie, complice;
-s_mé;s_mé.wav;TORTUE;mé.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MÉ dans MÉDUSE (la méduse)
+s_mé;s_mé.wav;TORTUE;mé.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MÉ dans MÉDUSE (la méduse). Même son que « mes »
 s_du;s_du.wav;TORTUE;du.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : DU dans MÉDUSE (la méduse)
 s_zeu;s_zeu.wav;TORTUE;zeu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : SE dans MÉDUSE (la méduse) ; SE dans CERISE (la cerise) ; SE dans FRAISE (la fraise)"
 m_TOMATE;m_TOMATE.wav;TORTUE;La tomate !;le mot très net, joyeux;
@@ -808,7 +808,7 @@ m_ÉTOILE;m_ÉTOILE.wav;TORTUE;L'étoile !;le mot très net, joyeux;
 am_ÉTOILE;am_ÉTOILE.wav;TORTUE;Ah, ça, c'est l'étoile.;corrige avec douceur, l'accent sur le mot;
 em_ÉTOILE;em_ÉTOILE.wav;TORTUE;Tu as écrit : étoile ! Bravo !;fière, enthousiaste;
 tm_ÉTOILE;tm_ÉTOILE.wav;TORTUE;On va écrire : étoile !;donne envie, complice;
-s_é;s_é.wav;TORTUE;é.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : É dans ÉTOILE (l'étoile)
+s_é;s_é.wav;TORTUE;é.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : É dans ÉTOILE (l'étoile). Même son que « É »
 s_toi;s_toi.wav;TORTUE;toi.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : TOI dans ÉTOILE (l'étoile)
 m_REQUIN;m_REQUIN.wav;TORTUE;Le requin !;le mot très net, joyeux;
 am_REQUIN;am_REQUIN.wav;TORTUE;Ah, ça, c'est le requin.;corrige avec douceur, l'accent sur le mot;
@@ -837,7 +837,7 @@ am_CITRON;am_CITRON.wav;TORTUE;Ah, ça, c'est le citron.;corrige avec douceur, l
 em_CITRON;em_CITRON.wav;TORTUE;Tu as écrit : citron ! Bravo !;fière, enthousiaste;
 tm_CITRON;tm_CITRON.wav;TORTUE;On va écrire : citron !;donne envie, complice;
 s_si;s_si.wav;TORTUE;si.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : CI dans CITRON (le citron). Même son que « si »
-s_tron;s_tron.wav;TORTUE;tron.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : TRON dans CITRON (le citron)
+s_tron;s_tron.wav;TORTUE;tron.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : TRON dans CITRON (le citron). Même son que « tronc »
 m_BOUGIE;m_BOUGIE.wav;TORTUE;La bougie !;le mot très net, joyeux;
 am_BOUGIE;am_BOUGIE.wav;TORTUE;Ah, ça, c'est la bougie.;corrige avec douceur, l'accent sur le mot;
 em_BOUGIE;em_BOUGIE.wav;TORTUE;Tu as écrit : bougie ! Bravo !;fière, enthousiaste;
@@ -853,7 +853,7 @@ m_FRAISE;m_FRAISE.wav;TORTUE;La fraise !;le mot très net, joyeux;
 am_FRAISE;am_FRAISE.wav;TORTUE;Ah, ça, c'est la fraise.;corrige avec douceur, l'accent sur le mot;
 em_FRAISE;em_FRAISE.wav;TORTUE;Tu as écrit : fraise ! Bravo !;fière, enthousiaste;
 tm_FRAISE;tm_FRAISE.wav;TORTUE;On va écrire : fraise !;donne envie, complice;
-s_frè;s_frè.wav;TORTUE;frè.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : FRAI dans FRAISE (la fraise)
+s_frè;s_frè.wav;TORTUE;frè.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : FRAI dans FRAISE (la fraise). Même son que « frais »
 m_POULPE;m_POULPE.wav;TORTUE;Le poulpe !;le mot très net, joyeux;
 am_POULPE;am_POULPE.wav;TORTUE;Ah, ça, c'est le poulpe.;corrige avec douceur, l'accent sur le mot;
 em_POULPE;em_POULPE.wav;TORTUE;Tu as écrit : poulpe ! Bravo !;fière, enthousiaste;
@@ -881,7 +881,7 @@ am_COFFRE;am_COFFRE.wav;TORTUE;Ah, ça, c'est le coffre.;corrige avec douceur, l
 em_COFFRE;em_COFFRE.wav;TORTUE;Tu as écrit : coffre ! Bravo !;fière, enthousiaste;
 tm_COFFRE;tm_COFFRE.wav;TORTUE;On va écrire : coffre !;donne envie, complice;
 s_cof;s_cof.wav;TORTUE;cof.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : COF dans COFFRE (le coffre)
-s_freu;s_freu.wav;TORTUE;freu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : FRE dans COFFRE (le coffre)
+s_freu;s_freu.wav;TORTUE;freu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : FRE dans COFFRE (le coffre). Même son que « freux »
 m_LOUTRE;m_LOUTRE.wav;TORTUE;La loutre !;le mot très net, joyeux;
 am_LOUTRE;am_LOUTRE.wav;TORTUE;Ah, ça, c'est la loutre.;corrige avec douceur, l'accent sur le mot;
 em_LOUTRE;em_LOUTRE.wav;TORTUE;Tu as écrit : loutre ! Bravo !;fière, enthousiaste;
@@ -891,25 +891,25 @@ m_HOMARD;m_HOMARD.wav;TORTUE;Le homard !;le mot très net, joyeux;
 am_HOMARD;am_HOMARD.wav;TORTUE;Ah, ça, c'est le homard.;corrige avec douceur, l'accent sur le mot;
 em_HOMARD;em_HOMARD.wav;TORTUE;Tu as écrit : homard ! Bravo !;fière, enthousiaste;
 tm_HOMARD;tm_HOMARD.wav;TORTUE;On va écrire : homard !;donne envie, complice;
-s_o;s_o.wav;TORTUE;o.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : HO dans HOMARD (le homard)
-s_mar;s_mar.wav;TORTUE;mar.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : MARD dans HOMARD (le homard) ; MAR dans CALMAR (le calmar)"
+s_o;s_o.wav;TORTUE;o.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : HO dans HOMARD (le homard). Même son que « eau »
+s_mar;s_mar.wav;TORTUE;mar.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : MARD dans HOMARD (le homard) ; MAR dans CALMAR (le calmar). Même son que « mare »"
 m_OURSIN;m_OURSIN.wav;TORTUE;L'oursin !;le mot très net, joyeux;
 am_OURSIN;am_OURSIN.wav;TORTUE;Ah, ça, c'est l'oursin.;corrige avec douceur, l'accent sur le mot;
 em_OURSIN;em_OURSIN.wav;TORTUE;Tu as écrit : oursin ! Bravo !;fière, enthousiaste;
 tm_OURSIN;tm_OURSIN.wav;TORTUE;On va écrire : oursin !;donne envie, complice;
 s_our;s_our.wav;TORTUE;our.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : OUR dans OURSIN (l'oursin)
-s_sin;s_sin.wav;TORTUE;sin.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : SIN dans OURSIN (l'oursin)
+s_sin;s_sin.wav;TORTUE;sin.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : SIN dans OURSIN (l'oursin). Même son que « sain »
 m_PHOQUE;m_PHOQUE.wav;TORTUE;Le phoque !;le mot très net, joyeux;
 am_PHOQUE;am_PHOQUE.wav;TORTUE;Ah, ça, c'est le phoque.;corrige avec douceur, l'accent sur le mot;
 em_PHOQUE;em_PHOQUE.wav;TORTUE;Tu as écrit : phoque ! Bravo !;fière, enthousiaste;
 tm_PHOQUE;tm_PHOQUE.wav;TORTUE;On va écrire : phoque !;donne envie, complice;
 s_fo;s_fo.wav;TORTUE;fo.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : PHO dans PHOQUE (le phoque). Même son que « faux »
-s_queu;s_queu.wav;TORTUE;queu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : QUE dans PHOQUE (le phoque) ; QUE dans ORQUE (l'orque). Même son que « que »"
+s_queu;s_queu.wav;TORTUE;queu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : QUE dans PHOQUE (le phoque) ; QUE dans ORQUE (l'orque). Même son que « queue »"
 m_CALMAR;m_CALMAR.wav;TORTUE;Le calmar !;le mot très net, joyeux;
 am_CALMAR;am_CALMAR.wav;TORTUE;Ah, ça, c'est le calmar.;corrige avec douceur, l'accent sur le mot;
 em_CALMAR;em_CALMAR.wav;TORTUE;Tu as écrit : calmar ! Bravo !;fière, enthousiaste;
 tm_CALMAR;tm_CALMAR.wav;TORTUE;On va écrire : calmar !;donne envie, complice;
-s_cal;s_cal.wav;TORTUE;cal.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : CAL dans CALMAR (le calmar)
+s_cal;s_cal.wav;TORTUE;cal.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : CAL dans CALMAR (le calmar). Même son que « cale »
 m_ORQUE;m_ORQUE.wav;TORTUE;L'orque !;le mot très net, joyeux;
 am_ORQUE;am_ORQUE.wav;TORTUE;Ah, ça, c'est l'orque.;corrige avec douceur, l'accent sur le mot;
 em_ORQUE;em_ORQUE.wav;TORTUE;Tu as écrit : orque ! Bravo !;fière, enthousiaste;
@@ -940,13 +940,13 @@ m_BALEINE;m_BALEINE.wav;TORTUE;La baleine !;le mot très net, joyeux;
 am_BALEINE;am_BALEINE.wav;TORTUE;Ah, ça, c'est la baleine.;corrige avec douceur, l'accent sur le mot;
 em_BALEINE;em_BALEINE.wav;TORTUE;Tu as écrit : baleine ! Bravo !;fière, enthousiaste;
 tm_BALEINE;tm_BALEINE.wav;TORTUE;On va écrire : baleine !;donne envie, complice;
-s_lè;s_lè.wav;TORTUE;lè.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : LEI dans BALEINE (la baleine)
+s_lè;s_lè.wav;TORTUE;lè.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : LEI dans BALEINE (la baleine). Même son que « lait »
 m_PARASOL;m_PARASOL.wav;TORTUE;Le parasol !;le mot très net, joyeux;
 am_PARASOL;am_PARASOL.wav;TORTUE;Ah, ça, c'est le parasol.;corrige avec douceur, l'accent sur le mot;
 em_PARASOL;em_PARASOL.wav;TORTUE;Tu as écrit : parasol ! Bravo !;fière, enthousiaste;
 tm_PARASOL;tm_PARASOL.wav;TORTUE;On va écrire : parasol !;donne envie, complice;
 s_pa;s_pa.wav;TORTUE;pa.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : PA dans PARASOL (le parasol) ; PA dans PAPILLON (le papillon)"
-s_ra;s_ra.wav;TORTUE;ra.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : RA dans PARASOL (le parasol)
+s_ra;s_ra.wav;TORTUE;ra.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : RA dans PARASOL (le parasol). Même son que « rat »
 s_sol;s_sol.wav;TORTUE;sol.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : SOL dans PARASOL (le parasol)
 m_PALMIER;m_PALMIER.wav;TORTUE;Le palmier !;le mot très net, joyeux;
 am_PALMIER;am_PALMIER.wav;TORTUE;Ah, ça, c'est le palmier.;corrige avec douceur, l'accent sur le mot;
@@ -974,7 +974,7 @@ m_CREVETTE;m_CREVETTE.wav;TORTUE;La crevette !;le mot très net, joyeux;
 am_CREVETTE;am_CREVETTE.wav;TORTUE;Ah, ça, c'est la crevette.;corrige avec douceur, l'accent sur le mot;
 em_CREVETTE;em_CREVETTE.wav;TORTUE;Tu as écrit : crevette ! Bravo !;fière, enthousiaste;
 tm_CREVETTE;tm_CREVETTE.wav;TORTUE;On va écrire : crevette !;donne envie, complice;
-s_vè;s_vè.wav;TORTUE;vè.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : VET dans CREVETTE (la crevette)
+s_vè;s_vè.wav;TORTUE;vè.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : VET dans CREVETTE (la crevette). Même son que « vais »
 m_MANCHOT;m_MANCHOT.wav;TORTUE;Le manchot !;le mot très net, joyeux;
 am_MANCHOT;am_MANCHOT.wav;TORTUE;Ah, ça, c'est le manchot.;corrige avec douceur, l'accent sur le mot;
 em_MANCHOT;em_MANCHOT.wav;TORTUE;Tu as écrit : manchot ! Bravo !;fière, enthousiaste;

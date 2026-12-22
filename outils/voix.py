@@ -14,6 +14,7 @@ s = open(ICI + "/../donnees.js").read(); D = json.loads(s[s.index("=") + 1:].str
 TORTUE = ("e", 1, 1.12, 1)  # voix, timbre (plus grand = plus petite bouche), vitesse, hauteur
 VOIX = dict(e="unmute-prod-website/developpeuse-3.wav", f="unmute-prod-website/fabieng-enhanced-v2.wav")
 MELODIE = 1.5  # 1 = telle que le modèle la dit
+MP3 = "-ar 24000 -b:a 48k -write_xing 0 -id3v2_version 0 -f mp3".split()
 C = {}  # clé -> (banque, texte, voix, timbre, vitesse, hauteur)
 def c(b, k, t, v=TORTUE): C[k] = (b, t, *v)
 
@@ -53,7 +54,7 @@ for m, (nom, _, son) in D["mots"].items():
 N = lambda t: re.sub("[^a-z0-9]", "", unicodedata.normalize("NFD", t.lower().replace("œ", "oe")).encode("ascii", "ignore").decode())
 
 # phrases que la voix articule mal : on les tourne autrement
-for k, t in {"n20": "Voilà le vingt !", "n21": "Voilà le vingt et un !", "n29": "Et vingt-neuf !", "cn20": "Trouve le vingt !", "cn90": "Cherche le quatre-vingt-dix !", "cn99": "Cherche le quatre-vingt-dix-neuf !", "bravo9": "Youpi, bravo !", "decollage": "Et zéro ! Décollage !",
+for k, t in {"n1": "Et un !", "n20": "Voilà le vingt !", "n21": "Voilà le vingt et un !", "n29": "Et vingt-neuf !", "cn20": "Trouve le vingt !", "cn90": "Cherche le quatre-vingt-dix !", "cn99": "Cherche le quatre-vingt-dix-neuf !", "bravo9": "Youpi, bravo !", "decollage": "Et zéro ! Décollage !",
              "tm_SEAU": "On va écrire le mot seau !", "tm_LAPIN": "On va écrire le mot lapin !", "m_RAIE": "Voici la raie !", "an63": "Non, ça, c'est le soixante-trois.", "ou_RAIE": "Oh ! Où est passée la raie ?",
              "cent": "Tu as compté jusqu'à cent ! Voilà cent bébés tortues dans la mer, grâce à toi ! Bravo, Juline !"}.items(): C[k] = (C[k][0], t, *C[k][2:])
 
@@ -61,7 +62,7 @@ for k, t in {"n20": "Voilà le vingt !", "n21": "Voilà le vingt et un !", "n29"
 for k, t in D["neutres"].items(): C["_" + k] = ("a", t, *C[k][2:])
 
 # syllabes : un vrai mot qui se prononce pareil est bien mieux dit que la syllabe seule
-DIT = dict(pin="pain", quin="quint", can="camp", man="ment", an="en", fo="faux", cho="chaud", to="tôt", bo="beau", do="dos", lo="l'eau", ro="rôt", mo="mot", vé="V", pé="P", té="T", né="né", son="son", mi="mi", li="lit", pi="pie", lu="lu", tu="tu", rou="roue", mou="mou", teu="te", queu="queue", neu="nœud", leu="le", seu="ceux", reu="re",
+DIT = dict(pin="pain", quin="quint", can="camp", man="ment", an="an", fo="faux", cho="chaud", to="tôt", bo="beau", do="dos", lo="lot", ro="rôt", mo="mot", vé="V", pé="P", té="T", né="né", son="son", mi="mi", li="lit", pi="pie", lu="lu", tu="tu", rou="roue", mou="mou", teu="te", queu="queue", neu="nœud", leu="le", seu="ceux", reu="re",
     lion="lion", ours="ours", po="peau", va="va", fu="fût", sa="ça", ca="cas", bou="boue", si="si", sou="sous", go="go", ni="nid", a="ah", i="I", o="eau", é="É", ra="rat", mé="mes", sin="sain", meu="meuh", gueu="gueux", freu="freux", creu="creux", beu="bœufs", tron="tronc", zé="Z", frè="frais", mè="mais", lè="lait", vè="vais", mor="mort", tor="tort", mar="mare", cal="cale", raie="raie", pel="pelle")
 def variante(k, t, e):  # autres ponctuations et graphies d'une prise à l'autre
     if k.startswith("s_"): return DIT.get(k[2:], k[2:]).capitalize() + [".", " !"][e % 2]
@@ -102,7 +103,8 @@ def dit(prises, nombre, cles, porte=False):
     from moshi.run_tts import main
     sys.argv = ["tts", "--device", "cuda" if torch.cuda.is_available() else "cpu", "--batch-size", "48", "--only-wav", "--temp", "0.8", "--out-folder", prises, f"{prises}/liste.jsonl"]; main()
 
-def choisit(prises_, whisper, cache, cles, n=4):
+def choisit(prises_, whisper, cache, cles, n=4):  # « clé@3 » impose la prise 3
+    impose = {c.split("@")[0]: c for c in cles if "@" in c}; cles = [c.split("@")[0] for c in cles]
     import numpy as np, torch, librosa, pyworld as pw, sherpa_onnx as S, espeakng_loader as E
     from phonemizer.backend.espeak.wrapper import EspeakWrapper as W; W.set_library(E.get_library_path()); W.set_data_path(E.get_data_path())
     from phonemizer import phonemize; from transformers import Wav2Vec2ForCTC; from huggingface_hub import hf_hub_download as hf
@@ -121,14 +123,14 @@ def choisit(prises_, whisper, cache, cles, n=4):
         x = np.concatenate([np.zeros(3200, np.float32), x, np.zeros(4800, np.float32)]); x = (x - x.mean()) / (x.std() + 1e-7)
         with torch.no_grad(): r = M(torch.tensor(x)[None].to(torch.bfloat16)).logits[0].argmax(-1).tolist()
         return "".join(voc[a] for a, b in zip(r, [None] + r) if a != b and not voc[a].startswith("<"))
-    for k in [k for k in C if (k in cles if cles else not os.path.exists(f"{cache}/{k}.mp3")) and os.path.exists(f"{prises_}/{k}@0.wav")][i::n]:
+    for k in [k for k in C if (k in cles if cles else not os.path.exists(f"{cache}/{k}.mp3")) and glob.glob(f"{prises_}/{glob.escape(k)}@*.wav")][i::n]:
         f = f"{cache}/{k}.mp3"
         b, t, _, timbre, vit, h = C[k]; attendu = {N(t)}; prises = []
         if k.startswith("s_") and k[2:] in DIT: attendu.add(N(DIT[k[2:]]))
         for q, d in num.items():
             if N(t).endswith(q) and re.match(r"(n|cn|an|nid)\d+$", k) and d == re.sub(r"\D", "", k): attendu.add(N(t)[:-len(q)] + d)
         voulu = simple(phonemize([DIT.get(k[2:], t) if k.startswith("s_") else t], language="fr-fr", backend="espeak", strip=True)[0])
-        for w in sorted(glob.glob(f"{prises_}/{glob.escape(k)}@*.wav")):
+        for w in sorted(glob.glob(f"{prises_}/{glob.escape(impose.get(k, k + '@'))}{'' if k in impose else '*'}.wav")):
             x, sr = librosa.load(w, sr=None); x, _ = librosa.effects.trim(x, top_db=38, frame_length=1024, hop_length=256)
             if "@p" in w: x = fin(x, sr, librosa, np)
             if len(x) < sr // 6: continue
@@ -144,12 +146,21 @@ def choisit(prises_, whisper, cache, cles, n=4):
             if .4 * q + .6 * r[0] > best[0] + .02: best = (.4 * q + .6 * r[0], q, lu, r)
             if q >= .95: break
         haut, q, lu, (p, vie, ph, z, f0, tt, v, m, u, _) = best
+        sec = lambda: subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", f"atempo={max(1, vit)},adelay=25,apad=pad_dur=0.09,loudnorm=I=-17:TP=-1.5", *MP3, f], input=z.astype(np.float32).tobytes(), check=True)
+        def relit():
+            y = librosa.load(f, sr=16000)[0]; return difflib.SequenceMatcher(None, simple(sons(y)), voulu, autojunk=False).ratio()
+        if k.startswith("s_"): sec(); print(f"{haut:.2f}|{k}|{t}|{lu.strip()}|{q:.2f}|{p:.2f}|{vie:.1f}|{len(prises)}|{ph}|{voulu}|brut", flush=True); continue  # amplifier la mélodie abîme les sons très courts
         sp = pw.cheaptrick(z, f0, tt, sr); ap = pw.d4c(z, f0, tt, sr); F = f0.copy(); F[v] = h * m * 2 ** (np.clip(np.where(u > 0, u * MELODIE, u * (1 + (MELODIE - 1) * .6)), -9, 12) / 12)
         if timbre != 1:  # déplace les résonances : une bouche plus petite ou plus grande
             c0 = np.arange(sp.shape[1]); sp = np.exp(np.array([np.interp(c0 / timbre, c0, l) for l in np.log(sp)])).copy(order="C"); ap = np.array([np.interp(c0 / timbre, c0, l) for l in ap]).copy(order="C")
         x = pw.synthesize(F, sp, ap, sr, 5 / vit)
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", "adelay=25,apad=pad_dur=0.09,loudnorm=I=-17:TP=-1.5", "-ar", "24000", "-b:a", "48k", "-write_xing", "0", "-id3v2_version", "0", "-f", "mp3", f], input=x.astype(np.float32).tobytes(), check=True)
-        print(f"{haut:.2f}|{k}|{t}|{lu.strip()}|{q:.2f}|{p:.2f}|{vie:.1f}|{len(prises)}|{ph}|{voulu}", flush=True)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", "adelay=25,apad=pad_dur=0.09,loudnorm=I=-17:TP=-1.5", *MP3, f], input=x.astype(np.float32).tobytes(), check=True)
+        apres = relit()
+        if timbre == 1 and h == 1 and apres < p - .04:  # la mélodie amplifiée a flouté les sons : on garde la prise d'origine si elle est plus nette
+            m1 = open(f, "rb").read(); sec()
+            if relit() <= apres: open(f, "wb").write(m1)
+            else: apres = -apres
+        print(f"{haut:.2f}|{k}|{t}|{lu.strip()}|{q:.2f}|{p:.2f}|{vie:.1f}|{len(prises)}|{ph}|{voulu}|{apres:.2f}", flush=True)
 
 def assemble(cache, jeu):
     idx = {}; data = {}
