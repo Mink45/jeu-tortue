@@ -1,0 +1,71 @@
+/* Anecdotes des amis ajoutés dans amis2.js : une boucle de 8 s, transform et opacity seulement */
+.anecdote[class*="ab-"] [class*="ab-"]{transform-box:fill-box;transform-origin:center}
+.anecdote .ab-algue,.anecdote .ab-kelp,.anecdote .ab-ancre{transform-origin:50% 100%}
+.ab-algue,.ab-kelp{animation:ab-algue 4s ease-in-out infinite alternate}@keyframes ab-algue{from{transform:skewX(-4deg)}to{transform:skewX(5deg)}}
+.ab-flots{animation:ab-flots 4s ease-in-out infinite alternate}@keyframes ab-flots{from{transform:translateX(-18px)}to{transform:translate(18px,3px)}}
+.ab-calme{animation:ab-calme 4s ease-in-out infinite alternate}@keyframes ab-calme{to{transform:translateY(7px)}}
+.ab-eclat{animation:ab-eclat 8s infinite backwards}.ab-e1{animation-delay:.8s}.ab-e2{animation-delay:2.3s}.ab-e3{animation-delay:4s}.ab-e4{animation-delay:5.3s}
+@keyframes ab-eclat{0%,8%,30%,100%{opacity:0;transform:scale(.2)}16%,22%{opacity:1;transform:scale(1.15)}}
+.ab-neuf{animation:ab-neuf 8s infinite}@keyframes ab-neuf{0%,55%,97%,100%{opacity:0;transform:scale(.2)}62%,78%{opacity:1;transform:scale(1.2)}70%,88%{opacity:.7;transform:scale(.8)}}
+.ab-coeur{animation:ab-coeur 1.6s ease-in-out infinite}@keyframes ab-coeur{50%{transform:scale(1.2)}}
+
+.ab-sort{animation:ab-sort 8s ease-in-out infinite}@keyframes ab-sort{0%{transform:translate(10px,-8px) scale(.82);opacity:1}6%{transform:translate(4px,-8px) scale(.82) rotate(-6deg)}12%{transform:translate(16px,-8px) scale(.82) rotate(6deg)}18%{transform:translate(8px,-8px) scale(.82) rotate(-6deg)}26%{transform:translate(20px,-16px) scale(.82)}50%{transform:translate(250px,-40px) scale(.95) rotate(8deg)}62%,94%{transform:translate(256px,-26px) scale(1.36);opacity:1}98%{transform:translate(256px,-26px) scale(1.36);opacity:0}99%{transform:translate(10px,-8px) scale(.82);opacity:0}100%{transform:translate(10px,-8px) scale(.82);opacity:1}}
+.ab-mue{animation:ab-mue 8s infinite}@keyframes ab-mue{0%,26%,100%{transform:none}32%{transform:rotate(-5deg)}40%,95%{transform:rotate(-3deg) translateY(4px)}}
+
+.ab-brosse{animation:ab-brosse 8s ease-in-out infinite}@keyframes ab-brosse{0%,100%{transform:translate(8px,-46px)}6%{transform:translate(-26px,-40px)}12%{transform:translate(6px,-50px)}18%{transform:translate(-30px,-40px)}30%{transform:translate(-6px,-46px)}36%{transform:translate(-34px,-40px)}46%{transform:translate(0,36px)}54%{transform:translate(-32px,42px)}60%{transform:translate(0,34px)}66%{transform:translate(-34px,42px)}74%{transform:translate(0,40px)}84%{transform:translate(30px,-6px) rotate(-6deg)}92%{transform:translate(30px,-16px) rotate(6deg)}}
+.ab-sale{animation:ab-sale 8s infinite}@keyframes ab-sale{0%,12%,99.5%,100%{opacity:1}16%,99%{opacity:0}}.ab-s1,.ab-s2{animation-name:ab-sale1}@keyframes ab-sale1{0%,28%,99.5%,100%{opacity:1}34%,99%{opacity:0}}.ab-s3,.ab-s4{animation-name:ab-sale2}@keyframes ab-sale2{0%,58%,99.5%,100%{opacity:1}66%,99%{opacity:0}}
+
+.ab-dessus{animation:ab-dessus 8s ease-in-out infinite}@keyframes ab-dessus{0%,100%{transform:none}10%{transform:rotate(-14deg)}22%{transform:rotate(16deg) translateY(-8px)}34%{transform:none}70%{transform:translateY(6px)}}
+.ab-fleche{animation:ab-fleche 8s infinite}@keyframes ab-fleche{0%,100%{opacity:.9;transform:none}20%{opacity:1;transform:translateX(12px)}40%{transform:none}}
+.ab-dessous{animation:ab-dessous 8s ease-in-out infinite}@keyframes ab-dessous{0%,100%{transform:none}14%{transform:scaleX(.06)}28%,90%{transform:none}}
+.anecdote .ab-dent{transform-origin:50% 0;animation:ab-dent 2s ease-in-out infinite}@keyframes ab-dent{50%{transform:scaleY(.5)}}
+.ab-ch{animation:ab-ch 8s infinite backwards}@keyframes ab-ch{0%,30%{opacity:0;transform:scale(.2)}35%{opacity:1;transform:scale(1.3)}39%,82%{opacity:1;transform:none}86%,100%{opacity:0;transform:none}}.ab-c1{animation-delay:.4s}.ab-c2{animation-delay:.8s}.ab-c3{animation-delay:1.2s}.ab-c4{animation-delay:1.6s}
+
+.ab-crabe{animation:ab-crabe 8s ease-in-out infinite}@keyframes ab-crabe{0%,12%{transform:none;opacity:1}16%{transform:translateX(6px)}26%{transform:translate(50px,-12px)}34%{transform:translate(110px,0)}42%{transform:translate(170px,-12px)}50%{transform:translate(236px,0)}58%{transform:translate(286px,-10px)}64%,95%{transform:translateX(298px);opacity:1}98%{transform:translateX(298px);opacity:0}98.5%{transform:none;opacity:0}100%{transform:none;opacity:1}}
+.ab-petite{animation:ab-petite 8s infinite}@keyframes ab-petite{0%,14%,100%{transform:none}20%{transform:rotate(-10deg)}26%,96%{transform:rotate(-4deg)}}
+.ab-grande{animation:ab-grande 8s ease-in-out infinite}@keyframes ab-grande{0%,62%{transform:none}68%{transform:translateY(-9px) rotate(-3deg)}74%{transform:none}80%{transform:translateY(-6px)}86%,100%{transform:none}}
+
+.ab-dort{animation:ab-dort 3.5s ease-in-out infinite alternate}@keyframes ab-dort{from{transform:translateY(-5px) rotate(-1.5deg)}to{transform:translateY(11px) rotate(2deg)}}
+.ab-souffle{animation:ab-souffle 6s linear infinite}.ab-b1{animation-delay:-2s}.ab-b2{animation-delay:-4s}@keyframes ab-souffle{0%{opacity:0;transform:translate(-14px,44px) scale(.3)}20%,80%{opacity:1}100%{opacity:0;transform:translate(16px,-34px) scale(1.1)}}
+
+.ab-grimpe{animation:ab-grimpe 8s ease-in-out infinite}@keyframes ab-grimpe{0%{transform:translateY(78px)}8%{transform:translateY(80px) rotate(-3deg)}18%{transform:translateY(64px) rotate(3deg)}28%{transform:translateY(68px) rotate(-3deg)}40%{transform:translateY(32px) rotate(3deg)}50%{transform:translateY(36px) rotate(-3deg)}62%{transform:translateY(-6px)}68%,90%{transform:none}100%{transform:translateY(78px)}}
+.ab-prise{animation:ab-prise 8s infinite}@keyframes ab-prise{0%,52%{opacity:1}62%,94%{opacity:0}100%{opacity:1}}
+.ab-gouttes{animation:ab-gouttes 1.6s ease-out infinite}@keyframes ab-gouttes{from{opacity:1;transform:scale(.8) translateY(14px)}to{opacity:0;transform:scale(1.15) translateY(-10px)}}
+
+.anecdote .ab-couve{transform-origin:50% 100%;animation:ab-couve 2s ease-in-out infinite alternate}@keyframes ab-couve{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.ab-nage{animation:ab-nage 4s cubic-bezier(.4,0,.6,1) infinite;animation-delay:-1.6s}@keyframes ab-nage{0%{transform:translate(-420px,14px)}50%{transform:translate(90px,-14px)}100%{transform:translate(600px,10px)}}
+
+.ab-tape1,.ab-tape2{animation:ab-tape 8s linear infinite}.ab-tape2{animation-delay:-.4s}@keyframes ab-tape{0%,10%,20%,30%,40%,50%,100%{transform:none}5%,15%,25%,35%,45%{transform:translateY(-20px)}}
+.ab-ondes{animation:ab-ondes .8s ease-out infinite}@keyframes ab-ondes{from{opacity:1;transform:scale(.8)}to{opacity:0;transform:scale(1.2)}}
+.ab-ver{animation:ab-ver 8s ease-in-out infinite}@keyframes ab-ver{0%,100%{transform:translateY(64px)}22%{transform:translateY(60px)}38%{transform:translateY(34px)}46%{transform:translateY(44px)}58%,84%{transform:none}70%{transform:translateY(4px) rotate(-4deg)}94%{transform:translateY(64px)}}
+.anecdote .ab-regarde{transform-origin:45% 90%;animation:ab-regarde 8s ease-in-out infinite}@keyframes ab-regarde{0%,50%,100%{transform:none}5%,25%,45%{transform:translateY(-5px)}15%,35%{transform:translateY(-3px)}62%,84%{transform:rotate(9deg)}}
+
+.anecdote .ab-plonge{transform-origin:20% 90%;animation:ab-plonge 8s ease-in-out infinite}@keyframes ab-plonge{0%,100%{transform:none}12%{transform:rotate(7deg)}24%,60%{transform:none}72%{transform:rotate(-5deg)}}
+.anecdote .ab-poche{transform-origin:50% 0;animation:ab-poche 8s ease-in-out infinite}@keyframes ab-poche{0%,100%{transform:none}24%{transform:scaleY(1.05)}48%{transform:scaleY(1.18)}80%{transform:scaleY(1.15)}}
+.ab-f1,.ab-f3{animation:ab-fr 2.4s ease-in-out infinite alternate}.ab-f2{animation:ab-fr 2s ease-in-out infinite alternate-reverse}@keyframes ab-fr{from{transform:translate(-4px,4px) rotate(-6deg)}to{transform:translate(5px,-3px) rotate(6deg)}}
+.ab-saute1,.ab-saute2{animation:ab-saut 8s infinite backwards}.ab-saute2{animation-delay:2s}@keyframes ab-saut{0%{transform:translateY(110px);opacity:1}8%{transform:translate(-20px,40px) rotate(30deg)}18%{transform:translate(-90px,-120px) rotate(10deg)}26%{transform:translate(-140px,-130px) rotate(-30deg);opacity:1}32%,100%{transform:translate(-150px,-70px) rotate(-50deg) scale(.7);opacity:0}}
+
+.ab-berce{animation:ab-berce 4s ease-in-out infinite alternate}@keyframes ab-berce{from{transform:translate(-4px,5px) rotate(-1.5deg)}to{transform:translate(5px,-5px) rotate(1.5deg)}}
+.ab-ancre{animation:ab-ancre 4s ease-in-out infinite alternate}@keyframes ab-ancre{from{transform:skewX(1.5deg) scaleY(.98)}to{transform:skewX(-2deg) scaleY(1.02)}}
+.ab-passe{animation:ab-passe 8s linear infinite}@keyframes ab-passe{0%{transform:translate(250px,0) rotate(0)}25%{transform:translate(110px,-10px) rotate(-90deg)}50%{transform:translate(-60px,0) rotate(-180deg)}75%{transform:translate(-220px,-10px) rotate(-270deg)}95%,100%{transform:translate(-400px,0) rotate(-350deg)}}
+
+.anecdote.ab-narval .ab-defense{transform-origin:0 100%;animation:ab-pousse 8s ease-in-out infinite}@keyframes ab-pousse{0%,4%{transform:scale(.36)}50%,92%{transform:none}100%{transform:scale(.36)}}
+.anecdote .ab-quenotte{transform-origin:50% 0;animation:ab-quenotte 8s ease-in-out infinite}@keyframes ab-quenotte{0%,4%{transform:scale(.6)}50%,92%{transform:none}70%{transform:scale(1.08)}100%{transform:scale(.6)}}
+.ab-lien circle{animation:ab-lien 1.6s infinite}.ab-lien circle:nth-child(2n){animation-delay:.4s}@keyframes ab-lien{50%{opacity:.3}}
+
+.ab-bond{animation:ab-bond 4s cubic-bezier(.45,0,.55,1) infinite;animation-delay:-2s}@keyframes ab-bond{0%,100%{transform:translate(-46px,230px) rotate(-34deg)}50%{transform:none}96%{transform:translate(46px,230px) rotate(34deg)}98%{transform:translate(0,280px)}}
+.ab-ecl{animation:ab-ecl 4s ease-out infinite}@keyframes ab-ecl{0%,40%{opacity:0;transform:translateY(20px)}55%{opacity:1;transform:none}75%,100%{opacity:0;transform:translateY(-24px)}}
+
+.ab-requin{animation:ab-requin 8s ease-in-out infinite}@keyframes ab-requin{0%,100%{transform:translateX(-110px)}30%{transform:translateX(26px)}38%{transform:translateX(-10px) rotate(-7deg)}62%{transform:translateX(-46px) rotate(-3deg)}85%{transform:translateX(-130px)}}
+.ab-gorgee{animation:ab-gorgee 8s ease-in infinite}@keyframes ab-gorgee{0%,12%,34%,100%{opacity:0;transform:translateX(-14px)}17%{opacity:1;transform:translateX(-6px)}28%{opacity:1;transform:translateX(44px) scale(.6)}31%{opacity:0;transform:translateX(60px) scale(.3)}}
+.ab-mince{animation:ab-mince 8s infinite}@keyframes ab-mince{0%,22%{opacity:1;transform:none}26%{opacity:1;transform:translateX(5px) rotate(4deg)}32%{opacity:1;transform:scale(1.15)}34%,95%{opacity:0;transform:scale(1.25)}98%,100%{opacity:1;transform:none}}
+.ab-gros{animation:ab-gros 8s infinite}@keyframes ab-gros{0%,31%{opacity:0;transform:scale(.45)}33%{opacity:1;transform:scale(.65)}38%{transform:scale(1.14)}42%{transform:scale(.96)}46%,90%{opacity:1;transform:none}96%{opacity:1;transform:scale(.5)}98%,100%{opacity:0;transform:scale(.45)}}
+.ab-pouf{animation:ab-pouf 8s infinite}@keyframes ab-pouf{0%,33%,52%,100%{opacity:0;transform:scale(.6)}38%{opacity:1;transform:scale(1)}48%{opacity:.4;transform:scale(1.12)}}
+
+.ab-file{animation:ab-file 8s ease-in infinite}@keyframes ab-file{0%{transform:translateX(-120px)}14%{transform:translateX(-134px) scaleX(.9)}22%{transform:translateX(-126px) scaleX(.86)}44%{transform:translateX(20px) scaleX(1.08)}70%{transform:translateX(70px)}92%{transform:translateX(420px);opacity:1}93%{opacity:0}94%{transform:translateX(-320px);opacity:0}96%{transform:translateX(-160px);opacity:0}100%{transform:translateX(-120px);opacity:1}}
+.ab-encre{animation:ab-encre 8s ease-out infinite}@keyframes ab-encre{0%{opacity:0;transform:scale(.2)}14%{opacity:0;transform:scale(.2)}20%{opacity:.95;transform:scale(.35)}40%{opacity:.95;transform:scale(1)}80%{opacity:.8;transform:scale(1.12)}94%,100%{opacity:0;transform:scale(1.2)}}
+.ab-encre>circle{animation:ab-coeur 3s ease-in-out infinite}.ab-encre>.ab-n1{animation-delay:-1s}.ab-encre>.ab-n2{animation-delay:-2s}
+.ab-curieux{animation:ab-curieux 8s ease-in-out infinite}@keyframes ab-curieux{0%,100%{transform:translateX(-60px)}22%{transform:translateX(6px)}40%{transform:translateX(-24px) rotate(-8deg)}75%{transform:translateX(-40px)}}
+
+@media(prefers-reduced-motion:reduce){.anecdote[class*="ab-"],.anecdote[class*="ab-"] *{animation:none!important}
+ .ab-sort{transform:translate(256px,-26px) scale(1.36)}.ab-sale,.ab-mince,.ab-gorgee{opacity:0}.ab-crabe{transform:translateX(298px)}.ab-grimpe{transform:translateY(50px)}.ab-requin{transform:translateX(-46px)}.ab-curieux{transform:translateX(-30px)}.ab-saute1{transform:translate(-60px,-80px)}.ab-saute2{transform:translateY(-20px)}.ab-passe{transform:translateX(240px)}}
