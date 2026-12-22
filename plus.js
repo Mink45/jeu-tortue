@@ -19,8 +19,12 @@ function lagon(salut) {
   if (etat.amis) touche($("#album"), () => { son.pop(); album(); });
   touche($(".heros"), () => { son.pop(); const x = $(".heros .tortue"); x.classList.remove("saute"); void x.clientWidth; x.classList.add("saute"); dire(un("r")); });
   dire(...(salut ? [salut] : []), un("menu"));
-  const p = $("#parents"); let m;
-  p.addEventListener("pointerdown", () => { p.classList.add("tient"); m = v.apres(parents, 1200); });
+  const p = $("#parents"); let m, bulle;
+  p.addEventListener("pointerup", () => { // toucher trop court : on explique le geste
+    if (!p.classList.contains("tient") || $(".papiers")) return;
+    $(".aide-parents")?.remove(); clearTimeout(bulle); p.insertAdjacentHTML("afterend", `<div class="aide-parents" role="status">Pour les parents : gardez le doigt appuyé</div>`); bulle = v.apres(() => $(".aide-parents")?.remove(), 4000);
+  });
+  p.addEventListener("pointerdown", () => { p.classList.add("tient"); m = v.apres(() => { $(".aide-parents")?.remove(); parents(); }, 1200); });
   for (const e of ["pointerup", "pointerleave", "pointercancel"]) p.addEventListener(e, () => { clearTimeout(m); p.classList.remove("tient"); });
 }
 function dodo() {
