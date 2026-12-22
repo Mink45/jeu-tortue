@@ -1,5 +1,6 @@
 """Fabrique les voix du jeu à partir de donnees.js.
   python3 voix.py dit dossier_prises nombre [clé…]                    -> enregistre plusieurs prises de chaque phrase
+  python3 voix.py porte dossier_prises nombre clé…                    -> pareil pour des sons très courts, dits au bout d'une phrase puis découpés
   python3 voix.py choisit dossier_prises whisper dossier_cache [clé…] -> garde la meilleure prise et l'anime
   python3 voix.py assemble dossier_cache dossier_jeu                  -> écrit voix-*.mp3 et voix.json
   python3 voix.py dossier dossier_kit                                 -> prépare la liste des phrases pour un autre studio ou un autre agent (voir voix-kit/CONSIGNES.md)
@@ -60,13 +61,27 @@ for k, t in {"n20": "Voilà le vingt !", "n21": "Voilà le vingt et un !", "n29"
 for k, t in D["neutres"].items(): C["_" + k] = ("a", t, *C[k][2:])
 
 # syllabes : un vrai mot qui se prononce pareil est bien mieux dit que la syllabe seule
-DIT = dict(pin="pain", quin="quint", can="camp", man="ment", an="en", fo="faux", cho="chaud", to="tôt", bo="beau", do="dos", lo="l'eau", ro="rôt", mo="mot", vé="V", pé="P", té="T", né="né", son="son", mi="mi", li="lit", pi="pie", lu="lu", tu="tu", rou="roue", mou="mou", teu="te", queu="que", neu="ne", leu="le", seu="se", reu="re", lion="lion", ours="ours", po="peau", va="va", fu="fut", sa="ça", ca="cas", bou="boue", si="si", sou="sous", go="go", ni="nid", a="ah", i="hi")
+DIT = dict(pin="pain", quin="quint", can="camp", man="ment", an="en", fo="faux", cho="chaud", to="tôt", bo="beau", do="dos", lo="l'eau", ro="rôt", mo="mot", vé="V", pé="P", té="T", né="né", son="son", mi="mi", li="lit", pi="pie", lu="lu", tu="tu", rou="roue", mou="mou", teu="te", queu="queue", neu="nœud", leu="le", seu="ceux", reu="re",
+    lion="lion", ours="ours", po="peau", va="va", fu="fût", sa="ça", ca="cas", bou="boue", si="si", sou="sous", go="go", ni="nid", a="ah", i="I", o="eau", é="É", ra="rat", mé="mes", sin="sain", meu="meuh", gueu="gueux", freu="freux", creu="creux", beu="bœufs", tron="tronc", zé="Z", frè="frais", mè="mais", lè="lait", vè="vais", mor="mort", tor="tort", mar="mare", cal="cale", raie="raie", pel="pelle")
 def variante(k, t, e):  # autres ponctuations et graphies d'une prise à l'autre
     if k.startswith("s_"): return DIT.get(k[2:], k[2:]).capitalize() + [".", " !"][e % 2]
     t = t.replace("…", [".", ","][e % 2] if e % 4 > 1 else "…").replace(" :", ",")
     return t[:-2] + "." if e % 3 == 2 and t.endswith(" !") and len(t) < 40 else t
 
-def dit(prises, nombre, cles):
+# un son très court est mieux dit au bout d'une phrase : on enregistre la phrase entière (prises « clé@pN »), puis on ne garde que la fin
+PORTE = ["Écoute bien… {} !", "Et maintenant, on dit… {}.", "Répète après moi : {} !", "Alors, c'est… {} !"]
+def fin(x, sr, librosa, np):
+    e = librosa.feature.rms(y=x, frame_length=512, hop_length=128)[0]; bas = e < e.max() * .035; n = len(bas); i = n - 1
+    while i > 0:  # dernier silence d'au moins 80 ms suivi d'au moins 150 ms de voix
+        if bas[i]:
+            a = i
+            while a > 0 and bas[a - 1]: a -= 1
+            if (i - a) * 128 / sr >= .08 and (n - i) * 128 / sr >= .15 and a > n * .25: return x[max(0, i * 128 - sr // 50):]
+            i = a
+        i -= 1
+    return x[:0]
+
+def dit(prises, nombre, cles, porte=False):
     import torch, moshi.modules.transformer as T; lent = T.RingKVCache.complete
     def complete(self, k, v, m):  # même calcul, sans recopier tout l'historique à chaque pas : vingt fois plus rapide sur processeur
         p, n = int(self.end_offset[0]), k.shape[2]
@@ -77,7 +92,11 @@ def dit(prises, nombre, cles):
     os.makedirs(prises, exist_ok=True); L = []
     for k, (b, t, v, *_) in C.items():
         if cles and k not in cles: continue
-        d = len(glob.glob(f"{prises}/{glob.escape(k)}@*.wav"))
+        d = len(glob.glob(f"{prises}/{glob.escape(k)}@{'p' if porte else '[0-9]'}*.wav"))
+        if porte:
+            m = DIT.get(k[2:], k[2:]) if k.startswith("s_") else t[0].lower() + t[1:].rstrip(" !.")
+            for e in range(d, d + nombre): L.append(dict(turns=[PORTE[e % 4].format(m)], voices=[VOIX[v]], id=f"{k}@p{e}"))
+            continue
         for e in range(d, d + nombre if cles else nombre): L.append(dict(turns=[variante(k, t, e)], voices=[VOIX[v]], id=f"{k}@{e}"))
     L.sort(key=lambda l: len(l["turns"][0])); open(f"{prises}/liste.jsonl", "w").write("".join(json.dumps(l, ensure_ascii=False) + "\n" for l in L)); print(len(L), "prises", flush=True)
     from moshi.run_tts import main
@@ -111,6 +130,7 @@ def choisit(prises_, whisper, cache, cles, n=4):
         voulu = simple(phonemize([DIT.get(k[2:], t) if k.startswith("s_") else t], language="fr-fr", backend="espeak", strip=True)[0])
         for w in sorted(glob.glob(f"{prises_}/{glob.escape(k)}@*.wav")):
             x, sr = librosa.load(w, sr=None); x, _ = librosa.effects.trim(x, top_db=38, frame_length=1024, hop_length=256)
+            if "@p" in w: x = fin(x, sr, librosa, np)
             if len(x) < sr // 6: continue
             y = librosa.resample(x, orig_sr=sr, target_sr=16000); ph = sons(y)
             p = difflib.SequenceMatcher(None, simple(ph), voulu, autojunk=False).ratio()
@@ -186,5 +206,5 @@ if __name__ == "__main__":
     elif a[0] == "liste": print(len(C)); [print(k, *v) for k, v in C.items()]
     elif a[0] == "dossier": dossier(a[1])
     elif a[0] == "importe": importe(a[1], a[2], a[3:] == ["essai"])
-    elif a[0] == "dit": dit(a[1], int(a[2]), a[3:])
+    elif a[0] in ("dit", "porte"): dit(a[1], int(a[2]), a[3:], a[0] == "porte")
     else: choisit(a[1], a[2], a[3], a[4:])
