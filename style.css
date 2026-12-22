@@ -178,3 +178,5 @@ button:focus-visible{outline:5px solid var(--soleil);outline-offset:4px}
 .cintres svg{width:100%}
 .cintres button{padding:5px}.chevalet{grid-template-rows:minmax(0,1fr)}
 @media(max-aspect-ratio:1/1){.chevalet{grid-template-rows:minmax(0,1fr) auto}}
+.autre{margin-top:1.2em;padding:.5em 1.1em;border-radius:99px;background:#ffffff33;color:#fff;font-size:clamp(15px,2.4vmin,19px)}
+.papiers input{flex:1;min-width:0;font-family:inherit;font-size:20px;font-weight:700;border:2px solid #b9d9d4;border-radius:12px;padding:9px 12px;background:#fff;color:var(--encre);-webkit-user-select:text;user-select:text}#ecriture{margin:8px 0 0;min-height:1.4em}

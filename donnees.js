@@ -57,5 +57,12 @@ const DONNEES = {
 "non_vide":"Non… il n'y a personne ici !","atelier":"Bienvenue dans l'atelier ! Tu peux colorier tes amis, coller tes autocollants, ou m'habiller !","colorier":"Choisis une couleur, puis touche le dessin !","colorie_ok":"Oh, que c'est joli ! Maintenant, il nage comme ça dans la mer !","tableau":"Fais glisser tes autocollants sur la mer. Tu peux inventer ton histoire !","habits":"Qu'est-ce que je mets aujourd'hui ?","habit_ok":"Hi hi ! Ça me va bien ?",
 "t0":"Tu sais, moi, je vis dans la mer… mais je remonte à la surface pour respirer. Pfiou !","t1":"Quand je serai grande, je reviendrai pondre mes œufs… près de la plage où je suis née !","t2":"Regarde, j'essaie de rentrer ma tête dans ma carapace… Hmm ! Impossible ! Les tortues de mer ne savent pas faire ça !","t3":"Les tortues de mer existaient déjà… au temps des dinosaures ! Incroyable, non ?","t4":"Les grandes tortues vertes mangent surtout de l'herbe, au fond de la mer. Miam, miam !",
 "r1":"Hi hi ! Ça chatouille !","r2":"Je t'aime bien, Juline !","r3":"Youhou ! Je nage !","r4":"Bloup, bloup, bloup !"
+},
+"neutres": {
+"bonjour":"Bonjour ! Je suis ta petite tortue ! Dis… tu veux bien choisir ma couleur ?","retour1":"Coucou ! Tu m'as manqué !","retour2":"Oh ! Chouette, te revoilà !","retour3":"Bonjour ! Je t'attendais, on s'amuse ?","retour4":"Hé, salut ! Tu viens nager avec moi ?",
+"bravo1":"Bravo, c'est réussi !","bravo6":"Waouh, trop bien !","bravo10":"Magnifique !","g_trouve":"Je te dis un nombre… et toi, tu trouves le bon œuf ! C'est parti !",
+"cent":"Tu as compté jusqu'à cent ! Voilà cent bébés tortues dans la mer, grâce à toi ! Bravo !","ami3":"Coucou, toi ! Regarde, tu as un nouvel ami !","grandi1":"Oh ! Oh là là ! Regarde… j'ai grandi !","r2":"Je t'aime bien, tu sais !",
+"f_BALEINE":"Bonjour, toi. Je suis la baleine bleue. Des dinosaures étaient peut-être plus longs que moi… mais je suis plus lourde qu'eux tous !",
+"tm_JULINE":"On va écrire ton prénom !","em_JULINE":"Tu as écrit ton prénom ! Bravo !"
 }
 };

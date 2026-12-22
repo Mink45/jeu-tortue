@@ -32,8 +32,9 @@ for n in range(1, 101):
     c("n", f"cn{n}", [f"Où est le {nb(n)} ?", f"Trouve le {nb(n)} !", f"Cherche le {nb(n)} !"][n % 3])
     c("n", f"an{n}", [f"Ah, ça, c'est le {nb(n)}.", f"Ça, c'est le {nb(n)}."][n % 2])
 for n in range(10, 100, 10): c("n", f"nid{n}", f"Encore dix bébés tortues ! Tu sais compter jusqu'à {nb(n)} !")
-NOM = dict(E="eux", H="ache", Y="i grec", W="double vé", É="é, avec un accent aigu", Â="a, avec un chapeau")
-for l in "ABCDEFGHIJKLMNOPQRSTUVWXYZÉÂ":
+NOM = dict(E="eux", H="ache", Y="i grec", W="double vé", É="é, avec un accent aigu", Â="a, avec un chapeau", È="è, avec un accent grave", Ê="ê, avec un chapeau", Ë="eux, avec deux petits points", Ï="i, avec deux petits points", Î="i, avec un chapeau", Ô="o, avec un chapeau", Ç="c, avec une cédille")
+c("l", "l-", "Le trait d'union !"); c("l", "cl-", "Où est le trait d'union ?"); c("l", "al-", "Ça, c'est le trait d'union.")
+for l in "ABCDEFGHIJKLMNOPQRSTUVWXYZÉÂÈÊËÏÎÔÇ":
     t = NOM.get(l, l)
     c("l", "l" + l, f"La lettre {t} !"); c("l", "cl" + l, f"Où est la lettre {t} ?"); c("l", "al" + l, f"Ça, c'est la lettre {t}.")
 for m, (nom, _, son) in D["mots"].items():
@@ -48,6 +49,9 @@ N = lambda t: re.sub("[^a-z0-9]", "", unicodedata.normalize("NFD", t.lower().rep
 for k, t in {"n20": "Voilà le vingt !", "n21": "Voilà le vingt et un !", "n29": "Et vingt-neuf !", "cn20": "Trouve le vingt !", "cn90": "Cherche le quatre-vingt-dix !", "cn99": "Cherche le quatre-vingt-dix-neuf !", "bravo9": "Youpi, bravo !", "decollage": "Et zéro ! Décollage !",
              "tm_SEAU": "On va écrire le mot seau !", "tm_LAPIN": "On va écrire le mot lapin !", "m_RAIE": "Voici la raie !", "an63": "Non, ça, c'est le soixante-trois.", "ou_RAIE": "Oh ! Où est passée la raie ?",
              "cent": "Tu as compté jusqu'à cent ! Voilà cent bébés tortues dans la mer, grâce à toi ! Bravo, Juline !"}.items(): C[k] = (C[k][0], t, *C[k][2:])
+
+# les mêmes phrases sans prénom, pour les autres enfants
+for k, t in D["neutres"].items(): C["_" + k] = ("a", t, *C[k][2:])
 
 # syllabes : un vrai mot qui se prononce pareil est bien mieux dit que la syllabe seule
 DIT = dict(pin="pain", quin="quint", can="camp", man="ment", an="en", fo="faux", cho="chaud", to="tôt", bo="beau", do="dos", lo="l'eau", ro="rôt", mo="mot", vé="V", pé="P", té="T", né="né", son="son", mi="mi", li="lit", pi="pie", lu="lu", tu="tu", rou="roue", mou="mou", teu="te", queu="que", neu="ne", leu="le", seu="se", reu="re")

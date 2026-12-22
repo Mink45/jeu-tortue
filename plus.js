@@ -44,7 +44,7 @@ async function nouvelAmi(a, suite) {
   await dire("600", un("ami"), "a_" + a); await pause(500); if (v.vivant) theatre(a, suite);
 }
 async function nouveauCollant(m, suite) {
-  voile.innerHTML = `<div class="halo entre gagne">${IMG[m]()}</div><div class="nom">${cas(m)}</div>${suivant()}`; voile.className = "on"; son.fete(); confettis(24);
+  voile.innerHTML = `<div class="halo entre gagne">${IMG[m]()}</div><div class="nom">${cas(ecrit(m))}</div>${suivant()}`; voile.className = "on"; son.fete(); confettis(24);
   touche($(".go", voile), () => { son.pop(); suite(); }); dire("500", un("collant"), "m_" + m);
 }
 // l'anecdote : un petit théâtre illustré, avec la voix de l'ami
@@ -233,20 +233,25 @@ function costumes() {
 function parents() {
   silence(); const lus = Object.entries(etat.lus).filter(x => x[1] > 0).map(x => x[0].toLowerCase()), s = stade();
   const seg = (nom, liste, val) => `<div class="seg" data-n="${nom}">${liste.map(([k, t]) => `<button data-v="${k}" class="${String(k) === String(val) ? "ok" : ""}">${t}</button>`).join("")}</div>`, pl = n => n > 1 ? "s" : "";
-  voile.innerHTML = `<div class="papiers"><h2>Coin des parents</h2><p><b>${etat.parties}</b> partie${pl(etat.parties)} jouée${pl(etat.parties)}. La tortue est à l'étape <b>${s}</b> sur 10${STADES[s] ? ` (prochaine dans ${STADES[s] - etat.parties})` : ""}. <b>${etat.amis}</b> ami${pl(etat.amis)} sur ${AMIS.length}, <b>${etat.collants}</b> autocollant${pl(etat.collants)} sur ${COLLANTS.length}.<br>Elle a compté jusqu'à <b>${etat.compte}</b> et écrit <b>${etat.trace}</b> mot${pl(etat.trace)} dans le sable.<br>Mots lus du premier coup (${lus.length} sur ${IMAGES.length}) : ${lus.length ? lus.join(", ") : "aucun pour l'instant"}.</p>
+  voile.innerHTML = `<div class="papiers"><h2>Coin des parents</h2>
+  <fieldset><legend><label for="prenom">Prénom de l'enfant</label></legend><div class="seg"><input id="prenom" type="text" maxlength="16" value="${etat.prenom}" autocapitalize="words" autocomplete="off" autocorrect="off" spellcheck="false"><button id="ecoute">Écouter</button></div><p id="ecriture"></p></fieldset><p><b>${etat.parties}</b> partie${pl(etat.parties)} jouée${pl(etat.parties)}. La tortue est à l'étape <b>${s}</b> sur 10${STADES[s] ? ` (prochaine dans ${STADES[s] - etat.parties})` : ""}. <b>${etat.amis}</b> ami${pl(etat.amis)} sur ${AMIS.length}, <b>${etat.collants}</b> autocollant${pl(etat.collants)} sur ${COLLANTS.length}.<br>Nombres vus : jusqu'à <b>${etat.compte}</b>. Mots écrits dans le sable : <b>${etat.trace}</b>.<br>Mots lus du premier coup (${lus.length} sur ${IMAGES.length}) : ${lus.length ? lus.join(", ") : "aucun pour l'instant"}.</p>
   <fieldset><legend>Les œufs commencent après</legend>${seg("compte", [0, 10, 20, 30, 40, 50, 60, 70, 80, 90].map(n => [n, n]).concat([[100, "Jusqu'à 100 : acquis"]]), etat.compte)}</fieldset>
   <fieldset><legend>Lettres dans « Lettres » et « Lire »</legend>${seg("cas", [["MAJ", "CAPITALES"], ["min", "minuscules"]], etat.cas)}</fieldset>
   <fieldset><legend>Passer la progression sur un autre appareil</legend><textarea id="code" rows="2" aria-label="Code de sauvegarde" placeholder="Collez ici le code copié sur l'autre appareil" autocapitalize="off" autocomplete="off" spellcheck="false"></textarea><div class="seg"><button id="copie">Copier mon code</button><button id="reprise">Reprendre ce code</button></div><p id="avis" role="status"></p></fieldset>
   <p>La progression reste sur cet appareil. Voix de synthèse Supertonic 3, police Andika (SIL).</p><button class="fin">Revenir au jeu</button><button class="raz">Tout recommencer</button></div>`;
-  voile.className = "on"; const avis = t => $("#avis").textContent = t;
+  voile.className = "on";
+  const montreNom = () => { const c = ecrit("JULINE"); $("#ecriture").textContent = `S'écrira ${c} dans les jeux.` + (autreNom() ? " Le prénom est dit par la voix de l'appareil." : ""); document.title = titre(); };
+  $("#prenom").addEventListener("input", e => { const p = propreNom(e.target.value); if (!capitales(p)) return void ($("#ecriture").textContent = "Écrivez au moins une lettre."); etat.prenom = p; garde(); montreNom(); }); montreNom();
+  $("#prenom").addEventListener("keydown", e => { if (e.key === "Enter") e.target.blur(); }); touche($("#ecoute"), () => { reveilleSon(); dire("m_JULINE"); });
+  const avis = t => $("#avis").textContent = t;
   voile.querySelectorAll(".seg[data-n] button").forEach(b => touche(b, () => { const n = b.parentNode.dataset.n; etat[n] = n === "compte" ? +b.dataset.v : b.dataset.v; garde(); parents(); }));
   touche($("#copie"), async () => { const c = btoa(unescape(encodeURIComponent(JSON.stringify(etat)))); $("#code").value = c; $("#code").select(); try { await navigator.clipboard.writeText(c); avis("Code copié. Collez-le dans le coin des parents de l'autre appareil."); } catch { avis("Le code est affiché ci-dessus : sélectionnez-le et copiez-le."); } });
   touche($("#reprise"), () => { try { const o = JSON.parse(decodeURIComponent(escape(atob($("#code").value.trim())))); if (typeof o.parties !== "number" || typeof o.amis !== "number") throw 0; etat = propre(o); garde(); teinte(); parents(); avis("Progression reprise."); } catch { avis("Ce code n'est pas valable. Copiez-le en entier depuis l'autre appareil."); } });
-  touche($(".fin"), () => lagon()); const r = touche($(".raz"), () => { if (r.dataset.sur) { etat = vide(); garde(); seance = 0; teinte(); choisir(); } else { r.dataset.sur = 1; r.textContent = "Toucher encore pour tout effacer"; } });
+  touche($(".fin"), () => etat.couleur < 0 ? debut() : lagon()); const r = touche($(".raz"), () => { if (r.dataset.sur) { etat = { ...vide(), prenom: etat.prenom }; garde(); seance = 0; teinte(); choisir(); } else { r.dataset.sur = 1; r.textContent = "Toucher encore pour tout effacer"; } });
 }
 // ne garde d'un code collé que des valeurs attendues (il ne doit jamais pouvoir injecter autre chose)
 function propre(o) {
-  const e = vide(), ent = (x, m) => Number.isFinite(x) ? borne(Math.floor(x), 0, m) : 0, hexa = /^#[0-9a-f]{6}$/i;
+  const e = vide(); e.prenom = reprend({ prenom: o.prenom }).prenom; const ent = (x, m) => Number.isFinite(x) ? borne(Math.floor(x), 0, m) : 0, hexa = /^#[0-9a-f]{6}$/i;
   for (const k of ["parties", "faits", "compter", "lettres", "lire", "trace"]) e[k] = ent(o[k], 1e6);
   e.couleur = Number.isFinite(o.couleur) ? borne(Math.floor(o.couleur), -1, COQUES.length - 1) : -1; e.compte = Math.floor(ent(o.compte, 100) / 10) * 10; e.amis = ent(o.amis, AMIS.length); e.collants = ent(o.collants, COLLANTS.length); e.cas = o.cas === "min" ? "min" : "MAJ";
   for (const m of MOTS) if (o.lus?.[m]) e.lus[m] = ent(o.lus[m], 999);
@@ -259,6 +264,6 @@ const aConnu = a => AMIS.includes(a) || COLLANTS.includes(a);
 
 /* ───────── C'est parti ───────── */
 document.body.insertAdjacentHTML("afterbegin", DEFS + DEFS_AN + DEFS_AB);
-for (const e of ["contextmenu", "gesturestart", "dblclick"]) document.addEventListener(e, x => { if (!x.target.closest?.("textarea")) x.preventDefault(); });
+for (const e of ["contextmenu", "gesturestart", "dblclick"]) document.addEventListener(e, x => { if (!x.target.closest?.("textarea,input")) x.preventDefault(); });
 teinte(); debut();
 if (window === top && "serviceWorker" in navigator && document.querySelector("link[rel=manifest]")) navigator.serviceWorker.register("sw.js").catch(() => { });
