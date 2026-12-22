@@ -1,6 +1,6 @@
 // Permet de jouer sans internet. Changer le numéro à chaque mise à jour du jeu.
-const PREFIXE = "tortue-", CACHE = PREFIXE + "3";
-const FICHIERS = ["./", "index.html", "style.css", "anecdotes.css", "amis2.css", "dessins.js", "images2.js", "anecdotes.js", "amis2.js", "donnees.js", "jeu.js", "plus.js", "voix.json", "voix-a.mp3", "voix-l.mp3", "voix-n.mp3", "voix-m.mp3",
+const PREFIXE = "tortue-", CACHE = PREFIXE + "4";
+const FICHIERS = ["./", "index.html", "style.css", "anecdotes.css", "amis2.css", "dessins.js", "images2.js", "images3.js", "anecdotes.js", "amis2.js", "donnees.js", "jeu.js", "exercices.js", "plus.js", "voix.json", "voix-a.mp3", "voix-l.mp3", "voix-n.mp3", "voix-m.mp3",
   "police/andika-latin-400-normal.woff2", "police/andika-latin-700-normal.woff2", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 // tous les fichiers d'une version sont gardés ensemble : jamais de voix d'une version avec les textes d'une autre
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FICHIERS.map(f => new Request(f, { cache: "reload" }))))));

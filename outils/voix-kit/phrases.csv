@@ -1,0 +1,1012 @@
+﻿cle;fichier;personnage;texte;ton;precision
+bonjour;bonjour.wav;TORTUE;Bonjour Juline ! Je suis ta petite tortue ! Dis… tu veux bien choisir ma couleur ?;naturelle, chaleureuse, comme une copine;
+couleur;couleur.wav;TORTUE;Oh, merci ! Je suis trop belle comme ça !;naturelle, chaleureuse, comme une copine;
+retour1;retour1.wav;TORTUE;Coucou Juline ! Tu m'as manqué !;naturelle, chaleureuse, comme une copine;
+retour2;retour2.wav;TORTUE;Oh, Juline ! Chouette, te revoilà !;naturelle, chaleureuse, comme une copine;
+retour3;retour3.wav;TORTUE;Bonjour Juline ! Je t'attendais, on s'amuse ?;naturelle, chaleureuse, comme une copine;
+retour4;retour4.wav;TORTUE;Hé, salut Juline ! Tu viens nager avec moi ?;naturelle, chaleureuse, comme une copine;
+menu1;menu1.wav;TORTUE;À quoi veux-tu jouer ?;naturelle, chaleureuse, comme une copine;
+menu2;menu2.wav;TORTUE;Alors, on joue à quoi ?;naturelle, chaleureuse, comme une copine;
+menu3;menu3.wav;TORTUE;Choisis un jeu, je te suis !;naturelle, chaleureuse, comme une copine;
+menu4;menu4.wav;TORTUE;Qu'est-ce qu'on fait maintenant ?;naturelle, chaleureuse, comme une copine;
+bravo1;bravo1.wav;TORTUE;Bravo Juline !;félicitation spontanée, vraie joie, chaque variante différente;
+bravo2;bravo2.wav;TORTUE;Super !;félicitation spontanée, vraie joie, chaque variante différente;
+bravo3;bravo3.wav;TORTUE;Oui, c'est ça !;félicitation spontanée, vraie joie, chaque variante différente;
+bravo4;bravo4.wav;TORTUE;Génial !;félicitation spontanée, vraie joie, chaque variante différente;
+bravo5;bravo5.wav;TORTUE;Tu as trouvé !;félicitation spontanée, vraie joie, chaque variante différente;
+bravo6;bravo6.wav;TORTUE;Waouh, trop forte !;félicitation spontanée, vraie joie, chaque variante différente;
+bravo7;bravo7.wav;TORTUE;Eh oui ! Bien joué !;félicitation spontanée, vraie joie, chaque variante différente;
+bravo8;bravo8.wav;TORTUE;Parfait !;félicitation spontanée, vraie joie, chaque variante différente;
+bravo9;bravo9.wav;TORTUE;Youpi, bravo !;félicitation spontanée, vraie joie, chaque variante différente;
+bravo10;bravo10.wav;TORTUE;Magnifique, Juline !;félicitation spontanée, vraie joie, chaque variante différente;
+g_oeufs;g_oeufs.wav;TORTUE;Oh, regarde ! Les bébés tortues veulent sortir ! Touche les œufs dans l'ordre.;consigne claire et enjouée, pas trop vite;
+g_trouve;g_trouve.wav;TORTUE;Je te dis un nombre… et toi, tu trouves le bon œuf ! Prête ?;consigne claire et enjouée, pas trop vite;
+g_dizaines;g_dizaines.wav;TORTUE;Et si on comptait de dix en dix ? Dix, vingt, trente… À toi !;consigne claire et enjouée, pas trop vite;
+g_envers;g_envers.wav;TORTUE;On va compter à l'envers, comme une fusée ! On commence par dix !;consigne claire et enjouée, pas trop vite;
+decollage;decollage.wav;TORTUE;Et zéro ! Décollage !;grande émotion, émerveillement;
+g_combien;g_combien.wav;TORTUE;Combien y a-t-il de bébés tortues ? Compte-les, puis touche le bon nombre !;consigne claire et enjouée, pas trop vite;
+combien_plus;combien_plus.wav;TORTUE;Oh, en voilà d'autres ! Et maintenant, il y en a combien en tout ?;consigne claire et enjouée, pas trop vite;
+on_compte;on_compte.wav;TORTUE;On les compte ensemble !;consigne claire et enjouée, pas trop vite;
+cent;cent.wav;TORTUE;Tu as compté jusqu'à cent ! Voilà cent bébés tortues dans la mer, grâce à toi ! Bravo, Juline !;grande émotion, émerveillement;
+g_lettres;g_lettres.wav;TORTUE;Glisse ton doigt sur l'eau, et je te suis ! On va attraper des lettres !;consigne claire et enjouée, pas trop vite;
+sac;sac.wav;TORTUE;Attention, un sac en plastique ! Beurk ! Ça ressemble à une méduse, mais ça ne se mange pas !;petit dégoût drôle, puis explique;
+sac2;sac2.wav;TORTUE;Oh non, encore un sac en plastique !;petit dégoût drôle, puis explique;
+miam1;miam1.wav;TORTUE;Miam, une méduse !;naturelle, chaleureuse, comme une copine;
+miam2;miam2.wav;TORTUE;Oh, que c'est bon !;naturelle, chaleureuse, comme une copine;
+g_lire;g_lire.wav;TORTUE;Lis le mot, et touche la bonne image. Si c'est difficile, touche le mot : je t'aide !;consigne claire et enjouée, pas trop vite;
+g_mot;g_mot.wav;TORTUE;Regarde bien l'image… et trouve le bon mot !;consigne claire et enjouée, pas trop vite;
+g_syl;g_syl.wav;TORTUE;Écoute bien le début du mot… et trouve la bonne syllabe !;consigne claire et enjouée, pas trop vite;
+ecoute;ecoute.wav;TORTUE;Écoute bien…;consigne claire et enjouée, pas trop vite;
+g_tracer;g_tracer.wav;TORTUE;On écrit dans le sable ! Pose ton doigt sur la petite tortue, et suis le chemin.;consigne claire et enjouée, pas trop vite;
+trait;trait.wav;TORTUE;Encore un trait !;naturelle, chaleureuse, comme une copine;
+belle1;belle1.wav;TORTUE;Oh, quelle belle lettre !;naturelle, chaleureuse, comme une copine;
+belle2;belle2.wav;TORTUE;Comme c'est bien écrit !;naturelle, chaleureuse, comme une copine;
+g_mot_entier;g_mot_entier.wav;TORTUE;Maintenant, on écrit le mot en entier ! Suis bien le chemin, une lettre après l'autre.;consigne claire et enjouée, pas trop vite;
+g_seul;g_seul.wav;TORTUE;Regarde bien le mot, tout en haut… et écris-le dans le sable, sans le chemin !;consigne claire et enjouée, pas trop vite;
+g_trou;g_trou.wav;TORTUE;Oh, un nombre s'est caché ! Quel nombre manque ?;consigne claire et enjouée, pas trop vite;
+g_grand;g_grand.wav;TORTUE;Trouve le nombre le plus grand !;consigne claire et enjouée, pas trop vite;
+g_petit;g_petit.wav;TORTUE;Trouve le nombre le plus petit !;consigne claire et enjouée, pas trop vite;
+combien_moins;combien_moins.wav;TORTUE;Oh, des bébés sont partis ! Il en reste combien ?;consigne claire et enjouée, pas trop vite;
+g_paires;g_paires.wav;TORTUE;Chaque majuscule a une petite sœur, la minuscule ! Trouve les lettres qui vont ensemble.;consigne claire et enjouée, pas trop vite;
+g_memo;g_memo.wav;TORTUE;Les lettres se sont retournées ! Retrouve chaque majuscule avec sa minuscule.;consigne claire et enjouée, pas trop vite;
+g_dictee;g_dictee.wav;TORTUE;Cette fois, les lettres sont cachées ! Écoute bien, et attrape la bonne !;consigne claire et enjouée, pas trop vite;
+g_compose;g_compose.wav;TORTUE;Oh là là, le mot est tout mélangé ! Touche les morceaux dans l'ordre.;consigne claire et enjouée, pas trop vite;
+g_epelle;g_epelle.wav;TORTUE;Les lettres sont mélangées ! Touche-les dans l'ordre, pour écrire le mot.;consigne claire et enjouée, pas trop vite;
+presque1;presque1.wav;TORTUE;Presque ! Essaie encore !;encourage, jamais de reproche;
+presque2;presque2.wav;TORTUE;Hmm… pas tout à fait. Regarde bien !;encourage, jamais de reproche;
+ami;ami.wav;TORTUE;Oh, regarde ! Un nouvel ami vient nager avec nous !;naturelle, chaleureuse, comme une copine;
+ami2;ami2.wav;TORTUE;Tiens, tiens… qui arrive là ? Un nouvel ami !;naturelle, chaleureuse, comme une copine;
+ami3;ami3.wav;TORTUE;Coucou, toi ! Juline, tu as un nouvel ami !;naturelle, chaleureuse, comme une copine;
+collant1;collant1.wav;TORTUE;Et voilà un nouvel autocollant !;naturelle, chaleureuse, comme une copine;
+collant2;collant2.wav;TORTUE;Oh, un cadeau ! Un autocollant tout neuf !;naturelle, chaleureuse, comme une copine;
+encore;encore.wav;TORTUE;Tu as bien joué ! Tiens, une bonne algue pour moi. Miam !;naturelle, chaleureuse, comme une copine;
+mange1;mange1.wav;TORTUE;Miam, une algue ! Ça me fait grandir !;naturelle, chaleureuse, comme une copine;
+mange2;mange2.wav;TORTUE;Croc, croc ! Encore un peu, et je serai plus grande !;naturelle, chaleureuse, comme une copine;
+grandi1;grandi1.wav;TORTUE;Oh ! Oh là là ! Regarde, Juline… j'ai grandi !;grande émotion, émerveillement;
+grandi2;grandi2.wav;TORTUE;Waouh ! Je suis encore plus grande !;grande émotion, émerveillement;
+cadeau;cadeau.wav;TORTUE;Et j'ai reçu un nouveau costume ! Viens m'habiller dans l'atelier !;grande émotion, émerveillement;
+dodo;dodo.wav;TORTUE;Ouaaah… On a bien joué ! Je suis fatiguée, maintenant. On fait une petite pause ? Moi, je fais dodo…;ensommeillée, bâille;
+reveil;reveil.wav;TORTUE;Hmm… bonjour ! J'ai bien dormi ! On joue ?;naturelle, chaleureuse, comme une copine;
+album;album.wav;TORTUE;Voici tous tes amis ! Touche un ami, il va te parler !;consigne claire et enjouée, pas trop vite;
+inconnu;inconnu.wav;TORTUE;Oh, celui-là… on ne le connaît pas encore ! Continue à jouer pour le rencontrer !;encourage, jamais de reproche;
+g_cache;g_cache.wav;TORTUE;On joue à cache-cache avec tes amis ? Écoute bien où ils sont cachés !;consigne claire et enjouée, pas trop vite;
+g_qui;g_qui.wav;TORTUE;Et maintenant, regarde bien… et écoute la question !;consigne claire et enjouée, pas trop vite;
+coucou1;coucou1.wav;TORTUE;Coucou ! Tu m'as trouvé !;naturelle, chaleureuse, comme une copine;
+coucou2;coucou2.wav;TORTUE;Ah ! Je suis là !;naturelle, chaleureuse, comme une copine;
+coucou3;coucou3.wav;TORTUE;Oh, zut ! Tu m'as vu !;naturelle, chaleureuse, comme une copine;
+non_vide;non_vide.wav;TORTUE;Non… il n'y a personne ici !;encourage, jamais de reproche;
+atelier;atelier.wav;TORTUE;Bienvenue dans l'atelier ! Tu peux colorier tes amis, coller tes autocollants, ou m'habiller !;consigne claire et enjouée, pas trop vite;
+colorier;colorier.wav;TORTUE;Choisis une couleur, puis touche le dessin !;consigne claire et enjouée, pas trop vite;
+colorie_ok;colorie_ok.wav;TORTUE;Oh, que c'est joli ! Maintenant, il nage comme ça dans la mer !;naturelle, chaleureuse, comme une copine;
+tableau;tableau.wav;TORTUE;Fais glisser tes autocollants sur la mer. Tu peux inventer ton histoire !;consigne claire et enjouée, pas trop vite;
+habits;habits.wav;TORTUE;Qu'est-ce que je mets aujourd'hui ?;naturelle, chaleureuse, comme une copine;
+habit_ok;habit_ok.wav;TORTUE;Hi hi ! Ça me va bien ?;naturelle, chaleureuse, comme une copine;
+t0;t0.wav;TORTUE;Tu sais, moi, je vis dans la mer… mais je remonte à la surface pour respirer. Pfiou !;confidence, comme un secret partagé;
+t1;t1.wav;TORTUE;Quand je serai grande, je reviendrai pondre mes œufs… près de la plage où je suis née !;confidence, comme un secret partagé;
+t2;t2.wav;TORTUE;Regarde, j'essaie de rentrer ma tête dans ma carapace… Hmm ! Impossible ! Les tortues de mer ne savent pas faire ça !;confidence, comme un secret partagé;
+t3;t3.wav;TORTUE;Les tortues de mer existaient déjà… au temps des dinosaures ! Incroyable, non ?;confidence, comme un secret partagé;
+t4;t4.wav;TORTUE;Les grandes tortues vertes mangent surtout de l'herbe, au fond de la mer. Miam, miam !;confidence, comme un secret partagé;
+r1;r1.wav;TORTUE;Hi hi ! Ça chatouille !;naturelle, chaleureuse, comme une copine;
+r2;r2.wav;TORTUE;Je t'aime bien, Juline !;naturelle, chaleureuse, comme une copine;
+r3;r3.wav;TORTUE;Youhou ! Je nage !;naturelle, chaleureuse, comme une copine;
+r4;r4.wav;TORTUE;Bloup, bloup, bloup !;naturelle, chaleureuse, comme une copine;
+f_CRABE;f_CRABE.wav;CRABE;Coucou, moi c'est le crabe ! Tu as vu ? Je marche… sur le côté ! Et j'ai dix pattes, en comptant mes pinces !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : petit crabe vif et rigolo
+a_CRABE;a_CRABE.wav;TORTUE;Le crabe !;la tortue nomme son ami, ravie;
+ou_CRABE;ou_CRABE.wav;TORTUE;Oh ! Où est passé le crabe ?;cherche, faux suspense;
+f_POISSON;f_POISSON.wav;POISSON;Bonjour ! Moi, j'habite dans une anémone. Elle pique les autres poissons… aïe ! Mais moi, je suis protégé !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : petit poisson joyeux, un peu fier de sa maison
+a_POISSON;a_POISSON.wav;TORTUE;Le poisson-clown !;la tortue nomme son ami, ravie;
+ou_POISSON;ou_POISSON.wav;TORTUE;Oh ! Où est passé le poisson-clown ?;cherche, faux suspense;
+f_ÉTOILE;f_ÉTOILE.wav;ÉTOILE;Salut, c'est moi, l'étoile de mer ! Si je perds un bras… il repousse ! Mais tout doucement. Ça prend des mois !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : voix douce, tranquille
+a_ÉTOILE;a_ÉTOILE.wav;TORTUE;L'étoile de mer !;la tortue nomme son ami, ravie;
+ou_ÉTOILE;ou_ÉTOILE.wav;TORTUE;Mais… où se cache l'étoile de mer ?;cherche, faux suspense;
+f_MÉDUSE;f_MÉDUSE.wav;MÉDUSE;Bonjour… Je suis la méduse. Je n'ai pas de cerveau, pas de cœur, et pas d'os ! Je suis presque toute en eau.;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : rêveuse, lente, vaporeuse
+a_MÉDUSE;a_MÉDUSE.wav;TORTUE;La méduse !;la tortue nomme son ami, ravie;
+ou_MÉDUSE;ou_MÉDUSE.wav;TORTUE;Mais… où se cache la méduse ?;cherche, faux suspense;
+f_RAIE;f_RAIE.wav;RAIE;Regarde-moi nager ! Je bats des nageoires, comme un oiseau bat des ailes. On dirait que je vole !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : élégante, voix posée, émerveillée
+a_RAIE;a_RAIE.wav;TORTUE;La raie !;la tortue nomme son ami, ravie;
+ou_RAIE;ou_RAIE.wav;TORTUE;Oh ! Où est passée la raie ?;cherche, faux suspense;
+f_POULPE;f_POULPE.wav;POULPE;Hé hé ! Moi, j'ai huit bras ! C'est pratique, non ? Et devine quoi : j'ai aussi trois cœurs !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : malin, farceur
+a_POULPE;a_POULPE.wav;TORTUE;Le poulpe !;la tortue nomme son ami, ravie;
+ou_POULPE;ou_POULPE.wav;TORTUE;Mais… où se cache le poulpe ?;cherche, faux suspense;
+f_HIPPOCAMPE;f_HIPPOCAMPE.wav;HIPPOCAMPE;Bonjour ! Je suis un papa hippocampe. Chez nous, c'est le papa qui porte les bébés, dans sa poche !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : papa tendre et fier
+a_HIPPOCAMPE;a_HIPPOCAMPE.wav;TORTUE;L'hippocampe !;la tortue nomme son ami, ravie;
+ou_HIPPOCAMPE;ou_HIPPOCAMPE.wav;TORTUE;Oh ! Où est passé l'hippocampe ?;cherche, faux suspense;
+f_HOMARD;f_HOMARD.wav;HOMARD;Oh là là, ma carapace est trop petite ! Pas grave, je la quitte. Dessous, j'en ai déjà une toute neuve !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : bougon mais gentil
+a_HOMARD;a_HOMARD.wav;TORTUE;Le homard !;la tortue nomme son ami, ravie;
+ou_HOMARD;ou_HOMARD.wav;TORTUE;Mais… où se cache le homard ?;cherche, faux suspense;
+f_DAUPHIN;f_DAUPHIN.wav;DAUPHIN;Youpi ! Tu croyais que j'étais un poisson ? Eh non ! Je remonte à la surface pour respirer, comme ta tortue !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : très joyeux, plein d'énergie
+a_DAUPHIN;a_DAUPHIN.wav;TORTUE;Le dauphin !;la tortue nomme son ami, ravie;
+ou_DAUPHIN;ou_DAUPHIN.wav;TORTUE;Oh ! Où est passé le dauphin ?;cherche, faux suspense;
+f_CREVETTE;f_CREVETTE.wav;CREVETTE;Ouvre grand la bouche ! Moi, je nettoie la bouche des poissons. Je mange les miettes ! Et eux, ils ne me mangent pas !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : toute petite voix pétillante
+a_CREVETTE;a_CREVETTE.wav;TORTUE;La crevette !;la tortue nomme son ami, ravie;
+ou_CREVETTE;ou_CREVETTE.wav;TORTUE;Mais… où se cache la crevette ?;cherche, faux suspense;
+f_BERNARD;f_BERNARD.wav;BERNARD;Bonjour ! Ma maison, c'est un coquillage vide. Quand je grandis, je déménage… dans un plus grand !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : petit bonhomme pressé et content
+a_BERNARD;a_BERNARD.wav;TORTUE;Le bernard-l'ermite !;la tortue nomme son ami, ravie;
+ou_BERNARD;ou_BERNARD.wav;TORTUE;Mais… où se cache le bernard-l'ermite ?;cherche, faux suspense;
+f_OURSIN;f_OURSIN.wav;OURSIN;Attention, je pique ! Tu cherches ma bouche ? Elle est cachée en dessous. Et j'ai cinq dents !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : un peu grognon, drôle
+a_OURSIN;a_OURSIN.wav;TORTUE;L'oursin !;la tortue nomme son ami, ravie;
+ou_OURSIN;ou_OURSIN.wav;TORTUE;Oh ! Où est passé l'oursin ?;cherche, faux suspense;
+f_MOUETTE;f_MOUETTE.wav;MOUETTE;Tap, tap, tap ! Je tapote le sol avec mes pattes. Et hop ! Les petits vers remontent… et moi, je me régale !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : bavarde, sautillante
+a_MOUETTE;a_MOUETTE.wav;TORTUE;La mouette !;la tortue nomme son ami, ravie;
+ou_MOUETTE;ou_MOUETTE.wav;TORTUE;Mais… où se cache la mouette ?;cherche, faux suspense;
+f_REQUIN;f_REQUIN.wav;REQUIN;N'aie pas peur ! Regarde : quand je perds une dent… une autre prend sa place ! Et ça, toute ma vie !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : voix grave et rassurante, jamais effrayante
+a_REQUIN;a_REQUIN.wav;TORTUE;Le requin !;la tortue nomme son ami, ravie;
+ou_REQUIN;ou_REQUIN.wav;TORTUE;Mais… où se cache le requin ?;cherche, faux suspense;
+f_PHOQUE;f_PHOQUE.wav;PHOQUE;Ouaaah… Je suis bien, là. Tu sais, moi, je peux dormir dans l'eau… tout debout, avec juste la tête dehors !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : ensommeillé, commence par un bâillement
+a_PHOQUE;a_PHOQUE.wav;TORTUE;Le phoque !;la tortue nomme son ami, ravie;
+ou_PHOQUE;ou_PHOQUE.wav;TORTUE;Mais… où se cache le phoque ?;cherche, faux suspense;
+f_DIODON;f_DIODON.wav;DIODON;Moi, je suis le poisson porc-épic. Si j'ai peur, j'avale plein d'eau, et… pouf ! Je deviens une grosse boule, pleine de piquants !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : petite voix inquiète puis fière
+a_DIODON;a_DIODON.wav;TORTUE;Le poisson porc-épic !;la tortue nomme son ami, ravie;
+ou_DIODON;ou_DIODON.wav;TORTUE;Oh ! Où est passé le poisson porc-épic ?;cherche, faux suspense;
+f_PÉLICAN;f_PÉLICAN.wav;PÉLICAN;Tu as vu mon grand bec ? Dessous, j'ai une poche. Je m'en sers comme d'un filet, pour attraper les poissons !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : gentil grand-père, content de lui
+a_PÉLICAN;a_PÉLICAN.wav;TORTUE;Le pélican !;la tortue nomme son ami, ravie;
+ou_PÉLICAN;ou_PÉLICAN.wav;TORTUE;Oh ! Où est passé le pélican ?;cherche, faux suspense;
+f_LOUTRE;f_LOUTRE.wav;LOUTRE;Chut… c'est l'heure de la sieste. Pour ne pas partir avec les vagues, je m'enroule dans une grande algue !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : chuchote presque, câline
+a_LOUTRE;a_LOUTRE.wav;TORTUE;La loutre !;la tortue nomme son ami, ravie;
+ou_LOUTRE;ou_LOUTRE.wav;TORTUE;Mais… où se cache la loutre ?;cherche, faux suspense;
+f_CALMAR;f_CALMAR.wav;CALMAR;Si on m'embête… pschitt ! Je lâche un nuage d'encre. On ne me voit plus, et je me sauve !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : cachottier, complice
+a_CALMAR;a_CALMAR.wav;TORTUE;Le calmar !;la tortue nomme son ami, ravie;
+ou_CALMAR;ou_CALMAR.wav;TORTUE;Mais… où se cache le calmar ?;cherche, faux suspense;
+f_MANCHOT;f_MANCHOT.wav;MANCHOT;J'ai des ailes, mais je ne sais pas voler ! Par contre, sous l'eau, je file comme une fusée !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : petit sportif enthousiaste
+a_MANCHOT;a_MANCHOT.wav;TORTUE;Le manchot !;la tortue nomme son ami, ravie;
+ou_MANCHOT;ou_MANCHOT.wav;TORTUE;Oh ! Où est passé le manchot ?;cherche, faux suspense;
+f_MORSE;f_MORSE.wav;MORSE;Hum hum ! Tu vois mes deux grandes dents ? Je les plante dans la glace, et hop… je grimpe !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : grosse voix lente et bonhomme
+a_MORSE;a_MORSE.wav;TORTUE;Le morse !;la tortue nomme son ami, ravie;
+ou_MORSE;ou_MORSE.wav;TORTUE;Oh ! Où est passé le morse ?;cherche, faux suspense;
+f_NARVAL;f_NARVAL.wav;NARVAL;On m'appelle la licorne des mers ! Mais ma corne, en vrai… c'est une dent ! Une très, très longue dent !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : noble et mystérieux, puis amusé
+a_NARVAL;a_NARVAL.wav;TORTUE;Le narval !;la tortue nomme son ami, ravie;
+ou_NARVAL;ou_NARVAL.wav;TORTUE;Mais… où se cache le narval ?;cherche, faux suspense;
+f_ORQUE;f_ORQUE.wav;ORQUE;Coucou ! On croit que je suis une baleine. Mais non ! Je suis un dauphin. Le plus grand de tous les dauphins !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : voix grave, chaleureuse, amusée
+a_ORQUE;a_ORQUE.wav;TORTUE;L'orque !;la tortue nomme son ami, ravie;
+ou_ORQUE;ou_ORQUE.wav;TORTUE;Mais… où se cache l'orque ?;cherche, faux suspense;
+f_BALEINE;f_BALEINE.wav;BALEINE;Bonjour, petite Juline. Je suis la baleine bleue. Des dinosaures étaient peut-être plus longs que moi… mais je suis plus lourde qu'eux tous !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : très grave, très lente, maternelle
+a_BALEINE;a_BALEINE.wav;TORTUE;La baleine !;la tortue nomme son ami, ravie;
+ou_BALEINE;ou_BALEINE.wav;TORTUE;Mais… où se cache la baleine ?;cherche, faux suspense;
+ici_derriere_algue;ici_derriere_algue.wav;TORTUE;Regarde… derrière les algues !;donne un indice, l'accent sur le lieu;
+ici_dans_coffre;ici_dans_coffre.wav;TORTUE;Regarde… dans le coffre !;donne un indice, l'accent sur le lieu;
+qui_dans_coffre;qui_dans_coffre.wav;TORTUE;Qui est dans le coffre ?;question, l'accent sur la position;
+ici_derriere_rocher;ici_derriere_rocher.wav;TORTUE;Regarde… derrière le rocher !;donne un indice, l'accent sur le lieu;
+ici_sous_bateau;ici_sous_bateau.wav;TORTUE;Regarde… sous le bateau !;donne un indice, l'accent sur le lieu;
+ici_dans_seau;ici_dans_seau.wav;TORTUE;Regarde… dans le seau !;donne un indice, l'accent sur le lieu;
+ici_derriere_corail;ici_derriere_corail.wav;TORTUE;Regarde… derrière le corail !;donne un indice, l'accent sur le lieu;
+qui_sur_coffre;qui_sur_coffre.wav;TORTUE;Qui est sur le coffre ?;question, l'accent sur la position;
+ici_derriere_coffre;ici_derriere_coffre.wav;TORTUE;Regarde… derrière le coffre !;donne un indice, l'accent sur le lieu;
+qui_derriere_coffre;qui_derriere_coffre.wav;TORTUE;Qui est derrière le coffre ?;question, l'accent sur la position;
+qui_devant_coffre;qui_devant_coffre.wav;TORTUE;Qui est devant le coffre ?;question, l'accent sur la position;
+qui_a_cote_coffre;qui_a_cote_coffre.wav;TORTUE;Qui est à côté du coffre ?;question, l'accent sur la position;
+n1;n1.wav;TORTUE;Un !;annonce joyeuse et très nette du nombre;
+cn1;cn1.wav;TORTUE;Trouve le un !;question curieuse, l'accent sur le nombre;
+an1;an1.wav;TORTUE;Ça, c'est le un.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n2;n2.wav;TORTUE;Deux !;annonce joyeuse et très nette du nombre;
+cn2;cn2.wav;TORTUE;Cherche le deux !;question curieuse, l'accent sur le nombre;
+an2;an2.wav;TORTUE;Ah, ça, c'est le deux.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n3;n3.wav;TORTUE;Trois !;annonce joyeuse et très nette du nombre;
+cn3;cn3.wav;TORTUE;Où est le trois ?;question curieuse, l'accent sur le nombre;
+an3;an3.wav;TORTUE;Ça, c'est le trois.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n4;n4.wav;TORTUE;Quatre !;annonce joyeuse et très nette du nombre;
+cn4;cn4.wav;TORTUE;Trouve le quatre !;question curieuse, l'accent sur le nombre;
+an4;an4.wav;TORTUE;Ah, ça, c'est le quatre.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n5;n5.wav;TORTUE;Cinq !;annonce joyeuse et très nette du nombre;
+cn5;cn5.wav;TORTUE;Cherche le cinq !;question curieuse, l'accent sur le nombre;
+an5;an5.wav;TORTUE;Ça, c'est le cinq.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n6;n6.wav;TORTUE;Six !;annonce joyeuse et très nette du nombre;
+cn6;cn6.wav;TORTUE;Où est le six ?;question curieuse, l'accent sur le nombre;
+an6;an6.wav;TORTUE;Ah, ça, c'est le six.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n7;n7.wav;TORTUE;Sept !;annonce joyeuse et très nette du nombre;
+cn7;cn7.wav;TORTUE;Trouve le sept !;question curieuse, l'accent sur le nombre;
+an7;an7.wav;TORTUE;Ça, c'est le sept.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n8;n8.wav;TORTUE;Huit !;annonce joyeuse et très nette du nombre;
+cn8;cn8.wav;TORTUE;Cherche le huit !;question curieuse, l'accent sur le nombre;
+an8;an8.wav;TORTUE;Ah, ça, c'est le huit.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n9;n9.wav;TORTUE;Neuf !;annonce joyeuse et très nette du nombre;
+cn9;cn9.wav;TORTUE;Où est le neuf ?;question curieuse, l'accent sur le nombre;
+an9;an9.wav;TORTUE;Ça, c'est le neuf.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n10;n10.wav;TORTUE;Dix !;annonce joyeuse et très nette du nombre;
+cn10;cn10.wav;TORTUE;Trouve le dix !;question curieuse, l'accent sur le nombre;
+an10;an10.wav;TORTUE;Ah, ça, c'est le dix.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n11;n11.wav;TORTUE;Onze !;annonce joyeuse et très nette du nombre;
+cn11;cn11.wav;TORTUE;Cherche le onze !;question curieuse, l'accent sur le nombre;
+an11;an11.wav;TORTUE;Ça, c'est le onze.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n12;n12.wav;TORTUE;Douze !;annonce joyeuse et très nette du nombre;
+cn12;cn12.wav;TORTUE;Où est le douze ?;question curieuse, l'accent sur le nombre;
+an12;an12.wav;TORTUE;Ah, ça, c'est le douze.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n13;n13.wav;TORTUE;Treize !;annonce joyeuse et très nette du nombre;
+cn13;cn13.wav;TORTUE;Trouve le treize !;question curieuse, l'accent sur le nombre;
+an13;an13.wav;TORTUE;Ça, c'est le treize.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n14;n14.wav;TORTUE;Quatorze !;annonce joyeuse et très nette du nombre;
+cn14;cn14.wav;TORTUE;Cherche le quatorze !;question curieuse, l'accent sur le nombre;
+an14;an14.wav;TORTUE;Ah, ça, c'est le quatorze.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n15;n15.wav;TORTUE;Quinze !;annonce joyeuse et très nette du nombre;
+cn15;cn15.wav;TORTUE;Où est le quinze ?;question curieuse, l'accent sur le nombre;
+an15;an15.wav;TORTUE;Ça, c'est le quinze.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n16;n16.wav;TORTUE;Seize !;annonce joyeuse et très nette du nombre;
+cn16;cn16.wav;TORTUE;Trouve le seize !;question curieuse, l'accent sur le nombre;
+an16;an16.wav;TORTUE;Ah, ça, c'est le seize.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n17;n17.wav;TORTUE;Dix-sept !;annonce joyeuse et très nette du nombre;
+cn17;cn17.wav;TORTUE;Cherche le dix-sept !;question curieuse, l'accent sur le nombre;
+an17;an17.wav;TORTUE;Ça, c'est le dix-sept.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n18;n18.wav;TORTUE;Dix-huit !;annonce joyeuse et très nette du nombre;
+cn18;cn18.wav;TORTUE;Où est le dix-huit ?;question curieuse, l'accent sur le nombre;
+an18;an18.wav;TORTUE;Ah, ça, c'est le dix-huit.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n19;n19.wav;TORTUE;Dix-neuf !;annonce joyeuse et très nette du nombre;
+cn19;cn19.wav;TORTUE;Trouve le dix-neuf !;question curieuse, l'accent sur le nombre;
+an19;an19.wav;TORTUE;Ça, c'est le dix-neuf.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n20;n20.wav;TORTUE;Voilà le vingt !;annonce joyeuse et très nette du nombre;
+cn20;cn20.wav;TORTUE;Trouve le vingt !;question curieuse, l'accent sur le nombre;
+an20;an20.wav;TORTUE;Ah, ça, c'est le vingt.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n21;n21.wav;TORTUE;Voilà le vingt et un !;annonce joyeuse et très nette du nombre;
+cn21;cn21.wav;TORTUE;Où est le vingt et un ?;question curieuse, l'accent sur le nombre;
+an21;an21.wav;TORTUE;Ça, c'est le vingt et un.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n22;n22.wav;TORTUE;Vingt-deux !;annonce joyeuse et très nette du nombre;
+cn22;cn22.wav;TORTUE;Trouve le vingt-deux !;question curieuse, l'accent sur le nombre;
+an22;an22.wav;TORTUE;Ah, ça, c'est le vingt-deux.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n23;n23.wav;TORTUE;Vingt-trois !;annonce joyeuse et très nette du nombre;
+cn23;cn23.wav;TORTUE;Cherche le vingt-trois !;question curieuse, l'accent sur le nombre;
+an23;an23.wav;TORTUE;Ça, c'est le vingt-trois.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n24;n24.wav;TORTUE;Vingt-quatre !;annonce joyeuse et très nette du nombre;
+cn24;cn24.wav;TORTUE;Où est le vingt-quatre ?;question curieuse, l'accent sur le nombre;
+an24;an24.wav;TORTUE;Ah, ça, c'est le vingt-quatre.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n25;n25.wav;TORTUE;Vingt-cinq !;annonce joyeuse et très nette du nombre;
+cn25;cn25.wav;TORTUE;Trouve le vingt-cinq !;question curieuse, l'accent sur le nombre;
+an25;an25.wav;TORTUE;Ça, c'est le vingt-cinq.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n26;n26.wav;TORTUE;Vingt-six !;annonce joyeuse et très nette du nombre;
+cn26;cn26.wav;TORTUE;Cherche le vingt-six !;question curieuse, l'accent sur le nombre;
+an26;an26.wav;TORTUE;Ah, ça, c'est le vingt-six.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n27;n27.wav;TORTUE;Vingt-sept !;annonce joyeuse et très nette du nombre;
+cn27;cn27.wav;TORTUE;Où est le vingt-sept ?;question curieuse, l'accent sur le nombre;
+an27;an27.wav;TORTUE;Ça, c'est le vingt-sept.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n28;n28.wav;TORTUE;Vingt-huit !;annonce joyeuse et très nette du nombre;
+cn28;cn28.wav;TORTUE;Trouve le vingt-huit !;question curieuse, l'accent sur le nombre;
+an28;an28.wav;TORTUE;Ah, ça, c'est le vingt-huit.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n29;n29.wav;TORTUE;Et vingt-neuf !;annonce joyeuse et très nette du nombre;
+cn29;cn29.wav;TORTUE;Cherche le vingt-neuf !;question curieuse, l'accent sur le nombre;
+an29;an29.wav;TORTUE;Ça, c'est le vingt-neuf.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n30;n30.wav;TORTUE;Trente !;annonce joyeuse et très nette du nombre;
+cn30;cn30.wav;TORTUE;Où est le trente ?;question curieuse, l'accent sur le nombre;
+an30;an30.wav;TORTUE;Ah, ça, c'est le trente.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n31;n31.wav;TORTUE;Trente et un !;annonce joyeuse et très nette du nombre;
+cn31;cn31.wav;TORTUE;Trouve le trente et un !;question curieuse, l'accent sur le nombre;
+an31;an31.wav;TORTUE;Ça, c'est le trente et un.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n32;n32.wav;TORTUE;Trente-deux !;annonce joyeuse et très nette du nombre;
+cn32;cn32.wav;TORTUE;Cherche le trente-deux !;question curieuse, l'accent sur le nombre;
+an32;an32.wav;TORTUE;Ah, ça, c'est le trente-deux.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n33;n33.wav;TORTUE;Trente-trois !;annonce joyeuse et très nette du nombre;
+cn33;cn33.wav;TORTUE;Où est le trente-trois ?;question curieuse, l'accent sur le nombre;
+an33;an33.wav;TORTUE;Ça, c'est le trente-trois.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n34;n34.wav;TORTUE;Trente-quatre !;annonce joyeuse et très nette du nombre;
+cn34;cn34.wav;TORTUE;Trouve le trente-quatre !;question curieuse, l'accent sur le nombre;
+an34;an34.wav;TORTUE;Ah, ça, c'est le trente-quatre.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n35;n35.wav;TORTUE;Trente-cinq !;annonce joyeuse et très nette du nombre;
+cn35;cn35.wav;TORTUE;Cherche le trente-cinq !;question curieuse, l'accent sur le nombre;
+an35;an35.wav;TORTUE;Ça, c'est le trente-cinq.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n36;n36.wav;TORTUE;Trente-six !;annonce joyeuse et très nette du nombre;
+cn36;cn36.wav;TORTUE;Où est le trente-six ?;question curieuse, l'accent sur le nombre;
+an36;an36.wav;TORTUE;Ah, ça, c'est le trente-six.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n37;n37.wav;TORTUE;Trente-sept !;annonce joyeuse et très nette du nombre;
+cn37;cn37.wav;TORTUE;Trouve le trente-sept !;question curieuse, l'accent sur le nombre;
+an37;an37.wav;TORTUE;Ça, c'est le trente-sept.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n38;n38.wav;TORTUE;Trente-huit !;annonce joyeuse et très nette du nombre;
+cn38;cn38.wav;TORTUE;Cherche le trente-huit !;question curieuse, l'accent sur le nombre;
+an38;an38.wav;TORTUE;Ah, ça, c'est le trente-huit.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n39;n39.wav;TORTUE;Trente-neuf !;annonce joyeuse et très nette du nombre;
+cn39;cn39.wav;TORTUE;Où est le trente-neuf ?;question curieuse, l'accent sur le nombre;
+an39;an39.wav;TORTUE;Ça, c'est le trente-neuf.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n40;n40.wav;TORTUE;Quarante !;annonce joyeuse et très nette du nombre;
+cn40;cn40.wav;TORTUE;Trouve le quarante !;question curieuse, l'accent sur le nombre;
+an40;an40.wav;TORTUE;Ah, ça, c'est le quarante.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n41;n41.wav;TORTUE;Quarante et un !;annonce joyeuse et très nette du nombre;
+cn41;cn41.wav;TORTUE;Cherche le quarante et un !;question curieuse, l'accent sur le nombre;
+an41;an41.wav;TORTUE;Ça, c'est le quarante et un.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n42;n42.wav;TORTUE;Quarante-deux !;annonce joyeuse et très nette du nombre;
+cn42;cn42.wav;TORTUE;Où est le quarante-deux ?;question curieuse, l'accent sur le nombre;
+an42;an42.wav;TORTUE;Ah, ça, c'est le quarante-deux.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n43;n43.wav;TORTUE;Quarante-trois !;annonce joyeuse et très nette du nombre;
+cn43;cn43.wav;TORTUE;Trouve le quarante-trois !;question curieuse, l'accent sur le nombre;
+an43;an43.wav;TORTUE;Ça, c'est le quarante-trois.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n44;n44.wav;TORTUE;Quarante-quatre !;annonce joyeuse et très nette du nombre;
+cn44;cn44.wav;TORTUE;Cherche le quarante-quatre !;question curieuse, l'accent sur le nombre;
+an44;an44.wav;TORTUE;Ah, ça, c'est le quarante-quatre.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n45;n45.wav;TORTUE;Quarante-cinq !;annonce joyeuse et très nette du nombre;
+cn45;cn45.wav;TORTUE;Où est le quarante-cinq ?;question curieuse, l'accent sur le nombre;
+an45;an45.wav;TORTUE;Ça, c'est le quarante-cinq.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n46;n46.wav;TORTUE;Quarante-six !;annonce joyeuse et très nette du nombre;
+cn46;cn46.wav;TORTUE;Trouve le quarante-six !;question curieuse, l'accent sur le nombre;
+an46;an46.wav;TORTUE;Ah, ça, c'est le quarante-six.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n47;n47.wav;TORTUE;Quarante-sept !;annonce joyeuse et très nette du nombre;
+cn47;cn47.wav;TORTUE;Cherche le quarante-sept !;question curieuse, l'accent sur le nombre;
+an47;an47.wav;TORTUE;Ça, c'est le quarante-sept.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n48;n48.wav;TORTUE;Quarante-huit !;annonce joyeuse et très nette du nombre;
+cn48;cn48.wav;TORTUE;Où est le quarante-huit ?;question curieuse, l'accent sur le nombre;
+an48;an48.wav;TORTUE;Ah, ça, c'est le quarante-huit.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n49;n49.wav;TORTUE;Quarante-neuf !;annonce joyeuse et très nette du nombre;
+cn49;cn49.wav;TORTUE;Trouve le quarante-neuf !;question curieuse, l'accent sur le nombre;
+an49;an49.wav;TORTUE;Ça, c'est le quarante-neuf.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n50;n50.wav;TORTUE;Cinquante !;annonce joyeuse et très nette du nombre;
+cn50;cn50.wav;TORTUE;Cherche le cinquante !;question curieuse, l'accent sur le nombre;
+an50;an50.wav;TORTUE;Ah, ça, c'est le cinquante.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n51;n51.wav;TORTUE;Cinquante et un !;annonce joyeuse et très nette du nombre;
+cn51;cn51.wav;TORTUE;Où est le cinquante et un ?;question curieuse, l'accent sur le nombre;
+an51;an51.wav;TORTUE;Ça, c'est le cinquante et un.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n52;n52.wav;TORTUE;Cinquante-deux !;annonce joyeuse et très nette du nombre;
+cn52;cn52.wav;TORTUE;Trouve le cinquante-deux !;question curieuse, l'accent sur le nombre;
+an52;an52.wav;TORTUE;Ah, ça, c'est le cinquante-deux.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n53;n53.wav;TORTUE;Cinquante-trois !;annonce joyeuse et très nette du nombre;
+cn53;cn53.wav;TORTUE;Cherche le cinquante-trois !;question curieuse, l'accent sur le nombre;
+an53;an53.wav;TORTUE;Ça, c'est le cinquante-trois.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n54;n54.wav;TORTUE;Cinquante-quatre !;annonce joyeuse et très nette du nombre;
+cn54;cn54.wav;TORTUE;Où est le cinquante-quatre ?;question curieuse, l'accent sur le nombre;
+an54;an54.wav;TORTUE;Ah, ça, c'est le cinquante-quatre.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n55;n55.wav;TORTUE;Cinquante-cinq !;annonce joyeuse et très nette du nombre;
+cn55;cn55.wav;TORTUE;Trouve le cinquante-cinq !;question curieuse, l'accent sur le nombre;
+an55;an55.wav;TORTUE;Ça, c'est le cinquante-cinq.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n56;n56.wav;TORTUE;Cinquante-six !;annonce joyeuse et très nette du nombre;
+cn56;cn56.wav;TORTUE;Cherche le cinquante-six !;question curieuse, l'accent sur le nombre;
+an56;an56.wav;TORTUE;Ah, ça, c'est le cinquante-six.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n57;n57.wav;TORTUE;Cinquante-sept !;annonce joyeuse et très nette du nombre;
+cn57;cn57.wav;TORTUE;Où est le cinquante-sept ?;question curieuse, l'accent sur le nombre;
+an57;an57.wav;TORTUE;Ça, c'est le cinquante-sept.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n58;n58.wav;TORTUE;Cinquante-huit !;annonce joyeuse et très nette du nombre;
+cn58;cn58.wav;TORTUE;Trouve le cinquante-huit !;question curieuse, l'accent sur le nombre;
+an58;an58.wav;TORTUE;Ah, ça, c'est le cinquante-huit.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n59;n59.wav;TORTUE;Cinquante-neuf !;annonce joyeuse et très nette du nombre;
+cn59;cn59.wav;TORTUE;Cherche le cinquante-neuf !;question curieuse, l'accent sur le nombre;
+an59;an59.wav;TORTUE;Ça, c'est le cinquante-neuf.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n60;n60.wav;TORTUE;Soixante !;annonce joyeuse et très nette du nombre;
+cn60;cn60.wav;TORTUE;Où est le soixante ?;question curieuse, l'accent sur le nombre;
+an60;an60.wav;TORTUE;Ah, ça, c'est le soixante.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n61;n61.wav;TORTUE;Soixante et un !;annonce joyeuse et très nette du nombre;
+cn61;cn61.wav;TORTUE;Trouve le soixante et un !;question curieuse, l'accent sur le nombre;
+an61;an61.wav;TORTUE;Ça, c'est le soixante et un.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n62;n62.wav;TORTUE;Soixante-deux !;annonce joyeuse et très nette du nombre;
+cn62;cn62.wav;TORTUE;Cherche le soixante-deux !;question curieuse, l'accent sur le nombre;
+an62;an62.wav;TORTUE;Ah, ça, c'est le soixante-deux.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n63;n63.wav;TORTUE;Soixante-trois !;annonce joyeuse et très nette du nombre;
+cn63;cn63.wav;TORTUE;Où est le soixante-trois ?;question curieuse, l'accent sur le nombre;
+an63;an63.wav;TORTUE;Non, ça, c'est le soixante-trois.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n64;n64.wav;TORTUE;Soixante-quatre !;annonce joyeuse et très nette du nombre;
+cn64;cn64.wav;TORTUE;Trouve le soixante-quatre !;question curieuse, l'accent sur le nombre;
+an64;an64.wav;TORTUE;Ah, ça, c'est le soixante-quatre.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n65;n65.wav;TORTUE;Soixante-cinq !;annonce joyeuse et très nette du nombre;
+cn65;cn65.wav;TORTUE;Cherche le soixante-cinq !;question curieuse, l'accent sur le nombre;
+an65;an65.wav;TORTUE;Ça, c'est le soixante-cinq.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n66;n66.wav;TORTUE;Soixante-six !;annonce joyeuse et très nette du nombre;
+cn66;cn66.wav;TORTUE;Où est le soixante-six ?;question curieuse, l'accent sur le nombre;
+an66;an66.wav;TORTUE;Ah, ça, c'est le soixante-six.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n67;n67.wav;TORTUE;Soixante-sept !;annonce joyeuse et très nette du nombre;
+cn67;cn67.wav;TORTUE;Trouve le soixante-sept !;question curieuse, l'accent sur le nombre;
+an67;an67.wav;TORTUE;Ça, c'est le soixante-sept.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n68;n68.wav;TORTUE;Soixante-huit !;annonce joyeuse et très nette du nombre;
+cn68;cn68.wav;TORTUE;Cherche le soixante-huit !;question curieuse, l'accent sur le nombre;
+an68;an68.wav;TORTUE;Ah, ça, c'est le soixante-huit.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n69;n69.wav;TORTUE;Soixante-neuf !;annonce joyeuse et très nette du nombre;
+cn69;cn69.wav;TORTUE;Où est le soixante-neuf ?;question curieuse, l'accent sur le nombre;
+an69;an69.wav;TORTUE;Ça, c'est le soixante-neuf.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n70;n70.wav;TORTUE;Soixante-dix !;annonce joyeuse et très nette du nombre;
+cn70;cn70.wav;TORTUE;Trouve le soixante-dix !;question curieuse, l'accent sur le nombre;
+an70;an70.wav;TORTUE;Ah, ça, c'est le soixante-dix.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n71;n71.wav;TORTUE;Soixante et onze !;annonce joyeuse et très nette du nombre;
+cn71;cn71.wav;TORTUE;Cherche le soixante et onze !;question curieuse, l'accent sur le nombre;
+an71;an71.wav;TORTUE;Ça, c'est le soixante et onze.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n72;n72.wav;TORTUE;Soixante-douze !;annonce joyeuse et très nette du nombre;
+cn72;cn72.wav;TORTUE;Où est le soixante-douze ?;question curieuse, l'accent sur le nombre;
+an72;an72.wav;TORTUE;Ah, ça, c'est le soixante-douze.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n73;n73.wav;TORTUE;Soixante-treize !;annonce joyeuse et très nette du nombre;
+cn73;cn73.wav;TORTUE;Trouve le soixante-treize !;question curieuse, l'accent sur le nombre;
+an73;an73.wav;TORTUE;Ça, c'est le soixante-treize.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n74;n74.wav;TORTUE;Soixante-quatorze !;annonce joyeuse et très nette du nombre;
+cn74;cn74.wav;TORTUE;Cherche le soixante-quatorze !;question curieuse, l'accent sur le nombre;
+an74;an74.wav;TORTUE;Ah, ça, c'est le soixante-quatorze.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n75;n75.wav;TORTUE;Soixante-quinze !;annonce joyeuse et très nette du nombre;
+cn75;cn75.wav;TORTUE;Où est le soixante-quinze ?;question curieuse, l'accent sur le nombre;
+an75;an75.wav;TORTUE;Ça, c'est le soixante-quinze.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n76;n76.wav;TORTUE;Soixante-seize !;annonce joyeuse et très nette du nombre;
+cn76;cn76.wav;TORTUE;Trouve le soixante-seize !;question curieuse, l'accent sur le nombre;
+an76;an76.wav;TORTUE;Ah, ça, c'est le soixante-seize.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n77;n77.wav;TORTUE;Soixante-dix-sept !;annonce joyeuse et très nette du nombre;
+cn77;cn77.wav;TORTUE;Cherche le soixante-dix-sept !;question curieuse, l'accent sur le nombre;
+an77;an77.wav;TORTUE;Ça, c'est le soixante-dix-sept.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n78;n78.wav;TORTUE;Soixante-dix-huit !;annonce joyeuse et très nette du nombre;
+cn78;cn78.wav;TORTUE;Où est le soixante-dix-huit ?;question curieuse, l'accent sur le nombre;
+an78;an78.wav;TORTUE;Ah, ça, c'est le soixante-dix-huit.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n79;n79.wav;TORTUE;Soixante-dix-neuf !;annonce joyeuse et très nette du nombre;
+cn79;cn79.wav;TORTUE;Trouve le soixante-dix-neuf !;question curieuse, l'accent sur le nombre;
+an79;an79.wav;TORTUE;Ça, c'est le soixante-dix-neuf.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n80;n80.wav;TORTUE;Quatre-vingts !;annonce joyeuse et très nette du nombre;
+cn80;cn80.wav;TORTUE;Cherche le quatre-vingts !;question curieuse, l'accent sur le nombre;
+an80;an80.wav;TORTUE;Ah, ça, c'est le quatre-vingts.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n81;n81.wav;TORTUE;Quatre-vingt-un !;annonce joyeuse et très nette du nombre;
+cn81;cn81.wav;TORTUE;Où est le quatre-vingt-un ?;question curieuse, l'accent sur le nombre;
+an81;an81.wav;TORTUE;Ça, c'est le quatre-vingt-un.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n82;n82.wav;TORTUE;Quatre-vingt-deux !;annonce joyeuse et très nette du nombre;
+cn82;cn82.wav;TORTUE;Trouve le quatre-vingt-deux !;question curieuse, l'accent sur le nombre;
+an82;an82.wav;TORTUE;Ah, ça, c'est le quatre-vingt-deux.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n83;n83.wav;TORTUE;Quatre-vingt-trois !;annonce joyeuse et très nette du nombre;
+cn83;cn83.wav;TORTUE;Cherche le quatre-vingt-trois !;question curieuse, l'accent sur le nombre;
+an83;an83.wav;TORTUE;Ça, c'est le quatre-vingt-trois.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n84;n84.wav;TORTUE;Quatre-vingt-quatre !;annonce joyeuse et très nette du nombre;
+cn84;cn84.wav;TORTUE;Où est le quatre-vingt-quatre ?;question curieuse, l'accent sur le nombre;
+an84;an84.wav;TORTUE;Ah, ça, c'est le quatre-vingt-quatre.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n85;n85.wav;TORTUE;Quatre-vingt-cinq !;annonce joyeuse et très nette du nombre;
+cn85;cn85.wav;TORTUE;Trouve le quatre-vingt-cinq !;question curieuse, l'accent sur le nombre;
+an85;an85.wav;TORTUE;Ça, c'est le quatre-vingt-cinq.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n86;n86.wav;TORTUE;Quatre-vingt-six !;annonce joyeuse et très nette du nombre;
+cn86;cn86.wav;TORTUE;Cherche le quatre-vingt-six !;question curieuse, l'accent sur le nombre;
+an86;an86.wav;TORTUE;Ah, ça, c'est le quatre-vingt-six.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n87;n87.wav;TORTUE;Quatre-vingt-sept !;annonce joyeuse et très nette du nombre;
+cn87;cn87.wav;TORTUE;Où est le quatre-vingt-sept ?;question curieuse, l'accent sur le nombre;
+an87;an87.wav;TORTUE;Ça, c'est le quatre-vingt-sept.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n88;n88.wav;TORTUE;Quatre-vingt-huit !;annonce joyeuse et très nette du nombre;
+cn88;cn88.wav;TORTUE;Trouve le quatre-vingt-huit !;question curieuse, l'accent sur le nombre;
+an88;an88.wav;TORTUE;Ah, ça, c'est le quatre-vingt-huit.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n89;n89.wav;TORTUE;Quatre-vingt-neuf !;annonce joyeuse et très nette du nombre;
+cn89;cn89.wav;TORTUE;Cherche le quatre-vingt-neuf !;question curieuse, l'accent sur le nombre;
+an89;an89.wav;TORTUE;Ça, c'est le quatre-vingt-neuf.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n90;n90.wav;TORTUE;Quatre-vingt-dix !;annonce joyeuse et très nette du nombre;
+cn90;cn90.wav;TORTUE;Cherche le quatre-vingt-dix !;question curieuse, l'accent sur le nombre;
+an90;an90.wav;TORTUE;Ah, ça, c'est le quatre-vingt-dix.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n91;n91.wav;TORTUE;Quatre-vingt-onze !;annonce joyeuse et très nette du nombre;
+cn91;cn91.wav;TORTUE;Trouve le quatre-vingt-onze !;question curieuse, l'accent sur le nombre;
+an91;an91.wav;TORTUE;Ça, c'est le quatre-vingt-onze.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n92;n92.wav;TORTUE;Quatre-vingt-douze !;annonce joyeuse et très nette du nombre;
+cn92;cn92.wav;TORTUE;Cherche le quatre-vingt-douze !;question curieuse, l'accent sur le nombre;
+an92;an92.wav;TORTUE;Ah, ça, c'est le quatre-vingt-douze.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n93;n93.wav;TORTUE;Quatre-vingt-treize !;annonce joyeuse et très nette du nombre;
+cn93;cn93.wav;TORTUE;Où est le quatre-vingt-treize ?;question curieuse, l'accent sur le nombre;
+an93;an93.wav;TORTUE;Ça, c'est le quatre-vingt-treize.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n94;n94.wav;TORTUE;Quatre-vingt-quatorze !;annonce joyeuse et très nette du nombre;
+cn94;cn94.wav;TORTUE;Trouve le quatre-vingt-quatorze !;question curieuse, l'accent sur le nombre;
+an94;an94.wav;TORTUE;Ah, ça, c'est le quatre-vingt-quatorze.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n95;n95.wav;TORTUE;Quatre-vingt-quinze !;annonce joyeuse et très nette du nombre;
+cn95;cn95.wav;TORTUE;Cherche le quatre-vingt-quinze !;question curieuse, l'accent sur le nombre;
+an95;an95.wav;TORTUE;Ça, c'est le quatre-vingt-quinze.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n96;n96.wav;TORTUE;Quatre-vingt-seize !;annonce joyeuse et très nette du nombre;
+cn96;cn96.wav;TORTUE;Où est le quatre-vingt-seize ?;question curieuse, l'accent sur le nombre;
+an96;an96.wav;TORTUE;Ah, ça, c'est le quatre-vingt-seize.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n97;n97.wav;TORTUE;Quatre-vingt-dix-sept !;annonce joyeuse et très nette du nombre;
+cn97;cn97.wav;TORTUE;Trouve le quatre-vingt-dix-sept !;question curieuse, l'accent sur le nombre;
+an97;an97.wav;TORTUE;Ça, c'est le quatre-vingt-dix-sept.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n98;n98.wav;TORTUE;Quatre-vingt-dix-huit !;annonce joyeuse et très nette du nombre;
+cn98;cn98.wav;TORTUE;Cherche le quatre-vingt-dix-huit !;question curieuse, l'accent sur le nombre;
+an98;an98.wav;TORTUE;Ah, ça, c'est le quatre-vingt-dix-huit.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n99;n99.wav;TORTUE;Quatre-vingt-dix-neuf !;annonce joyeuse et très nette du nombre;
+cn99;cn99.wav;TORTUE;Cherche le quatre-vingt-dix-neuf !;question curieuse, l'accent sur le nombre;
+an99;an99.wav;TORTUE;Ça, c'est le quatre-vingt-dix-neuf.;corrige avec douceur, sans déception, l'accent sur le nombre;
+n100;n100.wav;TORTUE;Cent !;annonce joyeuse et très nette du nombre;
+cn100;cn100.wav;TORTUE;Trouve le cent !;question curieuse, l'accent sur le nombre;
+an100;an100.wav;TORTUE;Ah, ça, c'est le cent.;corrige avec douceur, sans déception, l'accent sur le nombre;
+nid10;nid10.wav;TORTUE;Encore dix bébés tortues ! Tu sais compter jusqu'à dix !;fière de l'enfant, l'accent sur le dernier nombre;
+nid20;nid20.wav;TORTUE;Encore dix bébés tortues ! Tu sais compter jusqu'à vingt !;fière de l'enfant, l'accent sur le dernier nombre;
+nid30;nid30.wav;TORTUE;Encore dix bébés tortues ! Tu sais compter jusqu'à trente !;fière de l'enfant, l'accent sur le dernier nombre;
+nid40;nid40.wav;TORTUE;Encore dix bébés tortues ! Tu sais compter jusqu'à quarante !;fière de l'enfant, l'accent sur le dernier nombre;
+nid50;nid50.wav;TORTUE;Encore dix bébés tortues ! Tu sais compter jusqu'à cinquante !;fière de l'enfant, l'accent sur le dernier nombre;
+nid60;nid60.wav;TORTUE;Encore dix bébés tortues ! Tu sais compter jusqu'à soixante !;fière de l'enfant, l'accent sur le dernier nombre;
+nid70;nid70.wav;TORTUE;Encore dix bébés tortues ! Tu sais compter jusqu'à soixante-dix !;fière de l'enfant, l'accent sur le dernier nombre;
+nid80;nid80.wav;TORTUE;Encore dix bébés tortues ! Tu sais compter jusqu'à quatre-vingts !;fière de l'enfant, l'accent sur le dernier nombre;
+nid90;nid90.wav;TORTUE;Encore dix bébés tortues ! Tu sais compter jusqu'à quatre-vingt-dix !;fière de l'enfant, l'accent sur le dernier nombre;
+l-;l-.wav;TORTUE;Le trait d'union !;annonce joyeuse, le nom de la lettre très net;
+cl-;cl-.wav;TORTUE;Où est le trait d'union ?;question curieuse, le nom de la lettre bien détaché;
+al-;al-.wav;TORTUE;Ça, c'est le trait d'union.;corrige avec douceur, le nom de la lettre bien détaché;
+lA;lA.wav;TORTUE;La lettre A !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre A en français
+clA;clA.wav;TORTUE;Où est la lettre A ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre A en français
+alA;alA.wav;TORTUE;Ça, c'est la lettre A.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre A en français
+lB;lB.wav;TORTUE;La lettre B !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre B en français
+clB;clB.wav;TORTUE;Où est la lettre B ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre B en français
+alB;alB.wav;TORTUE;Ça, c'est la lettre B.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre B en français
+lC;lC.wav;TORTUE;La lettre C !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre C en français
+clC;clC.wav;TORTUE;Où est la lettre C ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre C en français
+alC;alC.wav;TORTUE;Ça, c'est la lettre C.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre C en français
+lD;lD.wav;TORTUE;La lettre D !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre D en français
+clD;clD.wav;TORTUE;Où est la lettre D ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre D en français
+alD;alD.wav;TORTUE;Ça, c'est la lettre D.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre D en français
+lE;lE.wav;TORTUE;La lettre eux !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre E en français
+clE;clE.wav;TORTUE;Où est la lettre eux ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre E en français
+alE;alE.wav;TORTUE;Ça, c'est la lettre eux.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre E en français
+lF;lF.wav;TORTUE;La lettre F !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre F en français
+clF;clF.wav;TORTUE;Où est la lettre F ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre F en français
+alF;alF.wav;TORTUE;Ça, c'est la lettre F.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre F en français
+lG;lG.wav;TORTUE;La lettre G !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre G en français
+clG;clG.wav;TORTUE;Où est la lettre G ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre G en français
+alG;alG.wav;TORTUE;Ça, c'est la lettre G.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre G en français
+lH;lH.wav;TORTUE;La lettre ache !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre H en français
+clH;clH.wav;TORTUE;Où est la lettre ache ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre H en français
+alH;alH.wav;TORTUE;Ça, c'est la lettre ache.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre H en français
+lI;lI.wav;TORTUE;La lettre I !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre I en français
+clI;clI.wav;TORTUE;Où est la lettre I ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre I en français
+alI;alI.wav;TORTUE;Ça, c'est la lettre I.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre I en français
+lJ;lJ.wav;TORTUE;La lettre J !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre J en français
+clJ;clJ.wav;TORTUE;Où est la lettre J ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre J en français
+alJ;alJ.wav;TORTUE;Ça, c'est la lettre J.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre J en français
+lK;lK.wav;TORTUE;La lettre K !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre K en français
+clK;clK.wav;TORTUE;Où est la lettre K ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre K en français
+alK;alK.wav;TORTUE;Ça, c'est la lettre K.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre K en français
+lL;lL.wav;TORTUE;La lettre L !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre L en français
+clL;clL.wav;TORTUE;Où est la lettre L ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre L en français
+alL;alL.wav;TORTUE;Ça, c'est la lettre L.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre L en français
+lM;lM.wav;TORTUE;La lettre M !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre M en français
+clM;clM.wav;TORTUE;Où est la lettre M ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre M en français
+alM;alM.wav;TORTUE;Ça, c'est la lettre M.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre M en français
+lN;lN.wav;TORTUE;La lettre N !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre N en français
+clN;clN.wav;TORTUE;Où est la lettre N ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre N en français
+alN;alN.wav;TORTUE;Ça, c'est la lettre N.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre N en français
+lO;lO.wav;TORTUE;La lettre O !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre O en français
+clO;clO.wav;TORTUE;Où est la lettre O ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre O en français
+alO;alO.wav;TORTUE;Ça, c'est la lettre O.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre O en français
+lP;lP.wav;TORTUE;La lettre P !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre P en français
+clP;clP.wav;TORTUE;Où est la lettre P ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre P en français
+alP;alP.wav;TORTUE;Ça, c'est la lettre P.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre P en français
+lQ;lQ.wav;TORTUE;La lettre Q !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre Q en français
+clQ;clQ.wav;TORTUE;Où est la lettre Q ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre Q en français
+alQ;alQ.wav;TORTUE;Ça, c'est la lettre Q.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre Q en français
+lR;lR.wav;TORTUE;La lettre R !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre R en français
+clR;clR.wav;TORTUE;Où est la lettre R ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre R en français
+alR;alR.wav;TORTUE;Ça, c'est la lettre R.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre R en français
+lS;lS.wav;TORTUE;La lettre S !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre S en français
+clS;clS.wav;TORTUE;Où est la lettre S ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre S en français
+alS;alS.wav;TORTUE;Ça, c'est la lettre S.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre S en français
+lT;lT.wav;TORTUE;La lettre T !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre T en français
+clT;clT.wav;TORTUE;Où est la lettre T ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre T en français
+alT;alT.wav;TORTUE;Ça, c'est la lettre T.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre T en français
+lU;lU.wav;TORTUE;La lettre U !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre U en français
+clU;clU.wav;TORTUE;Où est la lettre U ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre U en français
+alU;alU.wav;TORTUE;Ça, c'est la lettre U.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre U en français
+lV;lV.wav;TORTUE;La lettre V !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre V en français
+clV;clV.wav;TORTUE;Où est la lettre V ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre V en français
+alV;alV.wav;TORTUE;Ça, c'est la lettre V.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre V en français
+lW;lW.wav;TORTUE;La lettre double vé !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre W en français
+clW;clW.wav;TORTUE;Où est la lettre double vé ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre W en français
+alW;alW.wav;TORTUE;Ça, c'est la lettre double vé.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre W en français
+lX;lX.wav;TORTUE;La lettre X !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre X en français
+clX;clX.wav;TORTUE;Où est la lettre X ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre X en français
+alX;alX.wav;TORTUE;Ça, c'est la lettre X.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre X en français
+lY;lY.wav;TORTUE;La lettre i grec !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre Y en français
+clY;clY.wav;TORTUE;Où est la lettre i grec ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre Y en français
+alY;alY.wav;TORTUE;Ça, c'est la lettre i grec.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre Y en français
+lZ;lZ.wav;TORTUE;La lettre Z !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre Z en français
+clZ;clZ.wav;TORTUE;Où est la lettre Z ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre Z en français
+alZ;alZ.wav;TORTUE;Ça, c'est la lettre Z.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre Z en français
+lÉ;lÉ.wav;TORTUE;La lettre é, avec un accent aigu !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre É en français
+clÉ;clÉ.wav;TORTUE;Où est la lettre é, avec un accent aigu ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre É en français
+alÉ;alÉ.wav;TORTUE;Ça, c'est la lettre é, avec un accent aigu.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre É en français
+lÂ;lÂ.wav;TORTUE;La lettre a, avec un chapeau !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre Â en français
+clÂ;clÂ.wav;TORTUE;Où est la lettre a, avec un chapeau ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre Â en français
+alÂ;alÂ.wav;TORTUE;Ça, c'est la lettre a, avec un chapeau.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre Â en français
+lÈ;lÈ.wav;TORTUE;La lettre è, avec un accent grave !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre È en français
+clÈ;clÈ.wav;TORTUE;Où est la lettre è, avec un accent grave ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre È en français
+alÈ;alÈ.wav;TORTUE;Ça, c'est la lettre è, avec un accent grave.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre È en français
+lÊ;lÊ.wav;TORTUE;La lettre ê, avec un chapeau !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre Ê en français
+clÊ;clÊ.wav;TORTUE;Où est la lettre ê, avec un chapeau ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre Ê en français
+alÊ;alÊ.wav;TORTUE;Ça, c'est la lettre ê, avec un chapeau.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre Ê en français
+lË;lË.wav;TORTUE;La lettre eux, avec deux petits points !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre Ë en français
+clË;clË.wav;TORTUE;Où est la lettre eux, avec deux petits points ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre Ë en français
+alË;alË.wav;TORTUE;Ça, c'est la lettre eux, avec deux petits points.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre Ë en français
+lÏ;lÏ.wav;TORTUE;La lettre i, avec deux petits points !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre Ï en français
+clÏ;clÏ.wav;TORTUE;Où est la lettre i, avec deux petits points ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre Ï en français
+alÏ;alÏ.wav;TORTUE;Ça, c'est la lettre i, avec deux petits points.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre Ï en français
+lÎ;lÎ.wav;TORTUE;La lettre i, avec un chapeau !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre Î en français
+clÎ;clÎ.wav;TORTUE;Où est la lettre i, avec un chapeau ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre Î en français
+alÎ;alÎ.wav;TORTUE;Ça, c'est la lettre i, avec un chapeau.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre Î en français
+lÔ;lÔ.wav;TORTUE;La lettre o, avec un chapeau !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre Ô en français
+clÔ;clÔ.wav;TORTUE;Où est la lettre o, avec un chapeau ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre Ô en français
+alÔ;alÔ.wav;TORTUE;Ça, c'est la lettre o, avec un chapeau.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre Ô en français
+lÇ;lÇ.wav;TORTUE;La lettre c, avec une cédille !;annonce joyeuse, le nom de la lettre très net;Nom de la lettre Ç en français
+clÇ;clÇ.wav;TORTUE;Où est la lettre c, avec une cédille ?;question curieuse, le nom de la lettre bien détaché;Nom de la lettre Ç en français
+alÇ;alÇ.wav;TORTUE;Ça, c'est la lettre c, avec une cédille.;corrige avec douceur, le nom de la lettre bien détaché;Nom de la lettre Ç en français
+m_LUNE;m_LUNE.wav;TORTUE;La lune !;le mot très net, joyeux;
+am_LUNE;am_LUNE.wav;TORTUE;Ah, ça, c'est la lune.;corrige avec douceur, l'accent sur le mot;
+em_LUNE;em_LUNE.wav;TORTUE;Tu as écrit : lune ! Bravo !;fière, enthousiaste;
+tm_LUNE;tm_LUNE.wav;TORTUE;On va écrire : lune !;donne envie, complice;
+s_lu;s_lu.wav;TORTUE;lu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : LU dans LUNE (la lune). Même son que « lu »
+s_neu;s_neu.wav;TORTUE;neu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : NE dans LUNE (la lune) ; NE dans JULINE (Juline) ; NE dans BANANE (la banane). Même son que « ne »"
+m_RAIE;m_RAIE.wav;TORTUE;Voici la raie !;le mot très net, joyeux;
+am_RAIE;am_RAIE.wav;TORTUE;Ah, ça, c'est la raie.;corrige avec douceur, l'accent sur le mot;
+em_RAIE;em_RAIE.wav;TORTUE;Tu as écrit : raie ! Bravo !;fière, enthousiaste;
+tm_RAIE;tm_RAIE.wav;TORTUE;On va écrire : raie !;donne envie, complice;
+s_raie;s_raie.wav;TORTUE;raie.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : RAIE dans RAIE (la raie)
+m_SEAU;m_SEAU.wav;TORTUE;Le seau !;le mot très net, joyeux;
+am_SEAU;am_SEAU.wav;TORTUE;Ah, ça, c'est le seau.;corrige avec douceur, l'accent sur le mot;
+em_SEAU;em_SEAU.wav;TORTUE;Tu as écrit : seau ! Bravo !;fière, enthousiaste;
+tm_SEAU;tm_SEAU.wav;TORTUE;On va écrire le mot seau !;donne envie, complice;
+s_seau;s_seau.wav;TORTUE;seau.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : SEAU dans SEAU (le seau)
+m_CHAT;m_CHAT.wav;TORTUE;Le chat !;le mot très net, joyeux;
+am_CHAT;am_CHAT.wav;TORTUE;Ah, ça, c'est le chat.;corrige avec douceur, l'accent sur le mot;
+em_CHAT;em_CHAT.wav;TORTUE;Tu as écrit : chat ! Bravo !;fière, enthousiaste;
+tm_CHAT;tm_CHAT.wav;TORTUE;On va écrire : chat !;donne envie, complice;
+s_chat;s_chat.wav;TORTUE;chat.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : CHAT dans CHAT (le chat) ; CHA dans CHAPEAU (le chapeau) ; CHÂ dans CHÂTEAU (le château)"
+m_VÉLO;m_VÉLO.wav;TORTUE;Le vélo !;le mot très net, joyeux;
+am_VÉLO;am_VÉLO.wav;TORTUE;Ah, ça, c'est le vélo.;corrige avec douceur, l'accent sur le mot;
+em_VÉLO;em_VÉLO.wav;TORTUE;Tu as écrit : vélo ! Bravo !;fière, enthousiaste;
+tm_VÉLO;tm_VÉLO.wav;TORTUE;On va écrire : vélo !;donne envie, complice;
+s_vé;s_vé.wav;TORTUE;vé.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : VÉ dans VÉLO (le vélo). Même son que « V »
+s_lo;s_lo.wav;TORTUE;lo.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : LO dans VÉLO (le vélo). Même son que « l'eau »
+m_JULINE;m_JULINE.wav;TORTUE;Juline !;le mot très net, joyeux;
+am_JULINE;am_JULINE.wav;TORTUE;Ah, ça, c'est Juline.;corrige avec douceur, l'accent sur le mot;
+em_JULINE;em_JULINE.wav;TORTUE;Tu as écrit : Juline ! Bravo !;fière, enthousiaste;
+tm_JULINE;tm_JULINE.wav;TORTUE;On va écrire : Juline !;donne envie, complice;
+s_ju;s_ju.wav;TORTUE;ju.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : JU dans JULINE (Juline)
+s_li;s_li.wav;TORTUE;li.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : LI dans JULINE (Juline) ; LIT dans LIT (le lit) ; LI dans LIVRE (le livre). Même son que « lit »"
+m_MOTO;m_MOTO.wav;TORTUE;La moto !;le mot très net, joyeux;
+am_MOTO;am_MOTO.wav;TORTUE;Ah, ça, c'est la moto.;corrige avec douceur, l'accent sur le mot;
+em_MOTO;em_MOTO.wav;TORTUE;Tu as écrit : moto ! Bravo !;fière, enthousiaste;
+tm_MOTO;tm_MOTO.wav;TORTUE;On va écrire : moto !;donne envie, complice;
+s_mo;s_mo.wav;TORTUE;mo.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MO dans MOTO (la moto). Même son que « mot »
+s_to;s_to.wav;TORTUE;to.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : TO dans MOTO (la moto) ; TEAU dans BATEAU (le bateau) ; TO dans TOMATE (la tomate). Même son que « tôt »"
+m_ROBE;m_ROBE.wav;TORTUE;La robe !;le mot très net, joyeux;
+am_ROBE;am_ROBE.wav;TORTUE;Ah, ça, c'est la robe.;corrige avec douceur, l'accent sur le mot;
+em_ROBE;em_ROBE.wav;TORTUE;Tu as écrit : robe ! Bravo !;fière, enthousiaste;
+tm_ROBE;tm_ROBE.wav;TORTUE;On va écrire : robe !;donne envie, complice;
+s_ro;s_ro.wav;TORTUE;ro.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : RO dans ROBE (la robe) ; ROT dans CAROTTE (la carotte). Même son que « rôt »"
+s_beu;s_beu.wav;TORTUE;beu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : BE dans ROBE (la robe) ; BE dans CRABE (le crabe)"
+m_CLÉ;m_CLÉ.wav;TORTUE;La clé !;le mot très net, joyeux;
+am_CLÉ;am_CLÉ.wav;TORTUE;Ah, ça, c'est la clé.;corrige avec douceur, l'accent sur le mot;
+em_CLÉ;em_CLÉ.wav;TORTUE;Tu as écrit : clé ! Bravo !;fière, enthousiaste;
+tm_CLÉ;tm_CLÉ.wav;TORTUE;On va écrire : clé !;donne envie, complice;
+s_clé;s_clé.wav;TORTUE;clé.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : CLÉ dans CLÉ (la clé)
+m_LIT;m_LIT.wav;TORTUE;Le lit !;le mot très net, joyeux;
+am_LIT;am_LIT.wav;TORTUE;Ah, ça, c'est le lit.;corrige avec douceur, l'accent sur le mot;
+em_LIT;em_LIT.wav;TORTUE;Tu as écrit : lit ! Bravo !;fière, enthousiaste;
+tm_LIT;tm_LIT.wav;TORTUE;On va écrire : lit !;donne envie, complice;
+m_ÎLE;m_ÎLE.wav;TORTUE;L'île !;le mot très net, joyeux;
+am_ÎLE;am_ÎLE.wav;TORTUE;Ah, ça, c'est l'île.;corrige avec douceur, l'accent sur le mot;
+em_ÎLE;em_ÎLE.wav;TORTUE;Tu as écrit : île ! Bravo !;fière, enthousiaste;
+tm_ÎLE;tm_ÎLE.wav;TORTUE;On va écrire : île !;donne envie, complice;
+s_i;s_i.wav;TORTUE;i.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : Î dans ÎLE (l'île). Même son que « hi »
+s_leu;s_leu.wav;TORTUE;leu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : LE dans ÎLE (l'île) ; LE dans PELLE (la pelle) ; LE dans ÉTOILE (l'étoile). Même son que « le »"
+m_NID;m_NID.wav;TORTUE;Le nid !;le mot très net, joyeux;
+am_NID;am_NID.wav;TORTUE;Ah, ça, c'est le nid.;corrige avec douceur, l'accent sur le mot;
+em_NID;em_NID.wav;TORTUE;Tu as écrit : nid ! Bravo !;fière, enthousiaste;
+tm_NID;tm_NID.wav;TORTUE;On va écrire : nid !;donne envie, complice;
+s_ni;s_ni.wav;TORTUE;ni.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : NID dans NID (le nid). Même son que « nid »
+m_LOUP;m_LOUP.wav;TORTUE;Le loup !;le mot très net, joyeux;
+am_LOUP;am_LOUP.wav;TORTUE;Ah, ça, c'est le loup.;corrige avec douceur, l'accent sur le mot;
+em_LOUP;em_LOUP.wav;TORTUE;Tu as écrit : loup ! Bravo !;fière, enthousiaste;
+tm_LOUP;tm_LOUP.wav;TORTUE;On va écrire : loup !;donne envie, complice;
+s_lou;s_lou.wav;TORTUE;lou.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : LOUP dans LOUP (le loup) ; LOU dans LOUTRE (la loutre)"
+m_POMME;m_POMME.wav;TORTUE;La pomme !;le mot très net, joyeux;
+am_POMME;am_POMME.wav;TORTUE;Ah, ça, c'est la pomme.;corrige avec douceur, l'accent sur le mot;
+em_POMME;em_POMME.wav;TORTUE;Tu as écrit : pomme ! Bravo !;fière, enthousiaste;
+tm_POMME;tm_POMME.wav;TORTUE;On va écrire : pomme !;donne envie, complice;
+s_po;s_po.wav;TORTUE;po.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : POM dans POMME (la pomme) ; PEAU dans CHAPEAU (le chapeau). Même son que « peau »"
+s_meu;s_meu.wav;TORTUE;meu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : ME dans POMME (la pomme)
+m_VACHE;m_VACHE.wav;TORTUE;La vache !;le mot très net, joyeux;
+am_VACHE;am_VACHE.wav;TORTUE;Ah, ça, c'est la vache.;corrige avec douceur, l'accent sur le mot;
+em_VACHE;em_VACHE.wav;TORTUE;Tu as écrit : vache ! Bravo !;fière, enthousiaste;
+tm_VACHE;tm_VACHE.wav;TORTUE;On va écrire : vache !;donne envie, complice;
+s_va;s_va.wav;TORTUE;va.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : VA dans VACHE (la vache). Même son que « va »
+s_cheu;s_cheu.wav;TORTUE;cheu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : CHE dans VACHE (la vache)
+m_AVION;m_AVION.wav;TORTUE;L'avion !;le mot très net, joyeux;
+am_AVION;am_AVION.wav;TORTUE;Ah, ça, c'est l'avion.;corrige avec douceur, l'accent sur le mot;
+em_AVION;em_AVION.wav;TORTUE;Tu as écrit : avion ! Bravo !;fière, enthousiaste;
+tm_AVION;tm_AVION.wav;TORTUE;On va écrire : avion !;donne envie, complice;
+s_a;s_a.wav;TORTUE;a.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : A dans AVION (l'avion). Même son que « ah »
+s_vion;s_vion.wav;TORTUE;vion.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : VION dans AVION (l'avion)
+m_CRABE;m_CRABE.wav;TORTUE;Le crabe !;le mot très net, joyeux;
+am_CRABE;am_CRABE.wav;TORTUE;Ah, ça, c'est le crabe.;corrige avec douceur, l'accent sur le mot;
+em_CRABE;em_CRABE.wav;TORTUE;Tu as écrit : crabe ! Bravo !;fière, enthousiaste;
+tm_CRABE;tm_CRABE.wav;TORTUE;On va écrire : crabe !;donne envie, complice;
+s_cra;s_cra.wav;TORTUE;cra.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : CRA dans CRABE (le crabe)
+m_PELLE;m_PELLE.wav;TORTUE;La pelle !;le mot très net, joyeux;
+am_PELLE;am_PELLE.wav;TORTUE;Ah, ça, c'est la pelle.;corrige avec douceur, l'accent sur le mot;
+em_PELLE;em_PELLE.wav;TORTUE;Tu as écrit : pelle ! Bravo !;fière, enthousiaste;
+tm_PELLE;tm_PELLE.wav;TORTUE;On va écrire : pelle !;donne envie, complice;
+s_pel;s_pel.wav;TORTUE;pel.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : PEL dans PELLE (la pelle)
+m_TORTUE;m_TORTUE.wav;TORTUE;La tortue !;le mot très net, joyeux;
+am_TORTUE;am_TORTUE.wav;TORTUE;Ah, ça, c'est la tortue.;corrige avec douceur, l'accent sur le mot;
+em_TORTUE;em_TORTUE.wav;TORTUE;Tu as écrit : tortue ! Bravo !;fière, enthousiaste;
+tm_TORTUE;tm_TORTUE.wav;TORTUE;On va écrire : tortue !;donne envie, complice;
+s_tor;s_tor.wav;TORTUE;tor.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : TOR dans TORTUE (la tortue)
+s_tu;s_tu.wav;TORTUE;tu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : TUE dans TORTUE (la tortue). Même son que « tu »
+m_SAPIN;m_SAPIN.wav;TORTUE;Le sapin !;le mot très net, joyeux;
+am_SAPIN;am_SAPIN.wav;TORTUE;Ah, ça, c'est le sapin.;corrige avec douceur, l'accent sur le mot;
+em_SAPIN;em_SAPIN.wav;TORTUE;Tu as écrit : sapin ! Bravo !;fière, enthousiaste;
+tm_SAPIN;tm_SAPIN.wav;TORTUE;On va écrire : sapin !;donne envie, complice;
+s_sa;s_sa.wav;TORTUE;sa.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : SA dans SAPIN (le sapin). Même son que « ça »
+s_pin;s_pin.wav;TORTUE;pin.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : PIN dans SAPIN (le sapin) ; PAIN dans PAIN (le pain) ; PIN dans LAPIN (le lapin). Même son que « pain »"
+m_LION;m_LION.wav;TORTUE;Le lion !;le mot très net, joyeux;
+am_LION;am_LION.wav;TORTUE;Ah, ça, c'est le lion.;corrige avec douceur, l'accent sur le mot;
+em_LION;em_LION.wav;TORTUE;Tu as écrit : lion ! Bravo !;fière, enthousiaste;
+tm_LION;tm_LION.wav;TORTUE;On va écrire : lion !;donne envie, complice;
+s_lion;s_lion.wav;TORTUE;lion.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : LION dans LION (le lion). Même son que « lion »
+m_OURS;m_OURS.wav;TORTUE;L'ours !;le mot très net, joyeux;
+am_OURS;am_OURS.wav;TORTUE;Ah, ça, c'est l'ours.;corrige avec douceur, l'accent sur le mot;
+em_OURS;em_OURS.wav;TORTUE;Tu as écrit : ours ! Bravo !;fière, enthousiaste;
+tm_OURS;tm_OURS.wav;TORTUE;On va écrire : ours !;donne envie, complice;
+s_ours;s_ours.wav;TORTUE;ours.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : OURS dans OURS (l'ours). Même son que « ours »
+m_PAIN;m_PAIN.wav;TORTUE;Le pain !;le mot très net, joyeux;
+am_PAIN;am_PAIN.wav;TORTUE;Ah, ça, c'est le pain.;corrige avec douceur, l'accent sur le mot;
+em_PAIN;em_PAIN.wav;TORTUE;Tu as écrit : pain ! Bravo !;fière, enthousiaste;
+tm_PAIN;tm_PAIN.wav;TORTUE;On va écrire : pain !;donne envie, complice;
+m_POIRE;m_POIRE.wav;TORTUE;La poire !;le mot très net, joyeux;
+am_POIRE;am_POIRE.wav;TORTUE;Ah, ça, c'est la poire.;corrige avec douceur, l'accent sur le mot;
+em_POIRE;em_POIRE.wav;TORTUE;Tu as écrit : poire ! Bravo !;fière, enthousiaste;
+tm_POIRE;tm_POIRE.wav;TORTUE;On va écrire : poire !;donne envie, complice;
+s_poi;s_poi.wav;TORTUE;poi.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : POI dans POIRE (la poire) ; POIS dans POISSON (le poisson)"
+s_reu;s_reu.wav;TORTUE;reu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : RE dans POIRE (la poire) ; RE dans PHARE (le phare) ; RE dans REQUIN (le requin). Même son que « re »"
+m_FUSÉE;m_FUSÉE.wav;TORTUE;La fusée !;le mot très net, joyeux;
+am_FUSÉE;am_FUSÉE.wav;TORTUE;Ah, ça, c'est la fusée.;corrige avec douceur, l'accent sur le mot;
+em_FUSÉE;em_FUSÉE.wav;TORTUE;Tu as écrit : fusée ! Bravo !;fière, enthousiaste;
+tm_FUSÉE;tm_FUSÉE.wav;TORTUE;On va écrire : fusée !;donne envie, complice;
+s_fu;s_fu.wav;TORTUE;fu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : FU dans FUSÉE (la fusée). Même son que « fut »
+s_zé;s_zé.wav;TORTUE;zé.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : SÉE dans FUSÉE (la fusée)
+m_LAPIN;m_LAPIN.wav;TORTUE;Le lapin !;le mot très net, joyeux;
+am_LAPIN;am_LAPIN.wav;TORTUE;Ah, ça, c'est le lapin.;corrige avec douceur, l'accent sur le mot;
+em_LAPIN;em_LAPIN.wav;TORTUE;Tu as écrit : lapin ! Bravo !;fière, enthousiaste;
+tm_LAPIN;tm_LAPIN.wav;TORTUE;On va écrire le mot lapin !;donne envie, complice;
+s_la;s_la.wav;TORTUE;la.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : LA dans LAPIN (le lapin)
+m_LIVRE;m_LIVRE.wav;TORTUE;Le livre !;le mot très net, joyeux;
+am_LIVRE;am_LIVRE.wav;TORTUE;Ah, ça, c'est le livre.;corrige avec douceur, l'accent sur le mot;
+em_LIVRE;em_LIVRE.wav;TORTUE;Tu as écrit : livre ! Bravo !;fière, enthousiaste;
+tm_LIVRE;tm_LIVRE.wav;TORTUE;On va écrire : livre !;donne envie, complice;
+s_vreu;s_vreu.wav;TORTUE;vreu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : VRE dans LIVRE (le livre)
+m_MAISON;m_MAISON.wav;TORTUE;La maison !;le mot très net, joyeux;
+am_MAISON;am_MAISON.wav;TORTUE;Ah, ça, c'est la maison.;corrige avec douceur, l'accent sur le mot;
+em_MAISON;em_MAISON.wav;TORTUE;Tu as écrit : maison ! Bravo !;fière, enthousiaste;
+tm_MAISON;tm_MAISON.wav;TORTUE;On va écrire : maison !;donne envie, complice;
+s_mè;s_mè.wav;TORTUE;mè.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MAI dans MAISON (la maison)
+s_son;s_son.wav;TORTUE;son.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : SON dans MAISON (la maison) ; SON dans POISSON (le poisson). Même son que « son »"
+m_BALLON;m_BALLON.wav;TORTUE;Le ballon !;le mot très net, joyeux;
+am_BALLON;am_BALLON.wav;TORTUE;Ah, ça, c'est le ballon.;corrige avec douceur, l'accent sur le mot;
+em_BALLON;em_BALLON.wav;TORTUE;Tu as écrit : ballon ! Bravo !;fière, enthousiaste;
+tm_BALLON;tm_BALLON.wav;TORTUE;On va écrire : ballon !;donne envie, complice;
+s_ba;s_ba.wav;TORTUE;ba.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : BAL dans BALLON (le ballon) ; BA dans BATEAU (le bateau) ; BA dans BANANE (la banane)"
+s_lon;s_lon.wav;TORTUE;lon.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : LON dans BALLON (le ballon)
+m_BATEAU;m_BATEAU.wav;TORTUE;Le bateau !;le mot très net, joyeux;
+am_BATEAU;am_BATEAU.wav;TORTUE;Ah, ça, c'est le bateau.;corrige avec douceur, l'accent sur le mot;
+em_BATEAU;em_BATEAU.wav;TORTUE;Tu as écrit : bateau ! Bravo !;fière, enthousiaste;
+tm_BATEAU;tm_BATEAU.wav;TORTUE;On va écrire : bateau !;donne envie, complice;
+m_ALGUE;m_ALGUE.wav;TORTUE;L'algue !;le mot très net, joyeux;
+am_ALGUE;am_ALGUE.wav;TORTUE;Ah, ça, c'est l'algue.;corrige avec douceur, l'accent sur le mot;
+em_ALGUE;em_ALGUE.wav;TORTUE;Tu as écrit : algue ! Bravo !;fière, enthousiaste;
+tm_ALGUE;tm_ALGUE.wav;TORTUE;On va écrire : algue !;donne envie, complice;
+s_al;s_al.wav;TORTUE;al.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : AL dans ALGUE (l'algue)
+s_gueu;s_gueu.wav;TORTUE;gueu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : GUE dans ALGUE (l'algue)
+m_PHARE;m_PHARE.wav;TORTUE;Le phare !;le mot très net, joyeux;
+am_PHARE;am_PHARE.wav;TORTUE;Ah, ça, c'est le phare.;corrige avec douceur, l'accent sur le mot;
+em_PHARE;em_PHARE.wav;TORTUE;Tu as écrit : phare ! Bravo !;fière, enthousiaste;
+tm_PHARE;tm_PHARE.wav;TORTUE;On va écrire : phare !;donne envie, complice;
+s_fa;s_fa.wav;TORTUE;fa.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : PHA dans PHARE (le phare)
+m_GLACE;m_GLACE.wav;TORTUE;La glace !;le mot très net, joyeux;
+am_GLACE;am_GLACE.wav;TORTUE;Ah, ça, c'est la glace.;corrige avec douceur, l'accent sur le mot;
+em_GLACE;em_GLACE.wav;TORTUE;Tu as écrit : glace ! Bravo !;fière, enthousiaste;
+tm_GLACE;tm_GLACE.wav;TORTUE;On va écrire : glace !;donne envie, complice;
+s_gla;s_gla.wav;TORTUE;gla.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : GLA dans GLACE (la glace)
+s_seu;s_seu.wav;TORTUE;seu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : CE dans GLACE (la glace) ; SE dans MORSE (le morse) ; CE dans CERISE (la cerise). Même son que « se »"
+m_ANCRE;m_ANCRE.wav;TORTUE;L'ancre !;le mot très net, joyeux;
+am_ANCRE;am_ANCRE.wav;TORTUE;Ah, ça, c'est l'ancre.;corrige avec douceur, l'accent sur le mot;
+em_ANCRE;em_ANCRE.wav;TORTUE;Tu as écrit : ancre ! Bravo !;fière, enthousiaste;
+tm_ANCRE;tm_ANCRE.wav;TORTUE;On va écrire : ancre !;donne envie, complice;
+s_an;s_an.wav;TORTUE;an.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : AN dans ANCRE (l'ancre). Même son que « en »
+s_creu;s_creu.wav;TORTUE;creu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : CRE dans ANCRE (l'ancre) ; CRE dans CREVETTE (la crevette)"
+m_MORSE;m_MORSE.wav;TORTUE;Le morse !;le mot très net, joyeux;
+am_MORSE;am_MORSE.wav;TORTUE;Ah, ça, c'est le morse.;corrige avec douceur, l'accent sur le mot;
+em_MORSE;em_MORSE.wav;TORTUE;Tu as écrit : morse ! Bravo !;fière, enthousiaste;
+tm_MORSE;tm_MORSE.wav;TORTUE;On va écrire : morse !;donne envie, complice;
+s_mor;s_mor.wav;TORTUE;mor.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MOR dans MORSE (le morse)
+m_MÉDUSE;m_MÉDUSE.wav;TORTUE;La méduse !;le mot très net, joyeux;
+am_MÉDUSE;am_MÉDUSE.wav;TORTUE;Ah, ça, c'est la méduse.;corrige avec douceur, l'accent sur le mot;
+em_MÉDUSE;em_MÉDUSE.wav;TORTUE;Tu as écrit : méduse ! Bravo !;fière, enthousiaste;
+tm_MÉDUSE;tm_MÉDUSE.wav;TORTUE;On va écrire : méduse !;donne envie, complice;
+s_mé;s_mé.wav;TORTUE;mé.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MÉ dans MÉDUSE (la méduse)
+s_du;s_du.wav;TORTUE;du.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : DU dans MÉDUSE (la méduse)
+s_zeu;s_zeu.wav;TORTUE;zeu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : SE dans MÉDUSE (la méduse) ; SE dans CERISE (la cerise) ; SE dans FRAISE (la fraise)"
+m_TOMATE;m_TOMATE.wav;TORTUE;La tomate !;le mot très net, joyeux;
+am_TOMATE;am_TOMATE.wav;TORTUE;Ah, ça, c'est la tomate.;corrige avec douceur, l'accent sur le mot;
+em_TOMATE;em_TOMATE.wav;TORTUE;Tu as écrit : tomate ! Bravo !;fière, enthousiaste;
+tm_TOMATE;tm_TOMATE.wav;TORTUE;On va écrire : tomate !;donne envie, complice;
+s_ma;s_ma.wav;TORTUE;ma.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MA dans TOMATE (la tomate)
+s_teu;s_teu.wav;TORTUE;teu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : TE dans TOMATE (la tomate) ; TE dans CAROTTE (la carotte) ; TE dans MOUETTE (la mouette). Même son que « te »"
+m_BANANE;m_BANANE.wav;TORTUE;La banane !;le mot très net, joyeux;
+am_BANANE;am_BANANE.wav;TORTUE;Ah, ça, c'est la banane.;corrige avec douceur, l'accent sur le mot;
+em_BANANE;em_BANANE.wav;TORTUE;Tu as écrit : banane ! Bravo !;fière, enthousiaste;
+tm_BANANE;tm_BANANE.wav;TORTUE;On va écrire : banane !;donne envie, complice;
+s_na;s_na.wav;TORTUE;na.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : NA dans BANANE (la banane)
+m_CERISE;m_CERISE.wav;TORTUE;La cerise !;le mot très net, joyeux;
+am_CERISE;am_CERISE.wav;TORTUE;Ah, ça, c'est la cerise.;corrige avec douceur, l'accent sur le mot;
+em_CERISE;em_CERISE.wav;TORTUE;Tu as écrit : cerise ! Bravo !;fière, enthousiaste;
+tm_CERISE;tm_CERISE.wav;TORTUE;On va écrire : cerise !;donne envie, complice;
+s_ri;s_ri.wav;TORTUE;ri.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : RI dans CERISE (la cerise) ; RIS dans SOURIS (la souris)"
+m_ÉTOILE;m_ÉTOILE.wav;TORTUE;L'étoile !;le mot très net, joyeux;
+am_ÉTOILE;am_ÉTOILE.wav;TORTUE;Ah, ça, c'est l'étoile.;corrige avec douceur, l'accent sur le mot;
+em_ÉTOILE;em_ÉTOILE.wav;TORTUE;Tu as écrit : étoile ! Bravo !;fière, enthousiaste;
+tm_ÉTOILE;tm_ÉTOILE.wav;TORTUE;On va écrire : étoile !;donne envie, complice;
+s_é;s_é.wav;TORTUE;é.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : É dans ÉTOILE (l'étoile)
+s_toi;s_toi.wav;TORTUE;toi.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : TOI dans ÉTOILE (l'étoile)
+m_REQUIN;m_REQUIN.wav;TORTUE;Le requin !;le mot très net, joyeux;
+am_REQUIN;am_REQUIN.wav;TORTUE;Ah, ça, c'est le requin.;corrige avec douceur, l'accent sur le mot;
+em_REQUIN;em_REQUIN.wav;TORTUE;Tu as écrit : requin ! Bravo !;fière, enthousiaste;
+tm_REQUIN;tm_REQUIN.wav;TORTUE;On va écrire : requin !;donne envie, complice;
+s_quin;s_quin.wav;TORTUE;quin.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : QUIN dans REQUIN (le requin). Même son que « quint »
+m_SOLEIL;m_SOLEIL.wav;TORTUE;Le soleil !;le mot très net, joyeux;
+am_SOLEIL;am_SOLEIL.wav;TORTUE;Ah, ça, c'est le soleil.;corrige avec douceur, l'accent sur le mot;
+em_SOLEIL;em_SOLEIL.wav;TORTUE;Tu as écrit : soleil ! Bravo !;fière, enthousiaste;
+tm_SOLEIL;tm_SOLEIL.wav;TORTUE;On va écrire : soleil !;donne envie, complice;
+s_so;s_so.wav;TORTUE;so.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : SO dans SOLEIL (le soleil)
+s_leille;s_leille.wav;TORTUE;leille.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : LEIL dans SOLEIL (le soleil)
+m_CADEAU;m_CADEAU.wav;TORTUE;Le cadeau !;le mot très net, joyeux;
+am_CADEAU;am_CADEAU.wav;TORTUE;Ah, ça, c'est le cadeau.;corrige avec douceur, l'accent sur le mot;
+em_CADEAU;em_CADEAU.wav;TORTUE;Tu as écrit : cadeau ! Bravo !;fière, enthousiaste;
+tm_CADEAU;tm_CADEAU.wav;TORTUE;On va écrire : cadeau !;donne envie, complice;
+s_ca;s_ca.wav;TORTUE;ca.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : CA dans CADEAU (le cadeau) ; CA dans CANARD (le canard) ; CA dans CAROTTE (la carotte). Même son que « cas »"
+s_do;s_do.wav;TORTUE;do.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : DEAU dans CADEAU (le cadeau) ; DAU dans DAUPHIN (le dauphin). Même son que « dos »"
+m_SOURIS;m_SOURIS.wav;TORTUE;La souris !;le mot très net, joyeux;
+am_SOURIS;am_SOURIS.wav;TORTUE;Ah, ça, c'est la souris.;corrige avec douceur, l'accent sur le mot;
+em_SOURIS;em_SOURIS.wav;TORTUE;Tu as écrit : souris ! Bravo !;fière, enthousiaste;
+tm_SOURIS;tm_SOURIS.wav;TORTUE;On va écrire : souris !;donne envie, complice;
+s_sou;s_sou.wav;TORTUE;sou.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : SOU dans SOURIS (la souris). Même son que « sous »
+m_CITRON;m_CITRON.wav;TORTUE;Le citron !;le mot très net, joyeux;
+am_CITRON;am_CITRON.wav;TORTUE;Ah, ça, c'est le citron.;corrige avec douceur, l'accent sur le mot;
+em_CITRON;em_CITRON.wav;TORTUE;Tu as écrit : citron ! Bravo !;fière, enthousiaste;
+tm_CITRON;tm_CITRON.wav;TORTUE;On va écrire : citron !;donne envie, complice;
+s_si;s_si.wav;TORTUE;si.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : CI dans CITRON (le citron). Même son que « si »
+s_tron;s_tron.wav;TORTUE;tron.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : TRON dans CITRON (le citron)
+m_BOUGIE;m_BOUGIE.wav;TORTUE;La bougie !;le mot très net, joyeux;
+am_BOUGIE;am_BOUGIE.wav;TORTUE;Ah, ça, c'est la bougie.;corrige avec douceur, l'accent sur le mot;
+em_BOUGIE;em_BOUGIE.wav;TORTUE;Tu as écrit : bougie ! Bravo !;fière, enthousiaste;
+tm_BOUGIE;tm_BOUGIE.wav;TORTUE;On va écrire : bougie !;donne envie, complice;
+s_bou;s_bou.wav;TORTUE;bou.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : BOU dans BOUGIE (la bougie). Même son que « boue »
+s_ji;s_ji.wav;TORTUE;ji.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : GIE dans BOUGIE (la bougie)
+m_CANARD;m_CANARD.wav;TORTUE;Le canard !;le mot très net, joyeux;
+am_CANARD;am_CANARD.wav;TORTUE;Ah, ça, c'est le canard.;corrige avec douceur, l'accent sur le mot;
+em_CANARD;em_CANARD.wav;TORTUE;Tu as écrit : canard ! Bravo !;fière, enthousiaste;
+tm_CANARD;tm_CANARD.wav;TORTUE;On va écrire : canard !;donne envie, complice;
+s_nar;s_nar.wav;TORTUE;nar.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : NARD dans CANARD (le canard) ; NAR dans NARVAL (le narval)"
+m_FRAISE;m_FRAISE.wav;TORTUE;La fraise !;le mot très net, joyeux;
+am_FRAISE;am_FRAISE.wav;TORTUE;Ah, ça, c'est la fraise.;corrige avec douceur, l'accent sur le mot;
+em_FRAISE;em_FRAISE.wav;TORTUE;Tu as écrit : fraise ! Bravo !;fière, enthousiaste;
+tm_FRAISE;tm_FRAISE.wav;TORTUE;On va écrire : fraise !;donne envie, complice;
+s_frè;s_frè.wav;TORTUE;frè.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : FRAI dans FRAISE (la fraise)
+m_POULPE;m_POULPE.wav;TORTUE;Le poulpe !;le mot très net, joyeux;
+am_POULPE;am_POULPE.wav;TORTUE;Ah, ça, c'est le poulpe.;corrige avec douceur, l'accent sur le mot;
+em_POULPE;em_POULPE.wav;TORTUE;Tu as écrit : poulpe ! Bravo !;fière, enthousiaste;
+tm_POULPE;tm_POULPE.wav;TORTUE;On va écrire : poulpe !;donne envie, complice;
+s_poul;s_poul.wav;TORTUE;poul.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : POUL dans POULPE (le poulpe)
+s_peu;s_peu.wav;TORTUE;peu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : PE dans POULPE (le poulpe)
+m_FLEUR;m_FLEUR.wav;TORTUE;La fleur !;le mot très net, joyeux;
+am_FLEUR;am_FLEUR.wav;TORTUE;Ah, ça, c'est la fleur.;corrige avec douceur, l'accent sur le mot;
+em_FLEUR;em_FLEUR.wav;TORTUE;Tu as écrit : fleur ! Bravo !;fière, enthousiaste;
+tm_FLEUR;tm_FLEUR.wav;TORTUE;On va écrire : fleur !;donne envie, complice;
+s_fleur;s_fleur.wav;TORTUE;fleur.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : FLEUR dans FLEUR (la fleur)
+m_NUAGE;m_NUAGE.wav;TORTUE;Le nuage !;le mot très net, joyeux;
+am_NUAGE;am_NUAGE.wav;TORTUE;Ah, ça, c'est le nuage.;corrige avec douceur, l'accent sur le mot;
+em_NUAGE;em_NUAGE.wav;TORTUE;Tu as écrit : nuage ! Bravo !;fière, enthousiaste;
+tm_NUAGE;tm_NUAGE.wav;TORTUE;On va écrire : nuage !;donne envie, complice;
+s_nua;s_nua.wav;TORTUE;nua.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : NUA dans NUAGE (le nuage)
+s_jeu;s_jeu.wav;TORTUE;jeu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : GE dans NUAGE (le nuage)
+m_GÂTEAU;m_GÂTEAU.wav;TORTUE;Le gâteau !;le mot très net, joyeux;
+am_GÂTEAU;am_GÂTEAU.wav;TORTUE;Ah, ça, c'est le gâteau.;corrige avec douceur, l'accent sur le mot;
+em_GÂTEAU;em_GÂTEAU.wav;TORTUE;Tu as écrit : gâteau ! Bravo !;fière, enthousiaste;
+tm_GÂTEAU;tm_GÂTEAU.wav;TORTUE;On va écrire : gâteau !;donne envie, complice;
+s_ga;s_ga.wav;TORTUE;ga.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : GÂ dans GÂTEAU (le gâteau)
+m_COFFRE;m_COFFRE.wav;TORTUE;Le coffre !;le mot très net, joyeux;
+am_COFFRE;am_COFFRE.wav;TORTUE;Ah, ça, c'est le coffre.;corrige avec douceur, l'accent sur le mot;
+em_COFFRE;em_COFFRE.wav;TORTUE;Tu as écrit : coffre ! Bravo !;fière, enthousiaste;
+tm_COFFRE;tm_COFFRE.wav;TORTUE;On va écrire : coffre !;donne envie, complice;
+s_cof;s_cof.wav;TORTUE;cof.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : COF dans COFFRE (le coffre)
+s_freu;s_freu.wav;TORTUE;freu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : FRE dans COFFRE (le coffre)
+m_LOUTRE;m_LOUTRE.wav;TORTUE;La loutre !;le mot très net, joyeux;
+am_LOUTRE;am_LOUTRE.wav;TORTUE;Ah, ça, c'est la loutre.;corrige avec douceur, l'accent sur le mot;
+em_LOUTRE;em_LOUTRE.wav;TORTUE;Tu as écrit : loutre ! Bravo !;fière, enthousiaste;
+tm_LOUTRE;tm_LOUTRE.wav;TORTUE;On va écrire : loutre !;donne envie, complice;
+s_treu;s_treu.wav;TORTUE;treu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : TRE dans LOUTRE (la loutre)
+m_HOMARD;m_HOMARD.wav;TORTUE;Le homard !;le mot très net, joyeux;
+am_HOMARD;am_HOMARD.wav;TORTUE;Ah, ça, c'est le homard.;corrige avec douceur, l'accent sur le mot;
+em_HOMARD;em_HOMARD.wav;TORTUE;Tu as écrit : homard ! Bravo !;fière, enthousiaste;
+tm_HOMARD;tm_HOMARD.wav;TORTUE;On va écrire : homard !;donne envie, complice;
+s_o;s_o.wav;TORTUE;o.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : HO dans HOMARD (le homard)
+s_mar;s_mar.wav;TORTUE;mar.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : MARD dans HOMARD (le homard) ; MAR dans CALMAR (le calmar)"
+m_OURSIN;m_OURSIN.wav;TORTUE;L'oursin !;le mot très net, joyeux;
+am_OURSIN;am_OURSIN.wav;TORTUE;Ah, ça, c'est l'oursin.;corrige avec douceur, l'accent sur le mot;
+em_OURSIN;em_OURSIN.wav;TORTUE;Tu as écrit : oursin ! Bravo !;fière, enthousiaste;
+tm_OURSIN;tm_OURSIN.wav;TORTUE;On va écrire : oursin !;donne envie, complice;
+s_our;s_our.wav;TORTUE;our.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : OUR dans OURSIN (l'oursin)
+s_sin;s_sin.wav;TORTUE;sin.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : SIN dans OURSIN (l'oursin)
+m_PHOQUE;m_PHOQUE.wav;TORTUE;Le phoque !;le mot très net, joyeux;
+am_PHOQUE;am_PHOQUE.wav;TORTUE;Ah, ça, c'est le phoque.;corrige avec douceur, l'accent sur le mot;
+em_PHOQUE;em_PHOQUE.wav;TORTUE;Tu as écrit : phoque ! Bravo !;fière, enthousiaste;
+tm_PHOQUE;tm_PHOQUE.wav;TORTUE;On va écrire : phoque !;donne envie, complice;
+s_fo;s_fo.wav;TORTUE;fo.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : PHO dans PHOQUE (le phoque). Même son que « faux »
+s_queu;s_queu.wav;TORTUE;queu.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : QUE dans PHOQUE (le phoque) ; QUE dans ORQUE (l'orque). Même son que « que »"
+m_CALMAR;m_CALMAR.wav;TORTUE;Le calmar !;le mot très net, joyeux;
+am_CALMAR;am_CALMAR.wav;TORTUE;Ah, ça, c'est le calmar.;corrige avec douceur, l'accent sur le mot;
+em_CALMAR;em_CALMAR.wav;TORTUE;Tu as écrit : calmar ! Bravo !;fière, enthousiaste;
+tm_CALMAR;tm_CALMAR.wav;TORTUE;On va écrire : calmar !;donne envie, complice;
+s_cal;s_cal.wav;TORTUE;cal.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : CAL dans CALMAR (le calmar)
+m_ORQUE;m_ORQUE.wav;TORTUE;L'orque !;le mot très net, joyeux;
+am_ORQUE;am_ORQUE.wav;TORTUE;Ah, ça, c'est l'orque.;corrige avec douceur, l'accent sur le mot;
+em_ORQUE;em_ORQUE.wav;TORTUE;Tu as écrit : orque ! Bravo !;fière, enthousiaste;
+tm_ORQUE;tm_ORQUE.wav;TORTUE;On va écrire : orque !;donne envie, complice;
+s_or;s_or.wav;TORTUE;or.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : OR dans ORQUE (l'orque)
+m_POISSON;m_POISSON.wav;TORTUE;Le poisson !;le mot très net, joyeux;
+am_POISSON;am_POISSON.wav;TORTUE;Ah, ça, c'est le poisson.;corrige avec douceur, l'accent sur le mot;
+em_POISSON;em_POISSON.wav;TORTUE;Tu as écrit : poisson ! Bravo !;fière, enthousiaste;
+tm_POISSON;tm_POISSON.wav;TORTUE;On va écrire : poisson !;donne envie, complice;
+m_DAUPHIN;m_DAUPHIN.wav;TORTUE;Le dauphin !;le mot très net, joyeux;
+am_DAUPHIN;am_DAUPHIN.wav;TORTUE;Ah, ça, c'est le dauphin.;corrige avec douceur, l'accent sur le mot;
+em_DAUPHIN;em_DAUPHIN.wav;TORTUE;Tu as écrit : dauphin ! Bravo !;fière, enthousiaste;
+tm_DAUPHIN;tm_DAUPHIN.wav;TORTUE;On va écrire : dauphin !;donne envie, complice;
+s_fin;s_fin.wav;TORTUE;fin.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : PHIN dans DAUPHIN (le dauphin)
+m_CHAPEAU;m_CHAPEAU.wav;TORTUE;Le chapeau !;le mot très net, joyeux;
+am_CHAPEAU;am_CHAPEAU.wav;TORTUE;Ah, ça, c'est le chapeau.;corrige avec douceur, l'accent sur le mot;
+em_CHAPEAU;em_CHAPEAU.wav;TORTUE;Tu as écrit : chapeau ! Bravo !;fière, enthousiaste;
+tm_CHAPEAU;tm_CHAPEAU.wav;TORTUE;On va écrire : chapeau !;donne envie, complice;
+m_CHÂTEAU;m_CHÂTEAU.wav;TORTUE;Le château !;le mot très net, joyeux;
+am_CHÂTEAU;am_CHÂTEAU.wav;TORTUE;Ah, ça, c'est le château.;corrige avec douceur, l'accent sur le mot;
+em_CHÂTEAU;em_CHÂTEAU.wav;TORTUE;Tu as écrit : château ! Bravo !;fière, enthousiaste;
+tm_CHÂTEAU;tm_CHÂTEAU.wav;TORTUE;On va écrire : château !;donne envie, complice;
+m_CAROTTE;m_CAROTTE.wav;TORTUE;La carotte !;le mot très net, joyeux;
+am_CAROTTE;am_CAROTTE.wav;TORTUE;Ah, ça, c'est la carotte.;corrige avec douceur, l'accent sur le mot;
+em_CAROTTE;em_CAROTTE.wav;TORTUE;Tu as écrit : carotte ! Bravo !;fière, enthousiaste;
+tm_CAROTTE;tm_CAROTTE.wav;TORTUE;On va écrire : carotte !;donne envie, complice;
+m_BALEINE;m_BALEINE.wav;TORTUE;La baleine !;le mot très net, joyeux;
+am_BALEINE;am_BALEINE.wav;TORTUE;Ah, ça, c'est la baleine.;corrige avec douceur, l'accent sur le mot;
+em_BALEINE;em_BALEINE.wav;TORTUE;Tu as écrit : baleine ! Bravo !;fière, enthousiaste;
+tm_BALEINE;tm_BALEINE.wav;TORTUE;On va écrire : baleine !;donne envie, complice;
+s_lè;s_lè.wav;TORTUE;lè.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : LEI dans BALEINE (la baleine)
+m_PARASOL;m_PARASOL.wav;TORTUE;Le parasol !;le mot très net, joyeux;
+am_PARASOL;am_PARASOL.wav;TORTUE;Ah, ça, c'est le parasol.;corrige avec douceur, l'accent sur le mot;
+em_PARASOL;em_PARASOL.wav;TORTUE;Tu as écrit : parasol ! Bravo !;fière, enthousiaste;
+tm_PARASOL;tm_PARASOL.wav;TORTUE;On va écrire : parasol !;donne envie, complice;
+s_pa;s_pa.wav;TORTUE;pa.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;"Dire comme : PA dans PARASOL (le parasol) ; PA dans PAPILLON (le papillon)"
+s_ra;s_ra.wav;TORTUE;ra.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : RA dans PARASOL (le parasol)
+s_sol;s_sol.wav;TORTUE;sol.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : SOL dans PARASOL (le parasol)
+m_PALMIER;m_PALMIER.wav;TORTUE;Le palmier !;le mot très net, joyeux;
+am_PALMIER;am_PALMIER.wav;TORTUE;Ah, ça, c'est le palmier.;corrige avec douceur, l'accent sur le mot;
+em_PALMIER;em_PALMIER.wav;TORTUE;Tu as écrit : palmier ! Bravo !;fière, enthousiaste;
+tm_PALMIER;tm_PALMIER.wav;TORTUE;On va écrire : palmier !;donne envie, complice;
+s_pal;s_pal.wav;TORTUE;pal.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : PAL dans PALMIER (le palmier)
+s_mié;s_mié.wav;TORTUE;mié.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MIER dans PALMIER (le palmier)
+m_MOUETTE;m_MOUETTE.wav;TORTUE;La mouette !;le mot très net, joyeux;
+am_MOUETTE;am_MOUETTE.wav;TORTUE;Ah, ça, c'est la mouette.;corrige avec douceur, l'accent sur le mot;
+em_MOUETTE;em_MOUETTE.wav;TORTUE;Tu as écrit : mouette ! Bravo !;fière, enthousiaste;
+tm_MOUETTE;tm_MOUETTE.wav;TORTUE;On va écrire : mouette !;donne envie, complice;
+s_mouè;s_mouè.wav;TORTUE;mouè.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MOUET dans MOUETTE (la mouette)
+m_PÉLICAN;m_PÉLICAN.wav;TORTUE;Le pélican !;le mot très net, joyeux;
+am_PÉLICAN;am_PÉLICAN.wav;TORTUE;Ah, ça, c'est le pélican.;corrige avec douceur, l'accent sur le mot;
+em_PÉLICAN;em_PÉLICAN.wav;TORTUE;Tu as écrit : pélican ! Bravo !;fière, enthousiaste;
+tm_PÉLICAN;tm_PÉLICAN.wav;TORTUE;On va écrire : pélican !;donne envie, complice;
+s_pé;s_pé.wav;TORTUE;pé.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : PÉ dans PÉLICAN (le pélican). Même son que « P »
+s_can;s_can.wav;TORTUE;can.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : CAN dans PÉLICAN (le pélican). Même son que « camp »
+m_NARVAL;m_NARVAL.wav;TORTUE;Le narval !;le mot très net, joyeux;
+am_NARVAL;am_NARVAL.wav;TORTUE;Ah, ça, c'est le narval.;corrige avec douceur, l'accent sur le mot;
+em_NARVAL;em_NARVAL.wav;TORTUE;Tu as écrit : narval ! Bravo !;fière, enthousiaste;
+tm_NARVAL;tm_NARVAL.wav;TORTUE;On va écrire : narval !;donne envie, complice;
+s_val;s_val.wav;TORTUE;val.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : VAL dans NARVAL (le narval)
+m_CREVETTE;m_CREVETTE.wav;TORTUE;La crevette !;le mot très net, joyeux;
+am_CREVETTE;am_CREVETTE.wav;TORTUE;Ah, ça, c'est la crevette.;corrige avec douceur, l'accent sur le mot;
+em_CREVETTE;em_CREVETTE.wav;TORTUE;Tu as écrit : crevette ! Bravo !;fière, enthousiaste;
+tm_CREVETTE;tm_CREVETTE.wav;TORTUE;On va écrire : crevette !;donne envie, complice;
+s_vè;s_vè.wav;TORTUE;vè.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : VET dans CREVETTE (la crevette)
+m_MANCHOT;m_MANCHOT.wav;TORTUE;Le manchot !;le mot très net, joyeux;
+am_MANCHOT;am_MANCHOT.wav;TORTUE;Ah, ça, c'est le manchot.;corrige avec douceur, l'accent sur le mot;
+em_MANCHOT;em_MANCHOT.wav;TORTUE;Tu as écrit : manchot ! Bravo !;fière, enthousiaste;
+tm_MANCHOT;tm_MANCHOT.wav;TORTUE;On va écrire : manchot !;donne envie, complice;
+s_man;s_man.wav;TORTUE;man.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : MAN dans MANCHOT (le manchot). Même son que « ment »
+s_cho;s_cho.wav;TORTUE;cho.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : CHOT dans MANCHOT (le manchot). Même son que « chaud »
+m_PAPILLON;m_PAPILLON.wav;TORTUE;Le papillon !;le mot très net, joyeux;
+am_PAPILLON;am_PAPILLON.wav;TORTUE;Ah, ça, c'est le papillon.;corrige avec douceur, l'accent sur le mot;
+em_PAPILLON;em_PAPILLON.wav;TORTUE;Tu as écrit : papillon ! Bravo !;fière, enthousiaste;
+tm_PAPILLON;tm_PAPILLON.wav;TORTUE;On va écrire : papillon !;donne envie, complice;
+s_pi;s_pi.wav;TORTUE;pi.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : PIL dans PAPILLON (le papillon). Même son que « pie »
+s_yon;s_yon.wav;TORTUE;yon.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : LON dans PAPILLON (le papillon)
+m_ESCARGOT;m_ESCARGOT.wav;TORTUE;L'escargot !;le mot très net, joyeux;
+am_ESCARGOT;am_ESCARGOT.wav;TORTUE;Ah, ça, c'est l'escargot.;corrige avec douceur, l'accent sur le mot;
+em_ESCARGOT;em_ESCARGOT.wav;TORTUE;Tu as écrit : escargot ! Bravo !;fière, enthousiaste;
+tm_ESCARGOT;tm_ESCARGOT.wav;TORTUE;On va écrire : escargot !;donne envie, complice;
+s_ès;s_ès.wav;TORTUE;ès.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : ES dans ESCARGOT (l'escargot)
+s_car;s_car.wav;TORTUE;car.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : CAR dans ESCARGOT (l'escargot)
+s_go;s_go.wav;TORTUE;go.;la syllabe seule, tenue une demi-seconde, voix neutre et chaleureuse, sans intonation de question, rien avant ni après;Dire comme : GOT dans ESCARGOT (l'escargot). Même son que « go »
+_bonjour;_bonjour.wav;TORTUE;Bonjour ! Je suis ta petite tortue ! Dis… tu veux bien choisir ma couleur ?;naturelle, chaleureuse, comme une copine;
+_retour1;_retour1.wav;TORTUE;Coucou ! Tu m'as manqué !;naturelle, chaleureuse, comme une copine;
+_retour2;_retour2.wav;TORTUE;Oh ! Chouette, te revoilà !;naturelle, chaleureuse, comme une copine;
+_retour3;_retour3.wav;TORTUE;Bonjour ! Je t'attendais, on s'amuse ?;naturelle, chaleureuse, comme une copine;
+_retour4;_retour4.wav;TORTUE;Hé, salut ! Tu viens nager avec moi ?;naturelle, chaleureuse, comme une copine;
+_bravo1;_bravo1.wav;TORTUE;Bravo, c'est réussi !;félicitation spontanée, vraie joie, chaque variante différente;
+_bravo6;_bravo6.wav;TORTUE;Waouh, trop bien !;félicitation spontanée, vraie joie, chaque variante différente;
+_bravo10;_bravo10.wav;TORTUE;Magnifique !;félicitation spontanée, vraie joie, chaque variante différente;
+_g_trouve;_g_trouve.wav;TORTUE;Je te dis un nombre… et toi, tu trouves le bon œuf ! C'est parti !;consigne claire et enjouée, pas trop vite;
+_cent;_cent.wav;TORTUE;Tu as compté jusqu'à cent ! Voilà cent bébés tortues dans la mer, grâce à toi ! Bravo !;grande émotion, émerveillement;
+_ami3;_ami3.wav;TORTUE;Coucou, toi ! Regarde, tu as un nouvel ami !;naturelle, chaleureuse, comme une copine;
+_grandi1;_grandi1.wav;TORTUE;Oh ! Oh là là ! Regarde… j'ai grandi !;grande émotion, émerveillement;
+_r2;_r2.wav;TORTUE;Je t'aime bien, tu sais !;naturelle, chaleureuse, comme une copine;
+_f_BALEINE;_f_BALEINE.wav;BALEINE;Bonjour, toi. Je suis la baleine bleue. Des dinosaures étaient peut-être plus longs que moi… mais je suis plus lourde qu'eux tous !;l'ami se présente et raconte, comme dans un livre audio pour enfants;Voix du personnage : très grave, très lente, maternelle
+_tm_JULINE;_tm_JULINE.wav;TORTUE;On va écrire ton prénom !;donne envie, complice;
+_em_JULINE;_em_JULINE.wav;TORTUE;Tu as écrit ton prénom ! Bravo !;fière, enthousiaste;

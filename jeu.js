@@ -36,13 +36,35 @@ function maTortue(o = {}) {
 
 /* ───────── Progression, gardée sur l'appareil ───────── */
 const CLE = "tortue-juline-1";
-const vide = () => ({ prenom: "Juline", couleur: -1, compte: 0, parties: 0, amis: 0, collants: 0, faits: 0, compter: 0, lettres: 0, lire: 0, trace: 0, lus: {}, cas: "MAJ", habits: [], coul: {}, tableau: [] });
+const JEUX = { compter: 10, lettres: 20, lire: 60, trace: 10 }; // parties d'avant la version 3 valant un niveau de plus
+const vide = () => ({ prenom: "Juline", couleur: -1, compte: 0, parties: 0, amis: 0, collants: 0, faits: 0, compter: 0, lettres: 0, lire: 0, trace: 0, lus: {}, cas: "MAJ", casTrace: "MAJ", niv: {}, force: { compter: 1, lettres: 1, lire: 1, trace: 1 }, ecrits: {}, peches: {}, habits: [], coul: {}, tableau: [] });
 // accepte aussi les sauvegardes de la première version
-const reprend = o => { const e = { ...vide(), ...o }; if (o.parties === undefined) e.parties = e.amis; e.prenom = propreNom(e.prenom); if (!capitales(e.prenom)) e.prenom = "Juline"; return e; };
+const reprend = o => { const e = { ...vide(), ...o }; if (o.parties === undefined) e.parties = e.amis;
+  if (!o.force) for (const j in JEUX) e.force[j] = 1 + Math.min(1, (e[j] || 0) / JEUX[j]); else e.force = { ...vide().force, ...o.force };
+  if (!o.ecrits) for (const [f, n] of [["ecrits", e.trace], ["peches", e.lettres]]) MOTS.slice(0, n).forEach(m => e[f][m] = 1); e.prenom = propreNom(e.prenom); if (!capitales(e.prenom)) e.prenom = "Juline"; return e; };
 let etat = vide();
-try { etat = reprend(JSON.parse(localStorage.getItem(CLE) || "{}")); } catch { }
+{ let vieux = null; // si une sauvegarde ne se relit pas, on en garde une copie avant de l'écraser
+  try { vieux = localStorage.getItem(CLE); etat = reprend(JSON.parse(vieux || "{}")); } catch (e) { console.error(e); try { if (vieux) localStorage.setItem(CLE + "-secours", vieux); } catch { } } }
 const garde = () => { try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch { } };
-const cas = t => etat.cas === "min" ? t.toLowerCase() : t;
+// majuscules ou minuscules : le réglage des parents vaut « MAJ », « min » ou « deux » ; « casse » est ce que montre la partie en cours
+let casse = "MAJ";
+const cas = t => casse === "min" ? t.toLowerCase() : t, quelCas = (c, n) => c === "deux" ? (n % 2 ? "min" : "MAJ") : c;
+const ecriture = (m, c = casse) => { const e = ecrit(m); return c !== "min" ? e : m === "JULINE" ? e.toLowerCase().replace(/(^|-)\p{L}/gu, x => x.toUpperCase()) : e.toLowerCase(); }; // un prénom garde sa majuscule
+// Difficulté. « force » (de 1 à 3,9) suit les réussites : elle monte par petits pas, et redescend plus vite quand l'enfant bute.
+// Les parents peuvent fixer un niveau (etat.niv). Une partie sur six est un cran plus facile, pour souffler.
+const palier = j => etat.niv[j] || Math.floor(etat.force[j]);
+const niveau = j => etat.niv[j] || Math.max(1, palier(j) - (etat.parties % 6 === 5 ? 1 : 0));
+const finesse = j => etat.niv[j] ? etat.niv[j] + .5 : etat.force[j];
+function bilan(j, reussite, poids = 1) { // part de réussite, de 0 à 1
+  if (!etat.niv[j]) etat.force[j] = borne(etat.force[j] + poids * (reussite >= .85 ? .2 : reussite >= .65 ? .08 : reussite >= .45 ? -.2 : -.4), 1, 3.9); garde();
+}
+// le mot le moins travaillé, parmi ceux qui ont la bonne longueur ; parfois un mot déjà vu, plus court
+const longueur = j => { const f = finesse(j); return f < 1.5 ? 5 : f < 2.2 ? 6 : f < 2.8 ? 7 : 9; };
+function prochainMot(fait, j) {
+  const v = etat[fait], n = Object.values(v).reduce((a, b) => a + b, 0); if (fait === "ecrits" && n % 8 === 0) return "JULINE";
+  const l = MOTS.filter(m => (m === "JULINE" || m.length <= longueur(j)) && (n % 5 !== 4 || v[m])), min = Math.min(...l.map(m => v[m] || 0)); const c = l.filter(m => (v[m] || 0) === min); return c.find(m => m.length >= longueur(j) - 2) || c[0] || MOTS[0];
+}
+const note1 = (fait, m) => { etat[fait][m] = (etat[fait][m] || 0) + 1; };
 const teinte = () => { const c = COQUES[Math.max(0, etat.couleur)]; document.documentElement.style.setProperty("--c", c[0]); document.documentElement.style.setProperty("--c2", c[1]); };
 
 /* ───────── Son ───────── */
@@ -135,7 +157,8 @@ const FOND = `<svg class="fond" viewBox="0 0 1200 160" preserveAspectRatio="none
 const mer = (jour = false) => `<div class="decor ${jour ? "jour" : ""}">${jour ? `<i class="astre"></i><i class="nuage"></i><i class="nuage b"></i>${ile}<i class="vague"></i>` : ""}<i class="rayon" style="left:16%"></i><i class="rayon b" style="left:44%"></i><i class="rayon" style="left:68%"></i>${FOND}${corailG}${corailD}${bulles(9)}</div>`;
 const COUL = ["#f0745a", "#ffc857", "#7cc9a0", "#86bdeb", "#f7a3c3", "#fff"];
 function confettis(n = 46) { for (let i = 0; i < n; i++) { const c = el(`<i class="conf" style="left:${alea(100)}%;background:${pige(COUL)};animation-duration:${2 + Math.random() * 2}s;animation-delay:${Math.random() * .7}s"></i>`, $("#app")); setTimeout(() => c.remove(), 5000); } }
-const spans = m => (m === "JULINE" && autreNom() ? [ecrit(m)] : SYL[m].split("-")).map(s => `<span>${cas(s)}</span>`).join("");
+const morceaux = m => { let i = 0; const f = ecriture(m); return (m === "JULINE" && autreNom() ? [f] : SYL[m].split("-")).map(s => f.slice(i, i += s.length)); };
+const spans = m => morceaux(m).map(s => `<span>${s}</span>`).join("");
 const motHTML = m => `<div class="mot" style="--n:${ecrit(m).length}">${spans(m)}</div>`;
 // lit un mot syllabe par syllabe en les éclairant, puis en entier
 async function epelle(m, boite) {
@@ -169,15 +192,16 @@ async function montreMot(m, suite) {
 }
 
 /* ───────── 1. Compter les œufs ───────── */
-const TOURS = ["suite", "suite", "combien", "suite", "envers", "suite", "trouve", "suite", "dizaines"];
+const TOURS = [["suite", "suite", "combien", "suite", "envers", "suite", "trouve", "suite", "dizaines"], ["suite", "trou", "combien", "suite", "grand", "envers", "suite", "trouve", "dizaines"], ["trou", "suite", "combien", "grand", "suite", "trouve", "trou", "suite", "envers", "dizaines"]];
+const TOURS_100 = [["trouve", "combien", "dizaines", "trouve", "envers"], ["trouve", "trou", "combien", "grand", "dizaines", "envers"], ["trou", "grand", "combien", "trouve", "trou", "dizaines", "envers"]];
 function oeufs() {
-  let mode = etat.compte >= 100 ? ["trouve", "combien", "dizaines", "trouve", "envers"][etat.compter % 5] : TOURS[etat.compter % TOURS.length];
+  const T = (etat.compte >= 100 ? TOURS_100 : TOURS)[niveau("compter") - 1]; let mode = T[etat.compter % T.length];
   if (mode === "trouve" && etat.compte < 20) mode = "suite"; if (mode === "dizaines" && etat.compte < 30) mode = "suite";
-  mode === "combien" ? combien() : champOeufs(mode);
+  ({ combien, trou, grand: duel }[mode] || champOeufs)(mode);
 }
 function champOeufs(mode) {
   const libre = mode === "trouve", envers = mode === "envers", d = etat.compte;
-  let ordre, demandes, i = 0, rate = 0, occupe = false, minuteur;
+  let ordre, demandes, i = 0, rate = 0, fautes = 0, occupe = false, minuteur;
   if (libre) { // nombres qui se ressemblent : 47, 74, 57, 48…
     const max = Math.max(20, d), s = new Set(); while (s.size < 10) { const n = 11 + alea(max - 10); [n, +String(n).split("").reverse().join(""), n + 10, n + 1].forEach(x => x > 0 && x <= max && s.size < 10 && s.add(x)); }
     ordre = [...s]; demandes = melange(ordre).slice(0, 6);
@@ -199,6 +223,7 @@ function champOeufs(mode) {
   async function tape(b) {
     if (occupe || b.classList.contains("eclos")) return;
     if (b.n !== but()) {
+      fautes++;
       son.non(); b.classList.remove("non"); void b.offsetWidth; b.classList.add("non");
       if (++rate > 1) bon().classList.add("aide");
       return dire("an" + b.n, "150", "cn" + but());
@@ -209,7 +234,7 @@ function champOeufs(mode) {
     if (i < demandes.length) { vise(); return libre ? dire(bravo(), "120", "cn" + but()) : dire("n" + n); }
     occupe = true; vise(); clearTimeout(minuteur); await dire("n" + n, ...(envers ? ["decollage"] : ["300", bravo()])); if (!v.vivant) return;
     if (envers) { const f = el(`<div class="fusee">${maTortue()}</div>`, scene); son.fete(); confettis(70); await pause(2600); f.remove(); } else await pause(300);
-    if (!v.vivant) return; etat.compter++;
+    if (!v.vivant) return; etat.compter++; bilan("compter", 1 - fautes / demandes.length);
     if (mode !== "suite") return recompense();
     etat.compte = d + 10; garde(); tableau(d);
   }
@@ -231,14 +256,19 @@ async function tableau(d) {
 
 /* ───────── 2. Pêcher les lettres ───────── */
 function lettres() {
+  casse = etat.cas === "deux" ? "min" : etat.cas;
+  if ((niveau("lettres") > 1 || etat.cas === "deux") && Math.floor(etat.lettres / 2) % 3 === 2) return paires();
   let reste = 2;
-  const suivant = () => reste-- > 0 ? peche(MOTS[etat.lettres++ % MOTS.length], suivant, reste === 1) : recompense();
+  const suivant = () => { if (reste-- <= 0) return recompense(); const m = prochainMot("peches", "lettres"); note1("peches", m); etat.lettres++; peche(m, suivant, reste === 1); };
   suivant();
 }
+// lettres faciles à confondre, mises exprès parmi les autres à partir du niveau 2
+const SOSIES = { MAJ: { B: "PR", C: "G", D: "O", E: "F", F: "E", G: "C", I: "L", L: "I", M: "N", N: "M", O: "Q", P: "R", R: "P", U: "V", V: "U" }, min: { A: "O", B: "DP", D: "BQ", E: "C", F: "T", H: "N", I: "J", J: "I", L: "I", M: "N", N: "UM", O: "A", P: "QB", Q: "PG", T: "F", U: "N" } };
 function peche(mot, suite, premier) {
-  const m = ecrit(mot), nu = m.normalize("NFD");
+  // « les deux » : le mot est en majuscules, et les lettres à attraper en minuscules
+  const m = ecrit(mot), nu = m.normalize("NFD"), haute = ecriture(mot, etat.cas === "deux" ? "MAJ" : casse), F = ecriture(mot), niv = niveau("lettres"), dictee = niv === 3; let visible = !dictee, fautes = 0;
   garde();
-  const v = ouvre("", mer() + `<div class="champ"></div>` + barre(`<div class="cases" style="--n:${m.length}">${[...m].map(l => `<div class="case">${cas(l)}</div>`).join("")}</div>`) + `<div class="image-mot">${IMG[mot]()}</div>`);
+  const v = ouvre("", mer() + `<div class="champ"></div>` + barre(`<div class="cases" style="--n:${m.length}">${[...haute].map(l => `<div class="case">${dictee ? "" : l}</div>`).join("")}</div>`) + `<div class="image-mot">${IMG[mot]()}</div>`);
   branche(v);
   const champ = $(".champ"), cases = [...document.querySelectorAll(".case")];
   let W, H, R, haut, i = 0, fini = false, calme = 0, lent = 0, der = 0, dejaMiam = false, vuSac = premier ? 0 : 1;
@@ -247,25 +277,26 @@ function peche(mot, suite, premier) {
   const mesure = () => { W = scene.clientWidth; H = scene.clientHeight; R = borne(Math.min(W, H) * .078, 31, 62); haut = $(".image-mot").getBoundingClientRect().bottom + R * .6; scene.style.setProperty("--w", R * 2 + "px"); T.e.firstChild.style.width = R * 3.3 + "px"; };
   mesure(); v.ecoute(window, "resize", mesure);
   T.x = but.x = W / 2; T.y = but.y = H * .74;
-  const leurres = melange([..."AEIOULMNPRSTBCDFJ"].filter(l => !nu.includes(l))).slice(0, Math.min(5, 2 + Math.floor(etat.lettres / 5)));
+  const nb = Math.round(.8 + finesse("lettres") * 1.4), sosies = niv > 1 ? melange([...new Set([...nu].flatMap(l => [...(SOSIES[casse][l] || "")]))]) : [];
+  const leurres = [...new Set([...sosies.slice(0, 3), ...melange([..."AEIOULMNPRSTBCDFJ"])])].filter(l => !nu.includes(l)).slice(0, nb);
   const B = [];
   const lieu = r => { let p, n = 0; do p = { x: r + 8 + Math.random() * (W - 2 * r - 16), y: haut + r + Math.random() * Math.max(10, H - haut - 2 * r - 20) }; while (n++ < 60 && (Math.hypot(p.x - T.x, p.y - T.y) < R * 3.2 || B.some(b => Math.hypot(p.x - b.x, p.y - b.y) < b.r + r + 14))); return p; };
   const ajoute = (genre, l, r, html) => { const e = el(`<div class="mobile">${html}</div>`, champ); B.push({ genre, l, r, e, ...lieu(r), vx: 0, vy: 0, ph: Math.random() * 9, repos: 0 }); };
-  for (const l of melange([...m, ...leurres])) ajoute("lettre", l, R, `<div class="lettre">${cas(l)}</div>`);
+  for (const [l, f] of melange([...[...m].map((l, k) => [l, F[k]]), ...leurres.map(l => [l, cas(l)])])) ajoute("lettre", l, R, `<div class="lettre">${f}</div>`);
   ajoute("meduse", "", R * .8, `<div style="width:${R * 1.7}px">${IMG.MÉDUSE()}</div>`); ajoute("sac", "", R * .75, `<div style="width:${R * 1.5}px">${IMG.SAC()}</div>`);
   const vers = ev => { but.x = ev.clientX; but.y = ev.clientY; };
   v.ecoute(champ, "pointerdown", vers); v.ecoute(champ, "pointermove", ev => { if (ev.buttons || ev.pointerType === "touch") vers(ev); });
-  const vise = () => { der = 0; B.forEach(b => b.e.firstChild.classList.remove("aide")); cases.forEach((c, k) => { c.classList.toggle("la", k === i); c.classList.toggle("ok", k < i); }); };
-  v.repete = () => fini || dire(...(i ? [] : ["g_lettres", "tm_" + mot, "150"]), "cl" + m[i]);
+  const vise = () => { der = 0; B.forEach(b => b.e.firstChild.classList.remove("aide")); cases.forEach((c, k) => { c.classList.toggle("la", k === i); c.classList.toggle("ok", k < i); if (dictee) c.textContent = k < i || k === i && visible ? haute[k] : ""; }); };
+  v.repete = () => fini || dire(...(i ? [] : [dictee ? "g_dictee" : "g_lettres", "tm_" + mot, "150"]), "cl" + m[i]);
   const relance = b => { b.dort = performance.now() + 7000; b.e.style.opacity = 0; };
   function contact(b, t) {
     if (b.genre === "lettre" && b.l === m[i]) {
-      son.pop(); son.bien(); B.splice(B.indexOf(b), 1); b.e.remove(); const l = b.l; i++; vise();
+      son.pop(); son.bien(); B.splice(B.indexOf(b), 1); b.e.remove(); const l = b.l; i++; visible = !dictee; vise();
       if (i < m.length) return void dire("l" + l, "80", "cl" + m[i]);
-      fini = true; T.e.querySelector(".tortue").classList.add("saute"); dire("l" + l, bravo()).then(() => v.vivant && montreMot(mot, suite)); return;
+      fini = true; bilan("lettres", 1 - Math.max(0, fautes - 1) / m.length, .5); T.e.querySelector(".tortue").classList.add("saute"); dire("l" + l, bravo()).then(() => v.vivant && montreMot(mot, suite)); return;
     }
     const a = Math.atan2(b.y - T.y, b.x - T.x); b.repos = t + 1.2;
-    if (b.genre === "lettre") { b.vx = Math.cos(a) * R * 7; b.vy = Math.sin(a) * R * 7; son.non(); if (t > calme) { calme = t + 3; dire("al" + b.l, "120", "cl" + m[i]); } }
+    if (b.genre === "lettre") { b.vx = Math.cos(a) * R * 7; b.vy = Math.sin(a) * R * 7; son.non(); fautes++; if (dictee && !visible) { visible = true; cases[i].textContent = haute[i]; } if (t > calme) { calme = t + 3; dire("al" + b.l, "120", "cl" + m[i]); } }
     else if (b.genre === "meduse") { son.croc(); relance(b); if (!parle && !dejaMiam) { dejaMiam = true; dire(un("miam")); } }
     else { son.non(); lent = t + 1.6; const x = T.e.querySelector(".tortue"); x.classList.remove("etourdi"); void x.clientWidth; x.classList.add("etourdi"); relance(b); dire(vuSac++ ? "sac2" : "sac", "150", "cl" + m[i]); }
   }
@@ -290,24 +321,28 @@ function peche(mot, suite, premier) {
 
 /* ───────── 3. Lire ───────── */
 function lire() {
-  const N = 6; let k = 0, bonne, occupe, rate, genre;
+  const N = 6; let niv = niveau("lire"), justes = 0, suite = 0, k = 0, bonne, occupe, rate, genre;
   const v = ouvre("", mer() + barre(`<div class="perles">${"<i></i>".repeat(N)}</div>`) + `<div class="lire"></div>`);
   branche(v); const zone = $(".lire"), perles = document.querySelectorAll(".perles i");
   // d'abord les mots les moins bien connus, parmi une liste qui s'allonge peu à peu
-  const liste = IMAGES.slice(0, Math.min(IMAGES.length, 8 + Math.floor(etat.lire / 4)));
+  const liste = IMAGES.filter(m => m.length <= longueur("lire")).slice(0, 8 + Math.floor(etat.lire / 4));
   const serie = melange(liste).sort((a, b) => (etat.lus[a] || 0) - (etat.lus[b] || 0)).slice(0, N);
-  const vus = { image: 0, mot: 0, syl: 0 }, syl1 = m => SYL[m].split("-")[0];
+  const vus = { image: 0, mot: 0, syl: 0, compose: 0, epelle: 0 }, syl1 = m => SYL[m].split("-")[0];
+  // un mot raté reviendra plus vite ; après deux échecs de suite, la partie devient plus facile
+  const compte = () => { etat.lire++; if (!rate) { justes++; suite = 0; etat.lus[bonne] = (etat.lus[bonne] || 0) + 1; } else { if (etat.lus[bonne]) etat.lus[bonne]--; if (++suite === 2) { suite = 0; niv = Math.max(1, niv - 1); } } garde(); };
   function question() {
-    if (k >= N) return recompense();
-    bonne = serie[k]; occupe = false; rate = 0; genre = ["image", "mot", "syl"][k % (etat.lire + k >= 8 ? 3 : 2)]; if (genre === "syl" && !SYL[bonne].includes("-")) genre = "mot";
+    if (k >= N) { bilan("lire", justes / N); return recompense(); }
+    bonne = serie[k]; occupe = false; rate = 0; casse = quelCas(etat.cas, k); genre = niv === 1 ? ["image", "mot", "syl"][k % (etat.lire + k >= 8 ? 3 : 2)] : niv === 2 ? ["image", "mot", "compose", "syl"][k % 4] : ["image", "epelle", "compose", "mot", "epelle", "syl"][k % 6];
+    if (genre === "syl" && !SYL[bonne].includes("-")) genre = "mot"; if (genre === "compose" && !SYL[bonne].includes("-")) genre = "epelle"; if (genre === "epelle" && bonne.length > 6) genre = "compose";
+    if (genre === "compose" || genre === "epelle") return assemble(); v.repete = questionRepete;
     const autres = melange(liste.filter(x => x !== bonne)), memes = autres.filter(x => x[0] === bonne[0]), diff = autres.filter(x => x[0] !== bonne[0]);
-    const choix = genre === "syl" ? melange([bonne, ...IMAGES.slice(0, 40).sort(() => Math.random() - .5).filter((x, j, t) => syl1(x) !== syl1(bonne) && SONS[x][0] !== SONS[bonne][0] && SYL[x].includes("-") && t.findIndex(y => syl1(y) === syl1(x)) === j).slice(0, 2)]) : melange([bonne, ...(etat.lus[bonne] >= 2 ? [...memes, ...diff] : [...diff, ...memes]).slice(0, 2)]);
-    zone.innerHTML = `<div class="coque">${conque}${genre === "image" ? `<button aria-label="Aide pour lire">${motHTML(bonne)}</button>` : `<button class="vue" aria-label="Écouter">${IMG[bonne]()}</button>`}</div><div class="choix ${genre !== "image" ? "mots" : ""}">${choix.map((c, j) => `<button data-m="${c}" style="animation-delay:${.12 * j}s">${genre === "image" ? IMG[c]() : cas(genre === "syl" ? syl1(c) : c)}</button>`).join("")}</div>`;
+    const choix = genre === "syl" ? melange([bonne, ...IMAGES.slice(0, 40).sort(() => Math.random() - .5).filter((x, j, t) => syl1(x) !== syl1(bonne) && SONS[x][0] !== SONS[bonne][0] && SYL[x].includes("-") && t.findIndex(y => syl1(y) === syl1(x)) === j).slice(0, 2)]) : melange([bonne, ...(etat.lus[bonne] >= 2 || niv === 3 ? [...memes, ...diff] : [...diff, ...memes]).slice(0, niv === 1 ? 2 : 3)]);
+    zone.innerHTML = `<div class="coque">${conque}${genre === "image" ? `<button aria-label="Aide pour lire">${motHTML(bonne)}</button>` : `<button class="vue" aria-label="Écouter">${IMG[bonne]()}</button>`}</div><div class="choix ${genre !== "image" ? "mots" : ""} ${choix.length > 3 ? "quatre" : ""}">${choix.map((c, j) => `<button data-m="${c}" style="animation-delay:${.12 * j}s">${genre === "image" ? IMG[c]() : cas(genre === "syl" ? syl1(c) : c)}</button>`).join("")}</div>`;
     touche($(".coque button"), () => { if (occupe) return; genre === "image" ? epelle(bonne, $(".coque .mot")) : dire("m_" + bonne); });
     zone.querySelectorAll(".choix button").forEach(b => touche(b, () => repond(b)));
     if (!vus[genre]++) v.repete(); else if (genre !== "image") dire(...(genre === "syl" ? ["ecoute"] : ["200"]), "m_" + bonne);
   }
-  v.repete = () => occupe || (genre === "image" ? dire("g_lire") : dire(genre === "syl" ? "g_syl" : "g_mot", "150", "m_" + bonne));
+  const questionRepete = () => occupe || (genre === "image" ? dire("g_lire") : dire(genre === "syl" ? "g_syl" : "g_mot", "150", "m_" + bonne));
   async function repond(b) {
     if (occupe) return; const c = b.dataset.m;
     if (c !== bonne) {
@@ -316,10 +351,27 @@ function lire() {
       return genre === "image" ? epelle(bonne, $(".coque .mot")) : dire("m_" + bonne);
     }
     occupe = true; b.classList.add("bon"); son.bien(); perles[k++].classList.add("ok");
-    etat.lire++; if (!rate) etat.lus[bonne] = (etat.lus[bonne] || 0) + 1; garde();
+    compte();
     await dire(bravo(), "120"); if (!v.vivant) return;
     if (genre === "image") await epelle(bonne, $(".coque .mot")); else { if (genre === "syl") b.classList.add("large"); b.innerHTML = `<div class="mot" style="font-size:inherit">${spans(bonne)}</div>`; await epelle(bonne, b); }
     await pause(500); if (v.vivant) question();
+  }
+  // remettre dans l'ordre les syllabes, ou les lettres, du mot
+  function assemble() {
+    const syl = genre === "compose", P = syl ? morceaux(bonne) : [...ecriture(bonne)], dit = j => syl ? "s_" + SONS[bonne][j] : "l" + bonne[j]; let i = 0, ordre, n = 0;
+    do ordre = melange(P.map((_, j) => j)); while (ordre.every((x, j) => P[x] === P[j]) && n++ < 20);
+    zone.innerHTML = `<div class="coque">${conque}<button class="vue" aria-label="Écouter">${IMG[bonne]()}</button></div><div class="pieces" style="--n:${bonne.length};--p:${P.length}"><div class="trous">${P.map(x => `<i><b>${x}</b></i>`).join("")}</div><div class="choix mots">${ordre.map((x, j) => `<button data-j="${x}" style="animation-delay:${.1 * j}s">${P[x]}</button>`).join("")}</div></div>`;
+    const T = [...zone.querySelectorAll(".trous i")], vise = () => T.forEach((t, j) => t.classList.toggle("la", j === i)); vise();
+    touche($(".vue"), () => occupe || dire("m_" + bonne));
+    v.repete = () => occupe || dire(syl ? "g_compose" : "g_epelle", "150", "m_" + bonne); vus[genre]++ ? dire("200", "m_" + bonne) : v.repete();
+    zone.querySelectorAll(".choix button").forEach(b => touche(b, async () => {
+      if (occupe || b.classList.contains("pose")) return;
+      if (P[b.dataset.j] !== P[i]) { son.non(); b.classList.remove("non"); void b.offsetWidth; b.classList.add("non"); if (++rate > 1) [...zone.querySelectorAll(".choix button:not(.pose)")].find(x => P[x.dataset.j] === P[i]).classList.add("aide"); return dire(un("presque"), "150", "m_" + bonne); }
+      son.pop(); b.classList.remove("aide", "non"); b.classList.add("pose"); T[i].className = "ok"; const j = i++; vise();
+      if (i < P.length) return dire(dit(j));
+      occupe = true; son.bien(); perles[k++].classList.add("ok"); compte();
+      await dire(dit(j), "100", bravo()); if (!v.vivant) return; $(".pieces").innerHTML = motHTML(bonne); await epelle(bonne, $(".pieces")); await pause(500); if (v.vivant) question();
+    }));
   }
   question();
 }
@@ -338,32 +390,52 @@ TRAITS.É = [...TRAITS.E, "M66 -34L44 -16"]; TRAITS.Â = [...TRAITS.A, "M30 -14L
 TRAITS.È = [...TRAITS.E, "M36 -34L58 -16"]; TRAITS.Ê = [...TRAITS.E, "M30 -14L50 -34L70 -14"]; TRAITS.Ë = [...TRAITS.E, "M32 -30V-18", "M68 -30V-18"]; TRAITS.Î = [...TRAITS.I, "M30 -14L50 -34L70 -14"]; TRAITS.Ï = [...TRAITS.I, "M32 -30V-18", "M68 -30V-18"];
 TRAITS.Ô = [...TRAITS.O, "M30 -14L50 -34L70 -14"]; TRAITS.Ç = [...TRAITS.C, "M50 128V138C64 138 64 150 44 149"]; TRAITS["-"] = ["M24 74H76"];
 function tracer() {
-  const mot = ["JULINE", ...MOTS.filter(x => x !== "JULINE")][etat.trace % MOTS.length], m = ecrit(mot);
-  const v = ouvre("", `<div class="sable"><i class="grain"></i><div class="coin" style="left:3%">${IMG.ÉTOILE()}</div><div class="coin" style="right:3%">${IMG.CRABE()}</div></div><svg class="trace" viewBox="-14 -46 128 200"></svg>` + barre(`<div class="cases" style="--n:${m.length}">${[...m].map(l => `<div class="case">${l}</div>`).join("")}</div>`));
+  const mot = prochainMot("ecrits", "trace"), m = ecrit(mot);
+  casse = quelCas(etat.casTrace, etat.trace + Math.floor(etat.trace / MOTS.length)); const F = [...ecriture(mot)];
+  // 1 : une grande lettre à la fois ; 2 : le mot entier sur sa ligne ; 3 : le mot entier, sans le chemin (en automatique, 2 et 3 alternent)
+  let niv = niveau("trace"); if (niv === 3 && !etat.niv.trace && etat.trace % 2) niv = 2; const entier = niv > 1, seul = niv === 3;
+  const v = ouvre("", `<div class="sable"><i class="grain"></i><div class="coin" style="left:3%">${IMG.ÉTOILE()}</div><div class="coin" style="right:3%">${IMG.CRABE()}</div></div><svg class="trace"></svg>` + barre(`<div class="cases" style="--n:${m.length}">${F.map(l => `<div class="case">${l}</div>`).join("")}</div>`));
   branche(v);
-  const S = $(".trace"), cases = [...document.querySelectorAll(".case")]; let i = 0, j = 0, pts = [], p = 0, tient = null, occupe = false, plein, plein2, guide, long;
-  // dessine la zone la plus grande possible en gardant les proportions
-  const taille = () => { const h = scene.clientHeight - parseFloat(getComputedStyle(S).top) - 16; const w = Math.min(h * .64, scene.clientWidth * .94); S.style.width = w + "px"; S.style.height = w / .64 + "px"; };
-  taille(); v.ecoute(window, "resize", taille);
-  v.repete = () => occupe || dire(...(i ? [] : ["g_tracer", "tm_" + mot, "100"]), "l" + m[i]);
+  const S = $(".trace"), cases = [...document.querySelectorAll(".case")]; let i = 0, j = 0, pts = [], p = 0, tient = null, occupe = false, plein, plein2, guide, but, long, rate = 0, minuteur, anime = 0, leves = 0, aides = 0;
+  // place de chaque lettre sur la ligne, d'après sa largeur réelle
+  const haut = F.some(l => /[ÉÈÊËÂÎÏÔ]/.test(l)) ? -46 : -12, bas = F.some(l => /[gjpqy]/.test(l)) ? 202 : F.some(l => /[çÇ]/.test(l)) ? 172 : 152; let total = 0;
+  const X = F.map(l => { if (!entier) return 0; S.innerHTML = TRAITS[l].map(d => `<path d="${d}"/>`).join(""); const b = [...S.children].map(c => c.getBBox()), a = Math.min(...b.map(q => q.x)), z = Math.max(...b.map(q => q.x + q.width)), x = total + 14 - a; total += z - a + 34; return x; }); total -= 6;
+  const modele = l => ["creux", "creux2", "fil"].map(c => TRAITS[l].map(d => `<path class="${c}" d="${d}"/>`).join("")).join("");
+  S.innerHTML = (entier ? `<path class="ligne" d="M-3000 135H6000"/><path class="ligne fine" d="M-3000 ${casse === "min" ? 50 : 5}H6000"/>` + F.map((l, k) => `<g class="modele ${seul ? "cache-modele" : ""}" transform="translate(${X[k]} 0)">${modele(l)}</g>`).join("") : `<g class="modele"></g>`) + `<g class="finis"></g><g class="actif"><g class="faits"></g><path class="plein"/><path class="plein2"/><circle class="but" r="6" fill="#ffc857" stroke="#fff" stroke-width="2.500"/><g class="guide">${tortue({ bebe: true }).replace(/^<svg[^>]*>|<\/svg>$/g, "")}</g></g>`;
+  [plein, plein2, guide, but] = [".plein", ".plein2", ".guide", ".but"].map(x => $(x, S)); const A = $(".actif", S), modeles = [...S.querySelectorAll(".modele")];
+  // cadrage : une lettre remplit la zone ; un mot trop long pour l'écran défile, et on le voit en entier à la fin
+  let vue = [0, 0, 1, 1];
+  function cadre(doux, tout) {
+    const hd = scene.clientHeight - parseFloat(getComputedStyle(S).top) - 16, W = scene.clientWidth, H = bas - haut; let c;
+    if (!entier) { const w = Math.min(hd * 128 / H, W * .94); S.style.width = w + "px"; S.style.height = w * H / 128 + "px"; c = [-14, haut, 128, H]; }
+    else {
+      const u = Math.min(hd / H, Math.max(W * .94 / total, tout ? 0 : borne(Math.min(W, hd) * .0028, 1.05, 1.5))), l = W / u, h = hd / u; S.style.width = W + "px"; S.style.height = hd + "px";
+      c = [l >= total ? (total - l) / 2 : borne(X[Math.min(i, F.length - 1)] + 50 - l * .42, -.03 * l, total - l * .97), haut - (h - H) / 2, l, h];
+    }
+    const de = vue, moi = ++anime, t0 = performance.now(), pas = () => { if (moi !== anime || !v.vivant) return; const q = doux ? Math.min(1, (performance.now() - t0) / 450) : 1, e = q * (2 - q); vue = c.map((x, k) => de[k] + (x - de[k]) * e); S.setAttribute("viewBox", vue.join(" ")); if (q < 1) requestAnimationFrame(pas); }; pas();
+  }
+  v.ecoute(window, "resize", () => cadre());
+  v.repete = () => occupe || dire(...(i ? [] : [["g_tracer", "g_mot_entier", "g_seul"][niv - 1], "tm_" + mot, "100"]), "l" + m[i]);
   const bouge = () => {
     const [x, y] = pts[p], [a, b] = pts[Math.min(p + 3, pts.length - 1)], [c, d] = pts[Math.max(0, Math.min(p, pts.length - 4))];
     const g = Math.abs(a - c) < 2 ? 1 : Math.sign(a - c), an = Math.atan2(b - d, Math.abs(a - c)) * 57.3; guide.setAttribute("transform", `translate(${x} ${y}) scale(${g} 1) rotate(${borne(an, -70, 70)}) scale(.115) translate(-165 -112)`);
     for (const q of [plein, plein2]) { q.style.strokeDasharray = `${p / (pts.length - 1) * long} ${long + 50}`; q.style.opacity = p ? 1 : 0; }
   };
+  const montre = () => { if (modeles[i]?.classList.contains("cache-modele")) { aides++; modeles[i].classList.remove("cache-modele"); } }; // sans chemin : il apparaît si l'enfant hésite ou se trompe
+  const attend = () => { clearTimeout(minuteur); if (seul) minuteur = v.apres(montre, 9000); };
   function lettre() {
     S.classList.remove("belle"); cases.forEach((c, k) => { c.classList.toggle("la", k === i); c.classList.toggle("ok", k < i); });
-    S.innerHTML = ["creux", "creux2", "fil"].map(c => TRAITS[m[i]].map(d => `<path class="${c}" d="${d}"/>`).join("")).join("") + `<g class="faits"></g><path class="plein"/><path class="plein2"/><circle class="but" r="6" fill="#ffc857" stroke="#fff" stroke-width="2.500"/><g class="guide">${tortue({ bebe: true }).replace(/^<svg[^>]*>|<\/svg>$/g, "")}</g>`;
-    [plein, plein2, guide] = [$(".plein", S), $(".plein2", S), $(".guide", S)]; j = 0; trait();
+    if (!entier) { modeles[0].innerHTML = modele(F[i]); $(".faits", S).replaceChildren(); }
+    A.setAttribute("transform", `translate(${X[i]} 0)`); guide.style.opacity = but.style.opacity = 1; j = rate = 0; cadre(entier && i); trait();
   }
   function trait() {
-    const d = TRAITS[m[i]][j]; plein.setAttribute("d", d); plein2.setAttribute("d", d); long = plein.getTotalLength();
+    const d = TRAITS[F[i]][j]; plein.setAttribute("d", d); plein2.setAttribute("d", d); long = plein.getTotalLength();
     const n = Math.max(6, Math.round(long / 3)); pts = Array.from({ length: n + 1 }, (_, k) => { const q = plein.getPointAtLength(long * k / n); return [q.x, q.y]; }); p = 0; tient = null;
-    const f = pts[n]; $(".but", S).setAttribute("cx", f[0]); $(".but", S).setAttribute("cy", f[1]); bouge();
+    const f = pts[n]; but.setAttribute("cx", f[0]); but.setAttribute("cy", f[1]); bouge(); attend();
   }
-  const pos = ev => { const q = new DOMPoint(ev.clientX, ev.clientY).matrixTransform(S.getScreenCTM().inverse()); return [q.x, q.y]; };
+  const pos = ev => { const q = new DOMPoint(ev.clientX, ev.clientY).matrixTransform(S.getScreenCTM().inverse()); return [q.x - X[i], q.y]; }, large = seul ? 1.4 : 1;
   function avance([x, y]) { // le doigt doit suivre le chemin : on n'avance que de proche en proche
-    let k = p; for (let q = p + 1; q <= Math.min(p + 9, pts.length - 1); q++) if (Math.hypot(pts[q][0] - x, pts[q][1] - y) < Math.min(19, 13 + (q - p))) k = q;
+    let k = p; for (let q = p + 1; q <= Math.min(p + 9, pts.length - 1); q++) if (Math.hypot(pts[q][0] - x, pts[q][1] - y) < Math.min(19, 13 + (q - p)) * large) k = q;
     // avec la tolérance, on reste au plus près du doigt
     while (k > p + 1 && Math.hypot(pts[k - 1][0] - x, pts[k - 1][1] - y) < Math.hypot(pts[k][0] - x, pts[k][1] - y)) k--;
     if (k > p) { p = k; bouge(); if (p >= pts.length - 3) { p = pts.length - 1; bouge(); fini(); return true; } }
@@ -372,16 +444,17 @@ function tracer() {
     if (!tient || occupe || ev.pointerId !== tient.id) return; const b = pos(ev), a = tient.p, n = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 4) || 1; tient.p = b;
     for (let q = 1; q <= n; q++) if (avance([a[0] + (b[0] - a[0]) * q / n, a[1] + (b[1] - a[1]) * q / n])) return;
   }
-  v.ecoute(scene, "pointerdown", ev => { if (occupe || ev.target.closest("button")) return; const q = pos(ev); if (Math.hypot(q[0] - pts[p][0], q[1] - pts[p][1]) < 30) { tient = { id: ev.pointerId, p: q }; ev.preventDefault(); } });
-  v.ecoute(window, "pointermove", mouvement); for (const e of ["pointerup", "pointercancel"]) v.ecoute(window, e, () => tient = null);
+  v.ecoute(scene, "pointerdown", ev => { if (occupe || ev.target.closest("button")) return; const q = pos(ev); if (Math.hypot(q[0] - pts[p][0], q[1] - pts[p][1]) < 30) { tient = { id: ev.pointerId, p: q }; ev.preventDefault(); attend(); } });
+  v.ecoute(window, "pointermove", mouvement); for (const e of ["pointerup", "pointercancel"]) v.ecoute(window, e, () => { if (tient && !occupe) { leves++; if (seul && ++rate > 1) montre(); } tient = null; });
   async function fini() {
     tient = null; $(".faits", S).append(...[plein, plein2].map(q => { const c = q.cloneNode(); c.style.strokeDasharray = "none"; return c; }));
-    if (++j < TRAITS[m[i]].length) { son.pop(); trait(); if (j === 1 && i < 2) dire("trait"); return; }
-    occupe = true; son.bien(); guide.style.opacity = 0; $(".but", S).style.opacity = 0; plein.style.opacity = plein2.style.opacity = 0; S.classList.add("belle"); const l = m[i++];
-    cases[i - 1].className = "case ok"; await dire(...(i === 1 || i === 4 ? [un("belle")] : []), "l" + l); if (!v.vivant) return; await pause(250); if (!v.vivant) return;
+    if (++j < TRAITS[F[i]].length) { son.pop(); trait(); if (j === 1 && i < 2) dire("trait"); return; }
+    occupe = true; clearTimeout(minuteur); son.bien(); for (const q of [guide, but, plein, plein2]) q.style.opacity = 0; const l = m[i];
+    if (entier) { const g = $(".faits", S); g.setAttribute("class", "ecrite"); g.setAttribute("transform", `translate(${X[i]} 0)`); $(".finis", S).append(g); A.prepend(document.createElementNS("http://www.w3.org/2000/svg", "g")); A.firstChild.setAttribute("class", "faits"); } else S.classList.add("belle");
+    i++; cases[i - 1].className = "case ok"; if (i === F.length && entier) { modeles.forEach(x => x.classList.add("cache-modele")); cadre(true, true); S.classList.add("belle"); }
+    await dire(...(i === 1 || i === 4 ? [un("belle")] : []), "l" + l); if (!v.vivant) return; await pause(entier && i === m.length ? 1000 : 250); if (!v.vivant) return;
     if (i < m.length) { occupe = false; lettre(); return void dire("l" + m[i]); }
-    etat.trace++; garde(); montreMot(mot, recompense);
+    etat.trace++; note1("ecrits", mot); bilan("trace", seul ? 1 - aides / m.length : 1 - Math.max(0, leves - m.length) / (2 * m.length)); montreMot(mot, recompense);
   }
   lettre(); v.repete();
 }
-
