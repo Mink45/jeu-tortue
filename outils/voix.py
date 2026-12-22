@@ -156,11 +156,14 @@ def choisit(prises_, whisper, cache, cles, n=4):  # « clé@3 » impose la prise
         x = pw.synthesize(F, sp, ap, sr, 5 / vit)
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", "adelay=25,apad=pad_dur=0.09,loudnorm=I=-17:TP=-1.5", *MP3, f], input=x.astype(np.float32).tobytes(), check=True)
         apres = relit()
-        if timbre == 1 and h == 1 and apres < p - .04:  # la mélodie amplifiée a flouté les sons : on garde la prise d'origine si elle est plus nette
+        if timbre == 1 and h == 1 and apres < p - (.04 if len(t) < 25 else .12):  # la mélodie amplifiée a flouté les sons : on garde la prise d'origine si elle est plus nette
             m1 = open(f, "rb").read(); sec()
             if relit() <= apres: open(f, "wb").write(m1)
             else: apres = -apres
         print(f"{haut:.2f}|{k}|{t}|{lu.strip()}|{q:.2f}|{p:.2f}|{vie:.1f}|{len(prises)}|{ph}|{voulu}|{apres:.2f}", flush=True)
+    while i == 0:  # attend la fin des autres ouvriers
+        try: os.wait()
+        except ChildProcessError: break
 
 def assemble(cache, jeu):
     idx = {}; data = {}
