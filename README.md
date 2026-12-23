@@ -19,4 +19,4 @@ En automatique, chaque jeu a sa propre difficulté (1 à 3). Elle monte par peti
 - À chaque mise à jour, augmenter le numéro de `CACHE` dans `sw.js`. Sans cela, les appareils gardent l'ancienne version. La nouvelle apparaît au deuxième lancement du jeu.
 
 ## Crédits
-Voix de synthèse : [Kyutai TTS 1.6B](https://github.com/kyutai-labs/delayed-streams-modeling) (modèle CC BY 4.0), voix françaises « developpeuse-3 » et « fabieng » enregistrées par Kyutai (CC0), mélodie amplifiée. Police : [Andika](https://software.sil.org/andika/) (SIL Open Font License).
+Voix de la tortue : « Christine », créée avec [ElevenLabs](https://elevenlabs.io) en offre gratuite, donc pour un usage non commercial seulement. Voix des amis et syllabes : [Kyutai TTS 1.6B](https://github.com/kyutai-labs/delayed-streams-modeling) (modèle CC BY 4.0), voix françaises « developpeuse-3 » et « fabieng » enregistrées par Kyutai (CC0), mélodie amplifiée. Police : [Andika](https://software.sil.org/andika/) (SIL Open Font License).
