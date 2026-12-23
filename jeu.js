@@ -37,7 +37,7 @@ function maTortue(o = {}) {
 /* ───────── Progression, gardée sur l'appareil ───────── */
 const CLE = "tortue-juline-1";
 const JEUX = { compter: 10, lettres: 20, lire: 60, trace: 10 }; // parties d'avant la version 3 valant un niveau de plus
-const vide = () => ({ prenom: "Juline", couleur: -1, compte: 0, parties: 0, amis: 0, collants: 0, faits: 0, compter: 0, lettres: 0, lire: 0, trace: 0, lus: {}, cas: "MAJ", casTrace: "MAJ", niv: {}, force: { compter: 1, lettres: 1, lire: 1, trace: 1 }, ecrits: {}, peches: {}, habits: [], coul: {}, tableau: [] });
+const vide = () => ({ prenom: "Juline", couleur: -1, compte: 0, parties: 0, amis: 0, collants: 0, ors: 0, faits: 0, compter: 0, lettres: 0, lire: 0, trace: 0, lus: {}, cas: "MAJ", casTrace: "MAJ", niv: {}, force: { compter: 1, lettres: 1, lire: 1, trace: 1 }, ecrits: {}, peches: {}, habits: [], coul: {}, tableau: [] });
 // accepte aussi les sauvegardes de la première version
 const reprend = o => { const e = { ...vide(), ...o }; if (o.parties === undefined) e.parties = e.amis;
   if (!o.force) for (const j in JEUX) e.force[j] = 1 + Math.min(1, (e[j] || 0) / JEUX[j]); else e.force = { ...vide().force, ...o.force };

@@ -12,7 +12,7 @@ Sur un appareil neuf, toucher « Changer le prénom » sur le premier écran ; p
 En automatique, chaque jeu a sa propre difficulté (1 à 3). Elle monte par petits pas quand l'enfant réussit, redescend quand il bute, et une partie sur six est plus simple. Le coin des parents permet aussi de fixer un niveau, et de choisir majuscules, minuscules ou les deux.
 
 ## Fichiers
-- `jeu.js` : son, scènes, difficulté, compter, lettres, lire, écrire. `exercices.js` : minuscules, nombre caché, comparaison, paires de lettres. `plus.js` : lagon, récompenses, croissance, album, cache-cache, atelier, coin des parents.
+- `jeu.js` : son, scènes, difficulté, compter, lettres, lire, écrire. `exercices.js` : minuscules, nombre caché, comparaison, paires de lettres. `plus.js` : lagon, récompenses, croissance, album, cache-cache, atelier (gomme, retour en arrière, trois décors), collection dorée une fois tout gagné, coin des parents.
 - `donnees.js` : tous les mots, amis et phrases. `dessins.js`, `images2.js`, `images3.js`, `amis2.js`, `anecdotes.js` : les dessins.
 - `voix-*.mp3` et `voix.json` : les voix, fabriquées par `outils/voix.py` à partir de `donnees.js`.
 - `outils/voix-kit/` : pour faire enregistrer les voix par quelqu'un d'autre, avec la liste des phrases et les consignes.

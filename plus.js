@@ -40,7 +40,19 @@ function recompense() {
   const repas = () => { mange(avant); };
   if (resteA && (p <= 3 || p % 2 === 0 || !resteC)) { const a = AMIS[etat.amis++]; garde(); nouvelAmi(a, repas); }
   else if (resteC) { const m = COLLANTS[etat.collants++]; garde(); nouveauCollant(m, repas); }
-  else { const t = "t" + etat.faits++ % 5; garde(); theatre(t, repas); }
+  else {
+    const conte = () => { const t = "t" + etat.faits++ % 5; garde(); theatre(t, repas); };
+    if (etat.ors >= DORES.length) return conte();
+    const a = DORES[etat.ors++]; garde(); nouvelOr(a, DONNEES.amis[a] ? () => theatre(a, repas) : etat.ors % 3 ? repas : conte);
+  }
+}
+// quand tout est gagné, chaque ami et chaque autocollant se regagne en doré : un ami, puis deux autocollants
+const DORES = [...AMIS.flatMap((a, i) => [a, ...COLLANTS.slice(i * 2, i * 2 + 2)]), ...COLLANTS.slice(AMIS.length * 2)];
+const dore = a => DORES.indexOf(a) < etat.ors;
+function nouvelOr(a, suite) {
+  const ami = DONNEES.amis[a];
+  voile.innerHTML = `<div class="halo dore entre gagne">${dessin(a)}</div><div class="nom">${cas(ami ? nomAmi(a).toUpperCase() : ecrit(a))}</div>${suivant()}`; voile.className = "on"; son.fete(); confettis(60);
+  touche($(".go", voile), () => { son.pop(); suite(); }); dire("600", bravo(), (ami ? "a_" : "m_") + a);
 }
 async function nouvelAmi(a, suite) {
   const v = vie;
@@ -87,9 +99,19 @@ async function croissance(s, n) {
 
 /* ───────── L'album des amis ───────── */
 function album() {
-  const v = ouvre("", mer() + barre("") + `<div class="album">${AMIS.map((a, i) => `<button data-a="${a}" class="${i < etat.amis ? "" : "ombre"}" aria-label="${i < etat.amis ? nomAmi(a) : "ami mystère"}">${i < etat.amis ? dessin(a) : IMG[a]()}</button>`).join("")}</div>`);
+  const v = ouvre("", mer() + barre("") + `<div class="album">${AMIS.map((a, i) => `<button data-a="${a}" class="${i < etat.amis ? dore(a) ? "or" : "" : "ombre"}" aria-label="${i < etat.amis ? nomAmi(a) : "ami mystère"}">${i < etat.amis ? dessin(a) : IMG[a]()}</button>`).join("")}<hr>${COLLANTS.map((m, i) => `<button data-m="${m}" class="${i < etat.collants ? dore(m) ? "or" : "" : "ombre"}" aria-label="${i < etat.collants ? ecrit(m).toLowerCase() : "autocollant mystère"}">${i < etat.collants ? dessin(m) : IMG[m]()}</button>`).join("")}</div>`);
   branche(v); v.repete = () => dire("album"); v.repete();
-  document.querySelectorAll(".album button").forEach(b => touche(b, () => { son.pop(); if (b.classList.contains("ombre")) return dire("inconnu"); theatre(b.dataset.a, () => { voile.className = ""; voile.replaceChildren(); silence(); }); }));
+  document.querySelectorAll(".album [data-m]").forEach(b => touche(b, () => { if (b.classList.contains("ombre")) return son.non(); son.pop(); carteMot(b.dataset.m); }));
+  document.querySelectorAll(".album [data-a]").forEach(b => touche(b, () => { son.pop(); if (b.classList.contains("ombre")) return dire("inconnu"); theatre(b.dataset.a, () => { voile.className = ""; voile.replaceChildren(); silence(); }); }));
+}
+
+// un autocollant de l'album : son mot, lu syllabe par syllabe
+async function carteMot(m) {
+  const v = vie; casse = quelCas(etat.cas, alea(2));
+  voile.innerHTML = `<div class="carte">${dessin(m)}${motHTML(m)}</div><div class="rangee"><button class="rond parle" aria-label="Réécouter">${ICO.voix}</button>${suivant()}</div>`; voile.className = "on";
+  const lis = () => epelle(m, $(".mot", voile)); touche($(".parle", voile), lis);
+  touche($(".go", voile), () => { son.pop(); voile.className = ""; voile.replaceChildren(); silence(); });
+  await pause(300); if (v.vivant && $(".carte", voile)) lis();
 }
 
 /* ───────── Cache-cache : les mots de position ───────── */
@@ -175,6 +197,17 @@ const retourAtelier = () => { $("#maison").replaceWith(el(`<button class="rond" 
 ICO.retour = svg(`<path d="M160 100H50M92 52L44 100L92 148" fill="none" stroke="#0f5e73" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>`);
 ICO.ok = svg(`<path d="M44 104L84 144L158 60" fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>`);
 
+ICO.defaire = svg(`<path d="M58 78H122A38 38 0 0 1 122 154H74" fill="none" stroke="#0f5e73" stroke-width="20" stroke-linecap="round"/><path d="M84 38L42 78L84 118" fill="none" stroke="#0f5e73" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>`);
+ICO.gomme = svg(`<g transform="rotate(-38 100 96)"><rect x="34" y="62" width="132" height="68" rx="14" fill="#fff" stroke="#0f5e73" stroke-width="10"/><path d="M48 62H98V130H48A14 14 0 0 1 34 116V76A14 14 0 0 1 48 62Z" fill="#f28fb0" stroke="#0f5e73" stroke-width="10"/></g><path d="M60 178H164" stroke="#0f5e73" stroke-width="12" stroke-linecap="round"/>`);
+// revenir en arrière et tout effacer. Pas de question à lire : si la gomme a été touchée par erreur, la flèche clignote et remet tout.
+const OUTILS = `<div class="outils"><button class="rond" id="defaire" aria-label="Revenir en arrière">${ICO.defaire}</button><button class="rond" id="gomme" aria-label="Tout effacer">${ICO.gomme}</button></div>`;
+function outils(photo, remet, vide) { // photo : copie de l'œuvre ; remet : la rétablit ; vide : l'efface, ou renvoie false s'il n'y a rien à effacer
+  let passe = []; const D = $("#defaire"), montre = () => { D.classList.toggle("eteint", !passe.length); }; montre();
+  touche(D, () => { D.classList.remove("rappel"); if (!passe.length) return; remet(passe.pop()); son.glisse(); montre(); });
+  touche($("#gomme"), () => { const p = photo(); if (vide() === false) return; passe.push(p); son.glisse(); montre(); D.classList.add("rappel"); });
+  return { note(p = photo()) { passe.push(p); if (passe.length > 60) passe.shift(); D.classList.remove("rappel"); montre(); }, oublie() { passe = []; D.classList.remove("rappel"); montre(); } };
+}
+
 const aColorier = () => [...AMIS.slice(0, etat.amis), ...COLLANTS.slice(0, etat.collants)];
 function galerie() {
   const l = aColorier(); if (!l.length) l.push("ÉTOILE");
@@ -201,30 +234,40 @@ function pageBlanche(a, c = {}) {
 }
 const PALETTE = ["#e8574a", "#f58a3c", "#ffc857", "#fff27a", "#8fd06a", "#3f9d77", "#5fd0c8", "#46a9e0", "#3a66b8", "#9a6fd0", "#f07fb0", "#ffc2d8", "#a9744a", "#5b6b78", "#fffefb"];
 function colorier(a) {
-  let c = { ...etat.coul[a] }, choisi = PALETTE[0]; const passe = [];
-  const v = ouvre("papier", barre("") + `<div class="chevalet"><div class="feuille"></div><div class="pots">${PALETTE.map((p, i) => `<button class="${i ? "" : "la"}" style="background:${p}" aria-label="Couleur ${i + 1}"></button>`).join("")}</div></div><button class="go fini" aria-label="J'ai fini">${ICO.ok}</button>`);
+  let c = { ...etat.coul[a] }, choisi = PALETTE[0];
+  const v = ouvre("papier", barre(OUTILS) + `<div class="chevalet"><div class="feuille"></div><div class="pots">${PALETTE.map((p, i) => `<button class="${i ? "" : "la"}" style="background:${p}" aria-label="Couleur ${i + 1}"></button>`).join("")}</div></div><button class="go fini" aria-label="J'ai fini">${ICO.ok}</button>`);
   branche(v); $("#maison").replaceWith(el(`<button class="rond" id="maison" aria-label="Retour">${ICO.retour}</button>`)); touche($("#maison"), () => { son.pop(); galerie(); });
   v.repete = () => dire("colorier"); v.repete(); const F = $(".feuille"), dessine = () => F.innerHTML = pageBlanche(a, c); dessine();
+  const retient = () => { dessine(); if (Object.keys(c).length) etat.coul[a] = { ...c }; else delete etat.coul[a]; garde(); };
+  const O = outils(() => ({ ...c }), p => { c = p; retient(); }, () => { if (!Object.keys(c).length) return false; c = {}; retient(); });
   document.querySelectorAll(".pots button").forEach((b, i) => touche(b, () => { choisi = PALETTE[i]; note(330 + i * 40, 0, .12, "triangle", .12); $(".pots .la")?.classList.remove("la"); b.classList.add("la"); }));
   F.addEventListener("pointerdown", ev => {
     // vise aussi un peu autour du doigt, pour les petites zones
     let z; for (const [x, y] of [[0, 0], [9, 0], [-9, 0], [0, 9], [0, -9], [16, 16], [-16, -16], [16, -16], [-16, 16]]) if (z = document.elementFromPoint(ev.clientX + x, ev.clientY + y)?.closest?.("[data-z]")) break;
-    if (!z) return; z = z.dataset.z; if (choisi === "#fffefb") delete c[z]; else c[z] = choisi; son.pop(); dessine(); etat.coul[a] = { ...c }; if (!Object.keys(c).length) delete etat.coul[a]; garde();
+    if (!z) return; z = z.dataset.z; const teint = choisi === "#fffefb" ? undefined : choisi; son.pop(); if (c[z] === teint) return;
+    O.note(); if (teint) c[z] = teint; else delete c[z]; retient();
   });
-  touche($(".fini"), async () => { if (!etat.coul[a]) return galerie(); $(".fini").remove(); F.innerHTML = dessin(a); F.classList.add("saute"); son.fete(); confettis(40); await dire("300", DONNEES.amis[a] ? "colorie_ok" : bravo()); await pause(500); if (v.vivant) galerie(); });
+  touche($(".fini"), async () => { if (!etat.coul[a]) return galerie(); $(".fini").remove(); $(".outils").remove(); F.innerHTML = dessin(a); F.classList.add("saute"); son.fete(); confettis(40); await dire("300", DONNEES.amis[a] ? "colorie_ok" : bravo()); await pause(500); if (v.vivant) galerie(); });
 }
-// les autocollants : on tape pour en poser un, on le glisse, on le tape pour changer sa taille
+// les autocollants : on tape pour en poser un, on le glisse, on le tape pour changer sa taille. Trois décors, donc trois tableaux gardés.
+const DECORS = [["Le jour", () => mer(true)], ["Sous l'eau", () => mer()], ["La nuit", () => mer(true) + `<div class="nuit"><i></i></div>`]];
+let decor = 0;
 function tableau2() {
-  const l = aColorier(), T = etat.tableau, v = ouvre("", mer(true) + `<div class="collage"></div>` + barre("") + `<div class="planche">${["TORTUE", ...l].map(a => `<button data-a="${a}" aria-label="${a.toLowerCase()}">${a === "TORTUE" ? maTortue() : dessin(a)}</button>`).join("")}</div>`);
+  const l = aColorier(), v = ouvre("", `<div class="scenerie"></div><div class="collage"></div>` + barre(OUTILS) + `<div class="decors">${DECORS.map((d, i) => `<button class="d${i}" aria-label="${d[0]}"></button>`).join("")}</div><div class="planche">${["TORTUE", ...l].map(a => `<button data-a="${a}" aria-label="${a.toLowerCase()}">${a === "TORTUE" ? maTortue() : dessin(a)}</button>`).join("")}</div>`);
   branche(v); retourAtelier(); v.repete = () => dire("tableau"); v.repete(); const Z = $(".collage"), tailles = [1, 1.5, 2.2, .65]; let haut = 1;
+  const ici = () => etat.tableau.filter(o => (o.f || 0) === decor), photo = () => etat.tableau.map(o => ({ ...o })), ote = o => etat.tableau.splice(etat.tableau.indexOf(o), 1);
+  const remplit = () => { Z.replaceChildren(); ici().forEach(o => pose(o)); };
+  const O = outils(photo, p => { etat.tableau = p; garde(); remplit(); }, () => { if (!ici().length) return false; etat.tableau = etat.tableau.filter(o => (o.f || 0) !== decor); garde(); remplit(); });
   function pose(o, neuf) {
-    const e = el(`<div class="collant ${neuf ? "neuf" : ""}">${o.a === "TORTUE" ? maTortue() : dessin(o.a)}</div>`, Z), place = () => { e.style.left = o.x + "%"; e.style.top = o.y + "%"; e.style.width = 15 * o.s + "vmin"; }; place(); Object.defineProperty(o, "e", { value: e, configurable: true, enumerable: false }); e.style.zIndex = ++haut; let g = null;
-    e.addEventListener("pointerdown", ev => { ev.stopPropagation(); try { e.setPointerCapture(ev.pointerId); } catch { } g = { x: ev.clientX, y: ev.clientY, ox: o.x, oy: o.y, bouge: false }; e.style.zIndex = ++haut; T.splice(T.indexOf(o), 1); T.push(o); e.classList.remove("neuf"); });
+    const e = el(`<div class="collant ${neuf ? "neuf" : ""}">${o.a === "TORTUE" ? maTortue() : dessin(o.a)}</div>`, Z), place = () => { e.style.left = o.x + "%"; e.style.top = o.y + "%"; e.style.width = 15 * o.s + "vmin"; }; place(); e.style.zIndex = ++haut; let g = null;
+    e.addEventListener("pointerdown", ev => { ev.stopPropagation(); if (!etat.tableau.includes(o)) return; try { e.setPointerCapture(ev.pointerId); } catch { } g = { x: ev.clientX, y: ev.clientY, ox: o.x, oy: o.y, bouge: false, avant: photo() }; e.style.zIndex = ++haut; ote(o); etat.tableau.push(o); e.classList.remove("neuf"); });
     e.addEventListener("pointermove", ev => { if (!g) return; const dx = ev.clientX - g.x, dy = ev.clientY - g.y; if (Math.hypot(dx, dy) > 9) g.bouge = true; if (g.bouge) { o.x = borne(g.ox + dx / Z.clientWidth * 100, 2, 98); o.y = borne(g.oy + dy / Z.clientHeight * 100, 4, 100); place(); e.classList.toggle("dehors", o.y > 84); } });
-    const lache = () => { if (!g) return; if (!g.bouge) { o.s = tailles[(tailles.indexOf(o.s) + 1) % 4]; place(); son.pop(); } else if (o.y > 84) { T.splice(T.indexOf(o), 1); e.remove(); son.glisse(); } g = null; garde(); };
+    const lache = () => { if (!g) return; if (!etat.tableau.includes(o)) { g = null; return; } O.note(g.avant); if (!g.bouge) { o.s = tailles[(tailles.indexOf(o.s) + 1) % 4]; place(); son.pop(); } else if (o.y > 84) { ote(o); e.remove(); son.glisse(); } g = null; garde(); };
     e.addEventListener("pointerup", lache); e.addEventListener("pointercancel", lache);
   }
-  T.forEach(o => pose(o)); document.querySelectorAll(".planche button").forEach(b => touche(b, () => { if (T.length >= 40) { const vieux = T.shift(); vieux.e?.remove(); } const o = { a: b.dataset.a, x: 30 + alea(40), y: 34 + alea(26), s: 1 }; T.push(o); pose(o, true); son.pop(); garde(); }));
+  const choisit = i => { decor = i; $(".scenerie").innerHTML = DECORS[i][1](); document.querySelectorAll(".decors button").forEach((b, j) => b.classList.toggle("la", i === j)); O.oublie(); remplit(); }; choisit(decor);
+  document.querySelectorAll(".decors button").forEach((b, i) => touche(b, () => { if (i === decor) return; son.pop(); choisit(i); }));
+  document.querySelectorAll(".planche button").forEach(b => touche(b, () => { O.note(); const t = ici(); if (t.length >= 40) { ote(t[0]); Z.firstElementChild?.remove(); } const o = { a: b.dataset.a, x: 30 + alea(40), y: 34 + alea(26), s: 1, f: decor }; etat.tableau.push(o); pose(o, true); son.pop(); garde(); }));
 }
 function costumes() {
   const n = stade(), v = ouvre("papier", barre("") + `<div class="cabine"><div class="miroir"></div><div class="cintres">${ACCESSOIRES.map((a, i) => `<button data-i="${i}" class="${i < n - 1 ? "" : "ferme2"}" aria-label="Costume ${i + 1}">${i < n - 1 ? tortue({}).replace(a.couche === "dessous" ? /^\s*<svg[^>]*>/ : /<\/svg>\s*$/, x => a.couche === "dessous" ? x + a.svg : a.svg + x) : `<b>${i + 2}</b>`}</button>`).join("")}</div><div class="pots">${COQUES.map((c, i) => `<button class="${i === etat.couleur ? "la" : ""}" style="background:${c[0]}" aria-label="Couleur ${i + 1}"></button>`).join("")}</div></div>`);
@@ -245,7 +288,7 @@ function parents() {
   silence(); const lus = Object.entries(etat.lus).filter(x => x[1] > 0).map(x => x[0].toLowerCase()), s = stade();
   const seg = (nom, liste, val) => `<div class="seg" data-n="${nom}">${liste.map(([k, t]) => `<button data-v="${k}" class="${String(k) === String(val) ? "ok" : ""}">${t}</button>`).join("")}</div>`, pl = n => n > 1 ? "s" : "";
   voile.innerHTML = `<div class="papiers"><h2>Coin des parents</h2>
-  <fieldset><legend><label for="prenom">Prénom de l'enfant</label></legend><div class="seg"><input id="prenom" type="text" maxlength="16" value="${etat.prenom}" autocapitalize="words" autocomplete="off" autocorrect="off" spellcheck="false"><button id="ecoute">Écouter</button></div><p id="ecriture"></p></fieldset><p><b>${etat.parties}</b> partie${pl(etat.parties)} jouée${pl(etat.parties)}. La tortue est à l'étape <b>${s}</b> sur 10${STADES[s] ? ` (prochaine dans ${STADES[s] - etat.parties})` : ""}. <b>${etat.amis}</b> ami${pl(etat.amis)} sur ${AMIS.length}, <b>${etat.collants}</b> autocollant${pl(etat.collants)} sur ${COLLANTS.length}.<br>Nombres vus : jusqu'à <b>${etat.compte}</b>. Mots écrits dans le sable : <b>${etat.trace}</b>.<br>Mots lus du premier coup (${lus.length} sur ${IMAGES.length}) : ${lus.length ? lus.join(", ") : "aucun pour l'instant"}.</p>
+  <fieldset><legend><label for="prenom">Prénom de l'enfant</label></legend><div class="seg"><input id="prenom" type="text" maxlength="16" value="${etat.prenom}" autocapitalize="words" autocomplete="off" autocorrect="off" spellcheck="false"><button id="ecoute">Écouter</button></div><p id="ecriture"></p></fieldset><p><b>${etat.parties}</b> partie${pl(etat.parties)} jouée${pl(etat.parties)}. La tortue est à l'étape <b>${s}</b> sur 10${STADES[s] ? ` (prochaine dans ${STADES[s] - etat.parties})` : ""}. <b>${etat.amis}</b> ami${pl(etat.amis)} sur ${AMIS.length}, <b>${etat.collants}</b> autocollant${pl(etat.collants)} sur ${COLLANTS.length}${etat.ors ? `, dont <b>${etat.ors}</b> dessin${pl(etat.ors)} doré${pl(etat.ors)} sur ${DORES.length}` : ""}.<br>Nombres vus : jusqu'à <b>${etat.compte}</b>. Mots écrits dans le sable : <b>${etat.trace}</b>.<br>Mots lus du premier coup (${lus.length} sur ${IMAGES.length}) : ${lus.length ? lus.join(", ") : "aucun pour l'instant"}.</p>
   <fieldset><legend>Les œufs commencent après</legend>${seg("compte", [0, 10, 20, 30, 40, 50, 60, 70, 80, 90].map(n => [n, n]).concat([[100, "Jusqu'à 100 : acquis"]]), etat.compte)}</fieldset>
   <fieldset><legend>Lettres dans « Lettres » et « Lire »</legend>${seg("cas", CAS, etat.cas)}</fieldset>
   <fieldset><legend>Lettres à tracer dans « Écrire »</legend>${seg("casTrace", CAS, etat.casTrace)}</fieldset>
@@ -266,13 +309,13 @@ function parents() {
 function propre(o) {
   const e = vide(); e.prenom = reprend({ prenom: o.prenom }).prenom; const ent = (x, m) => Number.isFinite(x) ? borne(Math.floor(x), 0, m) : 0, hexa = /^#[0-9a-f]{6}$/i;
   for (const k of ["parties", "faits", "compter", "lettres", "lire", "trace"]) e[k] = ent(o[k], 1e6);
-  e.couleur = Number.isFinite(o.couleur) ? borne(Math.floor(o.couleur), -1, COQUES.length - 1) : -1; e.compte = Math.floor(ent(o.compte, 100) / 10) * 10; e.amis = ent(o.amis, AMIS.length); e.collants = ent(o.collants, COLLANTS.length); for (const k of ["cas", "casTrace"]) e[k] = ["min", "deux"].includes(o[k]) ? o[k] : "MAJ"; const q = reprend({ trace: e.trace, lettres: e.lettres, compter: e.compter, lire: e.lire }); e.force = q.force;
+  e.couleur = Number.isFinite(o.couleur) ? borne(Math.floor(o.couleur), -1, COQUES.length - 1) : -1; e.compte = Math.floor(ent(o.compte, 100) / 10) * 10; e.amis = ent(o.amis, AMIS.length); e.collants = ent(o.collants, COLLANTS.length); e.ors = e.amis === AMIS.length && e.collants === COLLANTS.length ? ent(o.ors, DORES.length) : 0; for (const k of ["cas", "casTrace"]) e[k] = ["min", "deux"].includes(o[k]) ? o[k] : "MAJ"; const q = reprend({ trace: e.trace, lettres: e.lettres, compter: e.compter, lire: e.lire }); e.force = q.force;
   for (const j in JEUX) { if ([1, 2, 3].includes(o.niv?.[j])) e.niv[j] = o.niv[j]; if (Number.isFinite(o.force?.[j])) e.force[j] = borne(o.force[j], 1, 3.9); }
   for (const f of ["ecrits", "peches"]) if (o[f] && typeof o[f] === "object") { for (const m of MOTS) if (o[f][m]) e[f][m] = ent(o[f][m], 999); } else e[f] = q[f];
   for (const m of MOTS) if (o.lus?.[m]) e.lus[m] = ent(o.lus[m], 999);
   e.habits = Array.isArray(o.habits) ? [...new Set(o.habits)].filter(i => ACCESSOIRES.some(a => a.id === i)) : [];
   for (const a of [...AMIS, ...COLLANTS]) { const c = o.coul?.[a]; if (c && typeof c === "object") { const q = Object.fromEntries(Object.entries(c).filter(([x, y]) => hexa.test(x) && hexa.test(y))); if (Object.keys(q).length) e.coul[a] = q; } }
-  if (Array.isArray(o.tableau)) e.tableau = o.tableau.filter(t => t && (t.a === "TORTUE" || aConnu(t.a)) && [t.x, t.y, t.s].every(Number.isFinite)).slice(0, 40).map(t => ({ a: t.a, x: borne(t.x, 0, 100), y: borne(t.y, 0, 100), s: borne(t.s, .5, 3) }));
+  if (Array.isArray(o.tableau)) e.tableau = o.tableau.filter(t => t && (t.a === "TORTUE" || aConnu(t.a)) && [t.x, t.y, t.s].every(Number.isFinite)).slice(0, 120).map(t => ({ a: t.a, x: borne(t.x, 0, 100), y: borne(t.y, 0, 100), s: borne(t.s, .5, 3), f: ent(t.f, 2) }));
   return e;
 }
 const aConnu = a => AMIS.includes(a) || COLLANTS.includes(a);
